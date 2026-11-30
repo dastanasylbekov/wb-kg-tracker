@@ -1,6 +1,14 @@
 # История изменений справки WB — 🇰🇬 Кыргызстан — последние 90 дней
 
-_Сформировано: 2026-11-27_
+_Сформировано: 2026-11-30_
+
+## 2026-11-30
+### Сменилась дата «Обновлено» (2)
+- **Сводка аналитики**: 27.11.2026 → 13.10.2026
+  https://seller.wildberries.ru/instructions/ru/kg/material/analytics-summary-kyrgyzstan
+- **Отчёт «География заказов»**: 23.11.2026 → 30.11.2026
+  https://seller.wildberries.ru/instructions/ru/kg/material/deliveries-by-region-report-kyrgyzstan
+
 
 ## 2026-11-27
 ### Сменилась дата «Обновлено» (4)
@@ -689,17 +697,3 @@ _Сформировано: 2026-11-27_
 ### Сменилась дата «Обновлено» (1)
 - **Сводка аналитики**: 02.06.2026 → 27.08.2026
   https://seller.wildberries.ru/instructions/ru/kg/material/analytics-summary-kyrgyzstan
-
-
-## 2026-08-31
-### Сменилась дата «Обновлено» (5)
-- **Сводка аналитики**: 27.08.2026 → 02.06.2026
-  https://seller.wildberries.ru/instructions/ru/kg/material/analytics-summary-kyrgyzstan
-- **Отчёт «Календарь событий»**: 31.07.2026 → 27.08.2026
-  https://seller.wildberries.ru/instructions/ru/kg/material/calendar-of-events-report-kyrgyzstan
-- **Отчёт «Сравнение карточек»**: 28.05.2026 → 27.08.2026
-  https://seller.wildberries.ru/instructions/ru/kg/material/comparison-of-cards-report-kyrgyzstan
-- **Отчёт «Лента заказов»**: 31.07.2026 → 28.08.2026
-  https://seller.wildberries.ru/instructions/ru/kg/material/order-feed-report-kg
-- **Отчёт «Оценка товара»**: 20.07.2026 → 27.08.2026
-  https://seller.wildberries.ru/instructions/ru/kg/material/product-evaluation-report-kg

@@ -1,6 +1,14 @@
 # История изменений справки WB — 🇦🇲 Армения — последние 90 дней
 
-_Сформировано: 2026-11-27_
+_Сформировано: 2026-11-30_
+
+## 2026-11-30
+### Сменилась дата «Обновлено» (2)
+- **Сводка аналитики**: 27.11.2026 → 30.11.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/analytics-summary-belarus
+- **Отчёт «Портрет покупателя»**: 02.11.2026 → 30.11.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/customers-portrait-perort-am
+
 
 ## 2026-11-27
 ### Сменилась дата «Обновлено» (2)
@@ -659,11 +667,3 @@ _Сформировано: 2026-11-27_
 ### Сменилась дата «Обновлено» (1)
 - **Отчёт «Оценка товара»**: 20.07.2026 → 27.08.2026
   https://seller.wildberries.ru/instructions/ru/am/material/product-evaluation-report-ar
-
-
-## 2026-08-31
-### Сменилась дата «Обновлено» (2)
-- **Отчёт «Сравнение карточек»**: 28.05.2026 → 27.08.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/cards-comparing-analytics-am
-- **Отчёт «Воронка продаж. Сравнение с периодом»**: 31.07.2026 → 27.08.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/sales-funnel-report-armenia

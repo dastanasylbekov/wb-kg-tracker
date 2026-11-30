@@ -6414,5 +6414,21 @@
     "title": "Отчёт «Лента заказов»",
     "old": "05.11.2026",
     "new": "24.11.2026"
+  },
+  {
+    "run": "2026-11-30",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/kg/material/analytics-summary-kyrgyzstan",
+    "title": "Сводка аналитики",
+    "old": "27.11.2026",
+    "new": "13.10.2026"
+  },
+  {
+    "run": "2026-11-30",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/kg/material/deliveries-by-region-report-kyrgyzstan",
+    "title": "Отчёт «География заказов»",
+    "old": "23.11.2026",
+    "new": "30.11.2026"
   }
 ]

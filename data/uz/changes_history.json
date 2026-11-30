@@ -6238,5 +6238,21 @@
     "title": "Чат с покупателями",
     "old": "27.07.2026",
     "new": "26.11.2026"
+  },
+  {
+    "run": "2026-11-30",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/uz/material/analytics-summary-uzbekistan",
+    "title": "Сводка аналитики",
+    "old": "27.11.2026",
+    "new": "30.11.2026"
+  },
+  {
+    "run": "2026-11-30",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/uz/material/customer-profile-report-v2-uz",
+    "title": "Отчёт «Портрет покупателя»",
+    "old": "05.11.2026",
+    "new": "30.11.2026"
   }
 ]

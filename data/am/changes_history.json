@@ -6246,5 +6246,21 @@
     "title": "Чат с покупателями",
     "old": "27.07.2026",
     "new": "26.11.2026"
+  },
+  {
+    "run": "2026-11-30",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/am/material/analytics-summary-belarus",
+    "title": "Сводка аналитики",
+    "old": "27.11.2026",
+    "new": "30.11.2026"
+  },
+  {
+    "run": "2026-11-30",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/am/material/customers-portrait-perort-am",
+    "title": "Отчёт «Портрет покупателя»",
+    "old": "02.11.2026",
+    "new": "30.11.2026"
   }
 ]
