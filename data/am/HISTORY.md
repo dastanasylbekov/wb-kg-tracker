@@ -1,6 +1,12 @@
 # История изменений справки WB — 🇦🇲 Армения — последние 90 дней
 
-_Сформировано: 2026-11-30_
+_Сформировано: 2026-12-01_
+
+## 2026-12-01
+### Сменилась дата «Обновлено» (1)
+- **Как правильно упаковать разные виды товаров**: 18.11.2026 → 01.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/how-to-pack-different-items-properly-armenia
+
 
 ## 2026-11-30
 ### Сменилась дата «Обновлено» (2)
@@ -661,9 +667,3 @@ _Сформировано: 2026-11-30_
   https://seller.wildberries.ru/instructions/ru/am/material/wbot-analytics-in-the-app-am
 - **Регистрация нового продавца на портале WB Partners**: 27.08.2026 → 01.09.2026
   https://seller.wildberries.ru/instructions/ru/am/material/wbpartners-registration
-
-
-## 2026-09-01
-### Сменилась дата «Обновлено» (1)
-- **Отчёт «Оценка товара»**: 20.07.2026 → 27.08.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/product-evaluation-report-ar

@@ -1,6 +1,18 @@
 # История изменений справки WB — 🇺🇿 Узбекистан — последние 90 дней
 
-_Сформировано: 2026-11-30_
+_Сформировано: 2026-12-01_
+
+## 2026-12-01
+### Сменилась дата «Обновлено» (4)
+- **Сводка аналитики**: 30.11.2026 → 27.11.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/analytics-summary-uzbekistan
+- **Отчёт «Портрет покупателя»**: 30.11.2026 → 05.11.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/customer-profile-report-v2-uz
+- **Отчёт «География заказов»**: 23.11.2026 → 30.11.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/deliveries-by-region-report-uzbekistan
+- **Этап 3. Подготовка поставки к отгрузке**: 04.09.2026 → 30.11.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/step-3-preparing-the-delivery-for-shipment-uzbekistan
+
 
 ## 2026-11-30
 ### Сменилась дата «Обновлено» (2)
@@ -675,9 +687,3 @@ _Сформировано: 2026-11-30_
   https://seller.wildberries.ru/instructions/ru/uz/material/return-of-goods-from-wildberries-warehouse-to-the-seller-uzbekistan
 - **Регистрация нового продавца на портале WB Partners**: 27.08.2026 → 01.09.2026
   https://seller.wildberries.ru/instructions/ru/uz/material/wbpartners-registration-uzbekistan
-
-
-## 2026-09-01
-### Сменилась дата «Обновлено» (1)
-- **Категории данных WB API: как выбрать нужные для вашей интеграции**: 18.05.2026 → 26.08.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/wb-api-data-categories-uz

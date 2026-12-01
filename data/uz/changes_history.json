@@ -6254,5 +6254,37 @@
     "title": "Отчёт «Портрет покупателя»",
     "old": "05.11.2026",
     "new": "30.11.2026"
+  },
+  {
+    "run": "2026-12-01",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/uz/material/analytics-summary-uzbekistan",
+    "title": "Сводка аналитики",
+    "old": "30.11.2026",
+    "new": "27.11.2026"
+  },
+  {
+    "run": "2026-12-01",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/uz/material/customer-profile-report-v2-uz",
+    "title": "Отчёт «Портрет покупателя»",
+    "old": "30.11.2026",
+    "new": "05.11.2026"
+  },
+  {
+    "run": "2026-12-01",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/uz/material/deliveries-by-region-report-uzbekistan",
+    "title": "Отчёт «География заказов»",
+    "old": "23.11.2026",
+    "new": "30.11.2026"
+  },
+  {
+    "run": "2026-12-01",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/uz/material/step-3-preparing-the-delivery-for-shipment-uzbekistan",
+    "title": "Этап 3. Подготовка поставки к отгрузке",
+    "old": "04.09.2026",
+    "new": "30.11.2026"
   }
 ]

@@ -5998,5 +5998,13 @@
     "title": "Чат с покупателями",
     "old": "27.07.2026",
     "new": "26.11.2026"
+  },
+  {
+    "run": "2026-12-01",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/kz/material/customer-profile-report-v2-kz",
+    "title": "Отчёт «Портрет покупателя»",
+    "old": "05.11.2026",
+    "new": "30.11.2026"
   }
 ]

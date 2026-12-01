@@ -1,6 +1,14 @@
 # История изменений справки WB — 🇰🇬 Кыргызстан — последние 90 дней
 
-_Сформировано: 2026-11-30_
+_Сформировано: 2026-12-01_
+
+## 2026-12-01
+### Сменилась дата «Обновлено» (2)
+- **Сводка аналитики**: 13.10.2026 → 27.11.2026
+  https://seller.wildberries.ru/instructions/ru/kg/material/analytics-summary-kyrgyzstan
+- **Отчёт «Портрет покупателя»**: 05.11.2026 → 30.11.2026
+  https://seller.wildberries.ru/instructions/ru/kg/material/customer-profile-report-v2-kg
+
 
 ## 2026-11-30
 ### Сменилась дата «Обновлено» (2)
@@ -691,9 +699,3 @@ _Сформировано: 2026-11-30_
   https://seller.wildberries.ru/instructions/ru/kg/material/return-of-goods-from-wildberries-warehouse-to-the-seller-kyrgyzstan
 - **Регистрация нового продавца на портале WB Partners**: 27.08.2026 → 01.09.2026
   https://seller.wildberries.ru/instructions/ru/kg/material/wbpartners-registration-kyrgyzstan
-
-
-## 2026-09-01
-### Сменилась дата «Обновлено» (1)
-- **Сводка аналитики**: 02.06.2026 → 27.08.2026
-  https://seller.wildberries.ru/instructions/ru/kg/material/analytics-summary-kyrgyzstan

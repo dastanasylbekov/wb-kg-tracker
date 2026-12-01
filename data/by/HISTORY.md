@@ -1,6 +1,14 @@
 # История изменений справки WB — 🇧🇾 Беларусь — последние 90 дней
 
-_Сформировано: 2026-11-30_
+_Сформировано: 2026-12-01_
+
+## 2026-12-01
+### Сменилась дата «Обновлено» (2)
+- **Отчёт «Портрет покупателя»**: 05.11.2026 → 30.11.2026
+  https://seller.wildberries.ru/instructions/ru/by/material/customer-profile-report-v2
+- **Отчёт «География заказов»**: 23.11.2026 → 30.11.2026
+  https://seller.wildberries.ru/instructions/ru/by/material/deliveries-by-region-report-belarus
+
 
 ## 2026-11-27
 ### Сменилась дата «Обновлено» (2)

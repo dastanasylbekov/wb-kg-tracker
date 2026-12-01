@@ -1,6 +1,14 @@
 # История изменений справки WB — 🇹🇯 Таджикистан — последние 90 дней
 
-_Сформировано: 2026-11-30_
+_Сформировано: 2026-12-01_
+
+## 2026-12-01
+### Сменилась дата «Обновлено» (2)
+- **Сводка аналитики**: 27.11.2026 → 30.11.2026
+  https://seller.wildberries.ru/instructions/ru/tj/material/analytical-summary-tj
+- **Отчёт «География заказов»**: 23.11.2026 → 30.11.2026
+  https://seller.wildberries.ru/instructions/ru/tj/material/regional-shipment-report-tajikistan
+
 
 ## 2026-11-27
 ### Сменилась дата «Обновлено» (1)

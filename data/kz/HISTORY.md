@@ -1,6 +1,12 @@
 # История изменений справки WB — 🇰🇿 Казахстан — последние 90 дней
 
-_Сформировано: 2026-11-30_
+_Сформировано: 2026-12-01_
+
+## 2026-12-01
+### Сменилась дата «Обновлено» (1)
+- **Отчёт «Портрет покупателя»**: 05.11.2026 → 30.11.2026
+  https://seller.wildberries.ru/instructions/ru/kz/material/customer-profile-report-v2-kz
+
 
 ## 2026-11-27
 ### Сменилась дата «Обновлено» (2)
@@ -640,13 +646,3 @@ _Сформировано: 2026-11-30_
 ### Новые статьи (1)
 - **Единая цифровая платформа для предпринимателей RWB Среда** (Обновлено 01.09.2026)
   https://seller.wildberries.ru/instructions/ru/kz/material/unified-digital-platform-for-entrepreneurs-rwb-sreda-kz
-
-
-## 2026-09-01
-### Сменилась дата «Обновлено» (3)
-- **Отчёт «Лента заказов»**: 31.07.2026 → 28.08.2026
-  https://seller.wildberries.ru/instructions/ru/kz/material/order-feed-report-kz
-- **Отчёт «Оценка товара»**: 20.07.2026 → 27.08.2026
-  https://seller.wildberries.ru/instructions/ru/kz/material/product-evaluation-report-kz
-- **Отчёт «Воронка продаж. Сравнение с периодом»**: 27.08.2026 → 31.07.2026
-  https://seller.wildberries.ru/instructions/ru/kz/material/sales-funnel-report-kazakhstan
