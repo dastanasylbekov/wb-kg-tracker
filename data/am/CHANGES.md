@@ -1,9 +1,9 @@
-# Изменения справки WB — 🇦🇲 Армения — 2026-12-01
+# Изменения справки WB — 🇦🇲 Армения — 2026-12-03
 
-_Прогон: 2026-12-02 03:08 (Бишкек)_
+_Прогон: 2026-12-03 08:15 (Бишкек)_
 
 ## Сменилась дата «Обновлено» (1)
-- **Как правильно упаковать разные виды товаров**: 18.11.2026 → 01.12.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/how-to-pack-different-items-properly-armenia
-  Текст статьи: `content/am/how-to-pack-different-items-properly-armenia.md`
+- **Отчёт «География заказов»**: 23.11.2026 → 30.11.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/deliveries-by-region-report-armenia
+  Текст статьи: `content/am/deliveries-by-region-report-armenia.md`
 

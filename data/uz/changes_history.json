@@ -6286,5 +6286,13 @@
     "title": "Этап 3. Подготовка поставки к отгрузке",
     "old": "04.09.2026",
     "new": "30.11.2026"
+  },
+  {
+    "run": "2026-12-03",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/uz/material/analytics-summary-uzbekistan",
+    "title": "Сводка аналитики",
+    "old": "27.11.2026",
+    "new": "13.10.2026"
   }
 ]

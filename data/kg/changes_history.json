@@ -6446,5 +6446,21 @@
     "title": "Отчёт «Портрет покупателя»",
     "old": "05.11.2026",
     "new": "30.11.2026"
+  },
+  {
+    "run": "2026-12-03",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/kg/material/analytics-summary-kyrgyzstan",
+    "title": "Сводка аналитики",
+    "old": "27.11.2026",
+    "new": "30.11.2026"
+  },
+  {
+    "run": "2026-12-03",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/kg/material/deliveries-by-region-report-kyrgyzstan",
+    "title": "Отчёт «География заказов»",
+    "old": "30.11.2026",
+    "new": "23.11.2026"
   }
 ]

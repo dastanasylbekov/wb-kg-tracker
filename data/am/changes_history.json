@@ -6270,5 +6270,13 @@
     "title": "Как правильно упаковать разные виды товаров",
     "old": "18.11.2026",
     "new": "01.12.2026"
+  },
+  {
+    "run": "2026-12-03",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/am/material/deliveries-by-region-report-armenia",
+    "title": "Отчёт «География заказов»",
+    "old": "23.11.2026",
+    "new": "30.11.2026"
   }
 ]
