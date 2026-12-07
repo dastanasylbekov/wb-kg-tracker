@@ -1166,5 +1166,21 @@
     "title": "Раздел «Профиль» на портале продавца",
     "old": "01.12.2026",
     "new": "26.11.2026"
+  },
+  {
+    "run": "2026-12-07",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ge/instructions/ru/ge/material/dimensions-of-goods-ka",
+    "title": "Габариты товаров",
+    "old": "18.05.2026",
+    "new": "03.12.2026"
+  },
+  {
+    "run": "2026-12-07",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ge/instructions/ru/ge/material/profile-section-on-the-seller-portal-ge",
+    "title": "Раздел «Профиль» на портале продавца",
+    "old": "26.11.2026",
+    "new": "01.12.2026"
   }
 ]

@@ -1,6 +1,16 @@
 # История изменений справки WB — 🇹🇯 Таджикистан — последние 90 дней
 
-_Сформировано: 2026-12-03_
+_Сформировано: 2026-12-07_
+
+## 2026-12-07
+### Сменилась дата «Обновлено» (3)
+- **Сводка аналитики**: 27.11.2026 → 30.11.2026
+  https://seller.wildberries.ru/instructions/ru/tj/material/analytical-summary-tj
+- **Габариты товаров**: 18.05.2026 → 03.12.2026
+  https://seller.wildberries.ru/instructions/ru/tj/material/dimensions-of-goods-tj
+- **Отчёт «География заказов»**: 23.11.2026 → 30.11.2026
+  https://seller.wildberries.ru/instructions/ru/tj/material/regional-shipment-report-tajikistan
+
 
 ## 2026-12-03
 ### Сменилась дата «Обновлено» (2)
@@ -292,13 +302,3 @@ _Сформировано: 2026-12-03_
 ### Новые статьи (1)
 - **Этап 3б. Отгрузка поставок FBS в ПВЗ** (Обновлено 07.09.2026)
   https://seller.wildberries.ru/instructions/ru/tj/material/step3b-shipping-fbs-deliveries-to-the-pickup-point-tj
-
-
-## 2026-09-06
-### Сменилась дата «Обновлено» (3)
-- **Этап 3а. Отгрузка поставок по модели «Маркетплейс» (FBS) в пункт отгрузки**: 14.07.2026 → 04.09.2026
-  https://seller.wildberries.ru/instructions/ru/tj/material/step-3-delivery-fbs-orders-to-a-warehouse-tj
-- **Этап 4. Доставка поставки на склад**: 21.05.2026 → 04.09.2026
-  https://seller.wildberries.ru/instructions/ru/tj/material/step-four-delivery-fbw-shipment-to-warehouse-tj
-- **Этап 3. Подготовка поставки к отгрузке**: 15.07.2026 → 04.09.2026
-  https://seller.wildberries.ru/instructions/ru/tj/material/step-three-fbw-shipment-preparation-tj

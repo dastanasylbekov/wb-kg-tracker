@@ -6278,5 +6278,29 @@
     "title": "Отчёт «География заказов»",
     "old": "23.11.2026",
     "new": "30.11.2026"
+  },
+  {
+    "run": "2026-12-07",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/am/material/cards-comparing-analytics-am",
+    "title": "Отчёт «Сравнение карточек»",
+    "old": "23.11.2026",
+    "new": "04.12.2026"
+  },
+  {
+    "run": "2026-12-07",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/am/material/dimensions-of-goods-armenia",
+    "title": "Габариты товаров",
+    "old": "23.07.2026",
+    "new": "03.12.2026"
+  },
+  {
+    "run": "2026-12-07",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/am/material/product-labeling-for-the-fbs-model-armenia",
+    "title": "Маркировка товаров для модели «Маркетплейс» (FBS)",
+    "old": "18.05.2026",
+    "new": "03.12.2026"
   }
 ]

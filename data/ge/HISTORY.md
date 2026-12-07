@@ -1,6 +1,14 @@
 # История изменений справки WB — 🇬🇪 Грузия — последние 90 дней
 
-_Сформировано: 2026-12-03_
+_Сформировано: 2026-12-07_
+
+## 2026-12-07
+### Сменилась дата «Обновлено» (2)
+- **Габариты товаров**: 18.05.2026 → 03.12.2026
+  https://seller.wildberries.ge/instructions/ru/ge/material/dimensions-of-goods-ka
+- **Раздел «Профиль» на портале продавца**: 26.11.2026 → 01.12.2026
+  https://seller.wildberries.ge/instructions/ru/ge/material/profile-section-on-the-seller-portal-ge
+
 
 ## 2026-12-03
 ### Сменилась дата «Обновлено» (1)

@@ -6294,5 +6294,21 @@
     "title": "Сводка аналитики",
     "old": "27.11.2026",
     "new": "13.10.2026"
+  },
+  {
+    "run": "2026-12-07",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/uz/material/analytics-summary-uzbekistan",
+    "title": "Сводка аналитики",
+    "old": "13.10.2026",
+    "new": "30.11.2026"
+  },
+  {
+    "run": "2026-12-07",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/uz/material/product-labeling-for-the-fbs-model-uzbekistan",
+    "title": "Маркировка товаров для модели «Маркетплейс» (FBS)",
+    "old": "18.05.2026",
+    "new": "03.12.2026"
   }
 ]

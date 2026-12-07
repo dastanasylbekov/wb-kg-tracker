@@ -1,6 +1,16 @@
 # История изменений справки WB — 🇦🇲 Армения — последние 90 дней
 
-_Сформировано: 2026-12-03_
+_Сформировано: 2026-12-07_
+
+## 2026-12-07
+### Сменилась дата «Обновлено» (3)
+- **Отчёт «Сравнение карточек»**: 23.11.2026 → 04.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/cards-comparing-analytics-am
+- **Габариты товаров**: 23.07.2026 → 03.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/dimensions-of-goods-armenia
+- **Маркировка товаров для модели «Маркетплейс» (FBS)**: 18.05.2026 → 03.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/product-labeling-for-the-fbs-model-armenia
+
 
 ## 2026-12-03
 ### Сменилась дата «Обновлено» (1)
@@ -579,61 +589,3 @@ _Сформировано: 2026-12-03_
 ### Новые статьи (1)
 - **Фото для целевой аудитории: как настроить разные главные фото в карточке** (Обновлено 08.09.2026)
   https://seller.wildberries.ru/instructions/ru/am/material/two-main-photos-on-the-product-card-am
-
-
-## 2026-09-07
-### Сменилась дата «Обновлено» (2)
-- **Отчёт «Платное хранение»**: 18.05.2026 → 04.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/paid-storage-report-armenia
-- **Калькулятор прибыли**: 28.07.2026 → 04.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/profit-calculator-am
-
-
-## 2026-09-06
-### Сменилась дата «Обновлено» (14)
-- **Сводка аналитики**: 27.08.2026 → 04.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/analytics-summary-belarus
-- **Отчёт «Сравнение карточек»**: 27.08.2026 → 03.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/cards-comparing-analytics-am
-- **Отчёт «Еженедельная динамика и анализ продаж»**: 10.06.2026 → 04.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/daily-dynamics-and-sales-analysis-report-armenia
-- **Отчёт «Лента заказов»**: 31.07.2026 → 04.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/order-feed-report-by
-- **Досудебное урегулирование**: 03.07.2026 → 04.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/pre-trial-settlement-armenia
-- **Отчёт по возвратам и перемещению товаров**: 03.07.2026 → 04.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/returns-and-movement-of-goods-report-armenia
-- **Отчёт «Воронка продаж. Сравнение с периодом»**: 27.08.2026 → 04.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/sales-funnel-report-armenia
-- **Отчёт «Поисковые запросы: ваши товары»**: 27.07.2026 → 04.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/search-queries-report-am
-- **Этап 1. Создание поставки**: 02.09.2026 → 04.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/step-1-creating-a-supply-armenia
-- **Этап 3. Подготовка поставки к отгрузке**: 02.09.2026 → 04.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/step-3-preparing-the-delivery-for-shipment-armenia
-- **Этап 4. Доставка поставки на склад**: 03.09.2026 → 04.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/step-4-delivery-of-supplies-to-warehouse-armenia
-- **Отчёт по остаткам на складе**: 18.05.2026 → 04.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/warehouse-balance-report-armenia
-- **Ограничения по весу и габаритам товаров для разных моделей продаж**: 17.08.2026 → 04.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/weight-and-size-restrictions-for-sales-models-armenia
-- **Коэффициент вознаграждения Wildberries**: 11.08.2026 → 04.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/wildberries-reward-ratio-am
-
-
-## 2026-09-04
-### Сменилась дата «Обновлено» (7)
-- **Отчёт «География заказов»**: 29.07.2026 → 03.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/deliveries-by-region-report-armenia
-- **Отчёт «Календарь событий»**: 27.08.2026 → 03.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/events-calendar-am
-- **Отчёт «История остатков»**: 17.07.2026 → 03.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/history-of-remains-report-armenia
-- **Как создать карточку товара**: 02.09.2026 → 03.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/how-to-create-a-product-card-armenia
-- **Отчёт «Продажи по регионам»**: 18.05.2026 → 03.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/sales-by-regions-report-armenia
-- **Этап 2. Наполнение упаковки**: 20.08.2026 → 02.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/step-2-filling-the-packaging-armenia
-- **Этап 4. Доставка поставки на склад**: 21.05.2026 → 03.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/step-4-delivery-of-supplies-to-warehouse-armenia

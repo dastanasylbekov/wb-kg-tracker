@@ -6166,5 +6166,37 @@
     "title": "Отчёт «География заказов»",
     "old": "23.11.2026",
     "new": "30.11.2026"
+  },
+  {
+    "run": "2026-12-07",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/by/material/analytics-summary-rb",
+    "title": "Сводка аналитики",
+    "old": "27.11.2026",
+    "new": "30.11.2026"
+  },
+  {
+    "run": "2026-12-07",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/by/material/comparison-of-cards-report-belarus",
+    "title": "Отчёт «Сравнение карточек»",
+    "old": "23.11.2026",
+    "new": "04.12.2026"
+  },
+  {
+    "run": "2026-12-07",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/by/material/dimensions-of-goods-rb",
+    "title": "Габариты товаров",
+    "old": "27.07.2026",
+    "new": "03.12.2026"
+  },
+  {
+    "run": "2026-12-07",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/by/material/product-labeling-for-the-fbs-belarus",
+    "title": "Маркировка товаров для модели «Маркетплейс» (FBS)",
+    "old": "18.05.2026",
+    "new": "03.12.2026"
   }
 ]
