@@ -1,6 +1,12 @@
 # История изменений справки WB — 🇹🇯 Таджикистан — последние 90 дней
 
-_Сформировано: 2026-12-07_
+_Сформировано: 2026-12-08_
+
+## 2026-12-08
+### Сменилась дата «Обновлено» (1)
+- **Маркировка товаров для модели «Маркетплейс» (FBS)**: 18.05.2026 → 04.12.2026
+  https://seller.wildberries.ru/instructions/ru/tj/material/items-labeling-in-fbs-tj
+
 
 ## 2026-12-07
 ### Сменилась дата «Обновлено» (3)
@@ -296,9 +302,3 @@ _Сформировано: 2026-12-07_
   https://seller.wildberries.ru/instructions/ru/tj/material/A-256
 - **Как отменить поставку или изменить дату и количество товаров**: 18.05.2026 → 07.09.2026
   https://seller.wildberries.ru/instructions/ru/tj/material/how-to-cancel-a-supply-change-the-date-and-quantity-of-goods-tj
-
-
-## 2026-09-08
-### Новые статьи (1)
-- **Этап 3б. Отгрузка поставок FBS в ПВЗ** (Обновлено 07.09.2026)
-  https://seller.wildberries.ru/instructions/ru/tj/material/step3b-shipping-fbs-deliveries-to-the-pickup-point-tj

@@ -2022,5 +2022,13 @@
     "title": "Отчёт «География заказов»",
     "old": "23.11.2026",
     "new": "30.11.2026"
+  },
+  {
+    "run": "2026-12-08",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/tj/material/items-labeling-in-fbs-tj",
+    "title": "Маркировка товаров для модели «Маркетплейс» (FBS)",
+    "old": "18.05.2026",
+    "new": "04.12.2026"
   }
 ]

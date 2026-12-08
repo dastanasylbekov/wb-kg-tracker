@@ -6198,5 +6198,13 @@
     "title": "Маркировка товаров для модели «Маркетплейс» (FBS)",
     "old": "18.05.2026",
     "new": "03.12.2026"
+  },
+  {
+    "run": "2026-12-08",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/by/material/wbapi-how-to-work-by",
+    "title": "Что такое WB API и как с ним работать",
+    "old": "18.05.2026",
+    "new": "07.12.2026"
   }
 ]

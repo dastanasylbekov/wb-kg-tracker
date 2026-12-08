@@ -1,6 +1,18 @@
 # История изменений справки WB — 🇦🇲 Армения — последние 90 дней
 
-_Сформировано: 2026-12-07_
+_Сформировано: 2026-12-08_
+
+## 2026-12-08
+### Сменилась дата «Обновлено» (4)
+- **Разрешительные документы**: 08.10.2026 → 07.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/certificates-and-conformity-declarations-am
+- **Как подключиться по API через OAuth 2.0**: 28.05.2026 → 07.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/oauth20-api-integration-ar
+- **Что такое WB API и как с ним работать**: 18.05.2026 → 07.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/wbapi-how-to-work-ar
+- **«Помощник»: аналитика и данные по вашим товарам**: 24.09.2026 → 07.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/wbot-analytics-in-the-app-am
+
 
 ## 2026-12-07
 ### Сменилась дата «Обновлено» (3)

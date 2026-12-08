@@ -1030,5 +1030,13 @@
     "title": "სელერის პორტალზე განყოფილება „პროფილი“",
     "old": "26.11.2026",
     "new": "1.12.2026"
+  },
+  {
+    "run": "2026-12-08",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ge/instructions/ka/ge/material/dimensions-of-goods-ka",
+    "title": "პროდუქტების გაბარიტები",
+    "old": "18.5.2026",
+    "new": "3.12.2026"
   }
 ]
