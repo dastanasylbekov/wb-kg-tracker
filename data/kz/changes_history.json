@@ -6046,5 +6046,37 @@
     "title": "Маркировка товаров для модели «Маркетплейс» (FBS)",
     "old": "18.05.2026",
     "new": "03.12.2026"
+  },
+  {
+    "run": "2026-12-09",
+    "type": "added",
+    "url": "https://seller.wildberries.ru/instructions/ru/kz/material/quality-of-delivery-report-kz",
+    "title": "Отчёт «Качество поставок»",
+    "old": null,
+    "new": "08.12.2026"
+  },
+  {
+    "run": "2026-12-09",
+    "type": "added",
+    "url": "https://seller.wildberries.ru/instructions/ru/kz/material/receipt-of-goods-kz",
+    "title": "Обработка товара при приёмке",
+    "old": null,
+    "new": "09.12.2026"
+  },
+  {
+    "run": "2026-12-09",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/kz/material/changing-personal-data-faq-kz",
+    "title": "Как изменить данные продавца",
+    "old": "18.05.2026",
+    "new": "08.12.2026"
+  },
+  {
+    "run": "2026-12-09",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/kz/material/profile-section-on-the-sellers-portal-kazakhstan",
+    "title": "Раздел «Профиль» на портале продавца",
+    "old": "26.11.2026",
+    "new": "08.12.2026"
   }
 ]

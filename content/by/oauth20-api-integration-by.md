@@ -2,7 +2,7 @@
 
 - Адрес: https://seller.wildberries.ru/instructions/ru/by/material/oauth20-api-integration-by
 - Идентификатор: A-1146
-- Обновлено: 2026-05-28T16:46:14.360961Z
+- Обновлено: 2026-12-07T13:11:29.015965Z
 
 ---
 > **Примечание**
@@ -97,4 +97,4 @@ OAuth 2.0 — это современный и безопасный проток
 
 > **Примечание**
 >
-> Если подозреваете сбой на стороне WB API, проверьте [документацию API](https://dev.wildberries.ru/openapi/api-information)и [статус работы API](https://dev.wildberries.ru/wb-status) на официальных ресурсах Wildberries или свяжитесь [с поддержкой Wildberries](https://seller.wildberries.ru/service-desk-v2?tab=all): создайте сообщение в категории «API».
+> Если подозреваете сбой на стороне WB API, проверьте [документацию API](https://dev.wildberries.by/docs/openapi/api-information)и [статус работы API](https://dev.wildberries.ru/wb-status) на официальных ресурсах Wildberries или свяжитесь [с поддержкой Wildberries](https://seller.wildberries.ru/service-desk-v2?tab=all): создайте сообщение в категории «API».

@@ -1,6 +1,20 @@
 # История изменений справки WB — 🇰🇿 Казахстан — последние 90 дней
 
-_Сформировано: 2026-12-08_
+_Сформировано: 2026-12-09_
+
+## 2026-12-09
+### Сменилась дата «Обновлено» (2)
+- **Как изменить данные продавца**: 18.05.2026 → 08.12.2026
+  https://seller.wildberries.ru/instructions/ru/kz/material/changing-personal-data-faq-kz
+- **Раздел «Профиль» на портале продавца**: 26.11.2026 → 08.12.2026
+  https://seller.wildberries.ru/instructions/ru/kz/material/profile-section-on-the-sellers-portal-kazakhstan
+
+### Новые статьи (2)
+- **Отчёт «Качество поставок»** (Обновлено 08.12.2026)
+  https://seller.wildberries.ru/instructions/ru/kz/material/quality-of-delivery-report-kz
+- **Обработка товара при приёмке** (Обновлено 09.12.2026)
+  https://seller.wildberries.ru/instructions/ru/kz/material/receipt-of-goods-kz
+
 
 ## 2026-12-07
 ### Сменилась дата «Обновлено» (4)
@@ -558,17 +572,3 @@ _Сформировано: 2026-12-08_
 ### Сменилась дата «Обновлено» (1)
 - **Маркировка товаров и поставок. Баркод, ШК, КИЗ, УИН, GTIN и IMEI**: 12.08.2026 → 09.09.2026
   https://seller.wildberries.ru/instructions/ru/kz/material/marking-of-goods-and-supplies-kazakhstan
-
-
-## 2026-09-09
-### Сменилась дата «Обновлено» (3)
-- **Проекты и каналы коммуникации Wildberries**: 12.08.2026 → 09.09.2026
-  https://seller.wildberries.ru/instructions/ru/kz/material/A-256
-- **Отчёт «Сравнение карточек»**: 03.09.2026 → 08.09.2026
-  https://seller.wildberries.ru/instructions/ru/kz/material/comparison-of-cards-report-kazakhstan
-- **Этап 3б. Отгрузка поставок FBS в ПВЗ**: 24.08.2026 → 08.09.2026
-  https://seller.wildberries.ru/instructions/ru/kz/material/step-3b-shipment-of-supplies-to-pick-up-point-fbs-kazakhstan
-
-### Новые статьи (1)
-- **Фото для целевой аудитории: как настроить разные главные фото в карточке** (Обновлено 08.09.2026)
-  https://seller.wildberries.ru/instructions/ru/kz/material/two-main-photos-on-the-product-card-kz

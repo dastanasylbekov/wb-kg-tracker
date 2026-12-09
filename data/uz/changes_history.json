@@ -6310,5 +6310,37 @@
     "title": "Маркировка товаров для модели «Маркетплейс» (FBS)",
     "old": "18.05.2026",
     "new": "03.12.2026"
+  },
+  {
+    "run": "2026-12-09",
+    "type": "added",
+    "url": "https://seller.wildberries.ru/instructions/ru/uz/material/quality-of-delivery-report-uz",
+    "title": "Отчёт «Качество поставок»",
+    "old": null,
+    "new": "08.12.2026"
+  },
+  {
+    "run": "2026-12-09",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/uz/material/cards-comparing-analytics-uz",
+    "title": "Отчёт «Сравнение карточек»",
+    "old": "23.11.2026",
+    "new": "04.12.2026"
+  },
+  {
+    "run": "2026-12-09",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/uz/material/customer-profile-report-v2-uz",
+    "title": "Отчёт «Портрет покупателя»",
+    "old": "05.11.2026",
+    "new": "30.11.2026"
+  },
+  {
+    "run": "2026-12-09",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/uz/material/dimensions-of-goods-uzbekistan",
+    "title": "Габариты товаров",
+    "old": "11.08.2026",
+    "new": "03.12.2026"
   }
 ]

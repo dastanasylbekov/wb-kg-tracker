@@ -6494,5 +6494,29 @@
     "title": "Маркировка товаров для модели «Маркетплейс» (FBS)",
     "old": "18.05.2026",
     "new": "03.12.2026"
+  },
+  {
+    "run": "2026-12-09",
+    "type": "added",
+    "url": "https://seller.wildberries.ru/instructions/ru/kg/material/quality-of-delivery-report-kg",
+    "title": "Отчёт «Качество поставок»",
+    "old": null,
+    "new": "08.12.2026"
+  },
+  {
+    "run": "2026-12-09",
+    "type": "added",
+    "url": "https://seller.wildberries.ru/instructions/ru/kg/material/receipt-of-goods-kg",
+    "title": "Обработка товара при приёмке",
+    "old": null,
+    "new": "09.12.2026"
+  },
+  {
+    "run": "2026-12-09",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/kg/material/changing-personal-data-faq-krgz",
+    "title": "Частые вопросы по изменению данных продавца",
+    "old": "18.05.2026",
+    "new": "08.12.2026"
   }
 ]

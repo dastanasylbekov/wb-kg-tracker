@@ -1,6 +1,18 @@
 # История изменений справки WB — 🇰🇬 Кыргызстан — последние 90 дней
 
-_Сформировано: 2026-12-08_
+_Сформировано: 2026-12-09_
+
+## 2026-12-09
+### Сменилась дата «Обновлено» (1)
+- **Частые вопросы по изменению данных продавца**: 18.05.2026 → 08.12.2026
+  https://seller.wildberries.ru/instructions/ru/kg/material/changing-personal-data-faq-krgz
+
+### Новые статьи (2)
+- **Отчёт «Качество поставок»** (Обновлено 08.12.2026)
+  https://seller.wildberries.ru/instructions/ru/kg/material/quality-of-delivery-report-kg
+- **Обработка товара при приёмке** (Обновлено 09.12.2026)
+  https://seller.wildberries.ru/instructions/ru/kg/material/receipt-of-goods-kg
+
 
 ## 2026-12-07
 ### Сменилась дата «Обновлено» (4)
@@ -591,15 +603,3 @@ _Сформировано: 2026-12-08_
 
 ### Исчезли статьи (1)
 - ~~Фото для целевой аудитории: как настроить разные главные фото в карточке~~  https://seller.wildberries.ru/instructions/ru/kg/material/two-main-photos-on-the-product-card-kg
-
-
-## 2026-09-09
-### Сменилась дата «Обновлено» (2)
-- **Отчёт «Еженедельная динамика и анализ продаж»**: 10.06.2026 → 04.09.2026
-  https://seller.wildberries.ru/instructions/ru/kg/material/daily-dynamics-and-sales-analysis-report-kyrgyzstan
-- **Этап 3б. Отгрузка поставок FBS в ПВЗ**: 24.08.2026 → 08.09.2026
-  https://seller.wildberries.ru/instructions/ru/kg/material/step-3b-shipment-of-supplies-to-pick-up-point-fbs-kyrgyzstan
-
-### Новые статьи (1)
-- **Фото для целевой аудитории: как настроить разные главные фото в карточке** (Обновлено 08.09.2026)
-  https://seller.wildberries.ru/instructions/ru/kg/material/two-main-photos-on-the-product-card-kg

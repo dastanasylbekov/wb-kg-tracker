@@ -1,6 +1,20 @@
 # История изменений справки WB — 🇺🇿 Узбекистан — последние 90 дней
 
-_Сформировано: 2026-12-08_
+_Сформировано: 2026-12-09_
+
+## 2026-12-09
+### Сменилась дата «Обновлено» (3)
+- **Отчёт «Сравнение карточек»**: 23.11.2026 → 04.12.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/cards-comparing-analytics-uz
+- **Отчёт «Портрет покупателя»**: 05.11.2026 → 30.11.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/customer-profile-report-v2-uz
+- **Габариты товаров**: 11.08.2026 → 03.12.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/dimensions-of-goods-uzbekistan
+
+### Новые статьи (1)
+- **Отчёт «Качество поставок»** (Обновлено 08.12.2026)
+  https://seller.wildberries.ru/instructions/ru/uz/material/quality-of-delivery-report-uz
+
 
 ## 2026-12-07
 ### Сменилась дата «Обновлено» (2)
@@ -587,13 +601,3 @@ _Сформировано: 2026-12-08_
 ### Новые статьи (1)
 - **Фото для целевой аудитории: как настроить разные главные фото в карточке** (Обновлено 08.09.2026)
   https://seller.wildberries.ru/instructions/ru/uz/material/two-main-photos-on-the-product-card-uz
-
-
-## 2026-09-09
-### Сменилась дата «Обновлено» (3)
-- **Проекты и каналы коммуникации Wildberries**: 12.08.2026 → 09.09.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/A-256
-- **Восстановление доступа к личному кабинету**: 18.05.2026 → 08.09.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/restoring-access-to-the-account-uzbekistan
-- **Этап 3б. Отгрузка поставок FBS в ПВЗ**: 24.08.2026 → 08.09.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/step-3b-shipment-of-supplies-to-pick-up-point-fbs-uzbekistan

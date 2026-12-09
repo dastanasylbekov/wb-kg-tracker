@@ -1,6 +1,18 @@
 # История изменений справки WB — 🇦🇲 Армения — последние 90 дней
 
-_Сформировано: 2026-12-08_
+_Сформировано: 2026-12-09_
+
+## 2026-12-09
+### Сменилась дата «Обновлено» (1)
+- **Как подключиться по API через токен**: 28.05.2026 → 07.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/api-integration-with-token-ar
+
+### Новые статьи (2)
+- **Отчёт «Качество поставок»** (Обновлено 08.12.2026)
+  https://seller.wildberries.ru/instructions/ru/am/material/quality-of-delivery-report-am
+- **Обработка товара при приёмке** (Обновлено 09.12.2026)
+  https://seller.wildberries.ru/instructions/ru/am/material/receipt-of-goods-am
+
 
 ## 2026-12-08
 ### Сменилась дата «Обновлено» (4)
@@ -587,17 +599,3 @@ _Сформировано: 2026-12-08_
 ### Сменилась дата «Обновлено» (1)
 - **Отчёт «Сравнение карточек»**: 08.09.2026 → 03.09.2026
   https://seller.wildberries.ru/instructions/ru/am/material/cards-comparing-analytics-am
-
-
-## 2026-09-09
-### Сменилась дата «Обновлено» (3)
-- **Проекты и каналы коммуникации Wildberries**: 12.08.2026 → 09.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/A-256
-- **Отчёт «Сравнение карточек»**: 03.09.2026 → 08.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/cards-comparing-analytics-am
-- **Как отменить поставку или изменить дату и количество товаров**: 16.07.2026 → 07.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/how-to-cancel-a-supply-change-the-date-and-quantity-of-goods-armenia
-
-### Новые статьи (1)
-- **Фото для целевой аудитории: как настроить разные главные фото в карточке** (Обновлено 08.09.2026)
-  https://seller.wildberries.ru/instructions/ru/am/material/two-main-photos-on-the-product-card-am

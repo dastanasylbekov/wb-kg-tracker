@@ -1,6 +1,20 @@
 # История изменений справки WB — 🇧🇾 Беларусь — последние 90 дней
 
-_Сформировано: 2026-12-08_
+_Сформировано: 2026-12-09_
+
+## 2026-12-09
+### Сменилась дата «Обновлено» (2)
+- **Как подключиться по API через токен**: 28.05.2026 → 07.12.2026
+  https://seller.wildberries.ru/instructions/ru/by/material/api-integration-with-token-by
+- **Как подключиться по API через OAuth 2.0**: 28.05.2026 → 07.12.2026
+  https://seller.wildberries.ru/instructions/ru/by/material/oauth20-api-integration-by
+
+### Новые статьи (2)
+- **Отчёт «Качество поставок»** (Обновлено 08.12.2026)
+  https://seller.wildberries.ru/instructions/ru/by/material/quality-of-delivery-report-by
+- **Обработка товара при приёмке** (Обновлено 09.12.2026)
+  https://seller.wildberries.ru/instructions/ru/by/material/receipt-of-goods-by
+
 
 ## 2026-12-08
 ### Сменилась дата «Обновлено» (1)
@@ -533,27 +547,3 @@ _Сформировано: 2026-12-08_
 ### Сменилась дата «Обновлено» (1)
 - **Отчёт «Платное хранение»**: 18.05.2026 → 04.09.2026
   https://seller.wildberries.ru/instructions/ru/by/material/paid-storage-report-belarus
-
-
-## 2026-09-09
-### Сменилась дата «Обновлено» (6)
-- **Проекты и каналы коммуникации Wildberries**: 12.08.2026 → 09.09.2026
-  https://seller.wildberries.ru/instructions/ru/by/material/A-256
-- **Отчёт «Сравнение карточек»**: 03.09.2026 → 08.09.2026
-  https://seller.wildberries.ru/instructions/ru/by/material/comparison-of-cards-report-belarus
-- **Отчёт «Платное хранение»**: 04.09.2026 → 18.05.2026
-  https://seller.wildberries.ru/instructions/ru/by/material/paid-storage-report-belarus
-- **Отчёт «Воронка продаж. Сравнение с периодом»**: 27.08.2026 → 04.09.2026
-  https://seller.wildberries.ru/instructions/ru/by/material/sales-funnel-report-belarus
-- **Этап 1. Создание поставки**: 04.09.2026 → 08.09.2026
-  https://seller.wildberries.ru/instructions/ru/by/material/step-1-creating-a-supply-belarus
-- **Этап 3б. Отгрузка поставок FBS в ПВЗ**: 24.08.2026 → 08.09.2026
-  https://seller.wildberries.ru/instructions/ru/by/material/step-3b-shipment-of-supplies-to-pick-up-point-fbs-belarus
-
-### Правки без смены даты (1)
-- **Как оформить поставку с товарами, которые подлежат прослеживаемости в Беларуси, по модели FBW**: 2026-09-08T06:54:31.507667Z → 2026-09-08T11:10:55.776228Z
-  https://seller.wildberries.ru/instructions/ru/by/material/delivery-of-goods-with-traceability-in-rb-under-fbw
-
-### Новые статьи (1)
-- **Фото для целевой аудитории: как настроить разные главные фото в карточке** (Обновлено 08.09.2026)
-  https://seller.wildberries.ru/instructions/ru/by/material/two-main-photos-on-the-product-card-by

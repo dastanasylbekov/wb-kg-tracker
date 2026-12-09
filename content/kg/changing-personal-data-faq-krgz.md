@@ -2,7 +2,7 @@
 
 - Адрес: https://seller.wildberries.ru/instructions/ru/kg/material/changing-personal-data-faq-krgz
 - Идентификатор: A-364
-- Обновлено: 2026-05-18T11:08:25.426911Z
+- Обновлено: 2026-12-08T07:50:05.623679Z
 
 ---
 > **Вопрос-ответ**
