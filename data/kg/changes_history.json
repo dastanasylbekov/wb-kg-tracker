@@ -6518,5 +6518,21 @@
     "title": "Частые вопросы по изменению данных продавца",
     "old": "18.05.2026",
     "new": "08.12.2026"
+  },
+  {
+    "run": "2026-12-10",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/kg/material/sales-funnel-part2-kg",
+    "title": "Отчёт «Воронка продаж по WB»",
+    "old": "15.10.2026",
+    "new": "10.12.2026"
+  },
+  {
+    "run": "2026-12-10",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/kg/material/tariff-constructor-options-kg",
+    "title": "Опции конструктора тарифов",
+    "old": "20.11.2026",
+    "new": "10.12.2026"
   }
 ]

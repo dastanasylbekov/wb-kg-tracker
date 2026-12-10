@@ -1,6 +1,14 @@
 # История изменений справки WB — 🇺🇿 Узбекистан — последние 90 дней
 
-_Сформировано: 2026-12-09_
+_Сформировано: 2026-12-10_
+
+## 2026-12-10
+### Сменилась дата «Обновлено» (2)
+- **Отчёт «Воронка продаж по WB»**: 15.10.2026 → 10.12.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/sales-funnel-part2-uz
+- **Опции конструктора тарифов**: 20.11.2026 → 10.12.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/tariff-constructor-options-uz
+
 
 ## 2026-12-09
 ### Сменилась дата «Обновлено» (3)
@@ -589,15 +597,3 @@ _Сформировано: 2026-12-09_
   https://seller.wildberries.ru/instructions/ru/uz/material/cards-comparing-analytics-uz
 - **Этап 3а. Отгрузка поставок по модели «Маркетплейс» (FBS) на склад или в СЦ**: 11.08.2026 → 10.09.2026
   https://seller.wildberries.ru/instructions/ru/uz/material/step-3a-shipment-to-a-warehouse-or-sc-via-fbs-uzbekistan
-
-
-## 2026-09-10
-### Сменилась дата «Обновлено» (2)
-- **Как изменить адрес электронной почты для двухфакторной аутентификации**: 18.05.2026 → 09.09.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/how-to-change-email-uz
-- **Как изменить номер телефона**: 28.05.2026 → 09.09.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/how-to-change-phone-number-uz
-
-### Новые статьи (1)
-- **Фото для целевой аудитории: как настроить разные главные фото в карточке** (Обновлено 08.09.2026)
-  https://seller.wildberries.ru/instructions/ru/uz/material/two-main-photos-on-the-product-card-uz

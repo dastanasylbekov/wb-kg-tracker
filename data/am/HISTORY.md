@@ -1,6 +1,12 @@
 # История изменений справки WB — 🇦🇲 Армения — последние 90 дней
 
-_Сформировано: 2026-12-09_
+_Сформировано: 2026-12-10_
+
+## 2026-12-10
+### Сменилась дата «Обновлено» (1)
+- **Опции конструктора тарифов**: 14.07.2026 → 10.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/tariff-constructor-options-armenia
+
 
 ## 2026-12-09
 ### Сменилась дата «Обновлено» (1)
@@ -593,9 +599,3 @@ _Сформировано: 2026-12-09_
   https://seller.wildberries.ru/instructions/ru/am/material/events-calendar-am
 - **Этап 3б. Отгрузка поставок FBS в ПВЗ**: 24.08.2026 → 10.09.2026
   https://seller.wildberries.ru/instructions/ru/am/material/step-3b-shipment-of-supplies-to-pick-up-point-fbs-armenia
-
-
-## 2026-09-10
-### Сменилась дата «Обновлено» (1)
-- **Отчёт «Сравнение карточек»**: 08.09.2026 → 03.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/cards-comparing-analytics-am

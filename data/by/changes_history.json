@@ -6238,5 +6238,13 @@
     "title": "Как подключиться по API через OAuth 2.0",
     "old": "28.05.2026",
     "new": "07.12.2026"
+  },
+  {
+    "run": "2026-12-10",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/by/material/sales-funnel-part2-belarus",
+    "title": "Отчёт «Воронка продаж по WB»",
+    "old": "15.10.2026",
+    "new": "10.12.2026"
   }
 ]

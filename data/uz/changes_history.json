@@ -6342,5 +6342,21 @@
     "title": "Габариты товаров",
     "old": "11.08.2026",
     "new": "03.12.2026"
+  },
+  {
+    "run": "2026-12-10",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/uz/material/sales-funnel-part2-uz",
+    "title": "Отчёт «Воронка продаж по WB»",
+    "old": "15.10.2026",
+    "new": "10.12.2026"
+  },
+  {
+    "run": "2026-12-10",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/uz/material/tariff-constructor-options-uz",
+    "title": "Опции конструктора тарифов",
+    "old": "20.11.2026",
+    "new": "10.12.2026"
   }
 ]

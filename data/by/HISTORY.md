@@ -1,6 +1,12 @@
 # История изменений справки WB — 🇧🇾 Беларусь — последние 90 дней
 
-_Сформировано: 2026-12-09_
+_Сформировано: 2026-12-10_
+
+## 2026-12-10
+### Сменилась дата «Обновлено» (1)
+- **Отчёт «Воронка продаж по WB»**: 15.10.2026 → 10.12.2026
+  https://seller.wildberries.ru/instructions/ru/by/material/sales-funnel-part2-belarus
+
 
 ## 2026-12-09
 ### Сменилась дата «Обновлено» (2)
@@ -541,9 +547,3 @@ _Сформировано: 2026-12-09_
   https://seller.wildberries.ru/instructions/ru/by/material/step-3b-shipment-of-supplies-to-pick-up-point-fbs-belarus
 - **«Помощник»: аналитика и данные по вашим товарам**: 14.07.2026 → 10.09.2026
   https://seller.wildberries.ru/instructions/ru/by/material/wbot-analytics-in-the-app-by
-
-
-## 2026-09-10
-### Сменилась дата «Обновлено» (1)
-- **Отчёт «Платное хранение»**: 18.05.2026 → 04.09.2026
-  https://seller.wildberries.ru/instructions/ru/by/material/paid-storage-report-belarus
