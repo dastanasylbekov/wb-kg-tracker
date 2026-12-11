@@ -1,12 +1,12 @@
-# Изменения справки WB — 🇺🇿 Узбекистан — 2026-12-10
+# Изменения справки WB — 🇺🇿 Узбекистан — 2026-12-11
 
-_Прогон: 2026-12-11 00:23 (Бишкек)_
+_Прогон: 2026-12-12 01:43 (Бишкек)_
 
 ## Сменилась дата «Обновлено» (2)
-- **Отчёт «Воронка продаж по WB»**: 15.10.2026 → 10.12.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/sales-funnel-part2-uz
-  Текст статьи: `content/uz/sales-funnel-part2-uz.md`
-- **Опции конструктора тарифов**: 20.11.2026 → 10.12.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/tariff-constructor-options-uz
-  Текст статьи: `content/uz/tariff-constructor-options-uz.md`
+- **Как работать с заказами по модели «Витрина» (DBS)**: 24.11.2026 → 11.12.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/how-to-work-with-dbs-orders-uzbekistan
+  Текст статьи: `content/uz/how-to-work-with-dbs-orders-uzbekistan.md`
+- **Как работать с заказами по модели «Витрина экспресс» (EDBS)**: 24.11.2026 → 11.12.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/how-to-work-with-edbs-uzbekistan
+  Текст статьи: `content/uz/how-to-work-with-edbs-uzbekistan.md`
 

@@ -6246,5 +6246,21 @@
     "title": "Отчёт «Воронка продаж по WB»",
     "old": "15.10.2026",
     "new": "10.12.2026"
+  },
+  {
+    "run": "2026-12-11",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/by/material/how-to-manage-orders-in-fbs-by",
+    "title": "Как работать с заказами по модели «Витрина» (DBS)",
+    "old": "24.11.2026",
+    "new": "11.12.2026"
+  },
+  {
+    "run": "2026-12-11",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/by/material/how-to-work-with-edbs-in-belarus",
+    "title": "Как работать с заказами по модели «Витрина экспресс» (EDBS)",
+    "old": "25.11.2026",
+    "new": "11.12.2026"
   }
 ]

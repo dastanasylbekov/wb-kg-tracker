@@ -1,6 +1,14 @@
 # История изменений справки WB — 🇹🇯 Таджикистан — последние 90 дней
 
-_Сформировано: 2026-12-10_
+_Сформировано: 2026-12-11_
+
+## 2026-12-11
+### Сменилась дата «Обновлено» (2)
+- **Как работать с заказами по модели «Витрина» (DBS)**: 25.11.2026 → 11.12.2026
+  https://seller.wildberries.ru/instructions/ru/tj/material/how-to-manage-orders-in-dbs-tadj
+- **Как работать с заказами по модели «Витрина экспресс» (EDBS)**: 25.11.2026 → 11.12.2026
+  https://seller.wildberries.ru/instructions/ru/tj/material/how-to-work-with-edbs-tajikistan
+
 
 ## 2026-12-08
 ### Сменилась дата «Обновлено» (1)
@@ -288,9 +296,3 @@ _Сформировано: 2026-12-10_
   https://seller.wildberries.ru/instructions/ru/tj/material/step-three-fbw-shipment-preparation-tj
 - **Этап 3б. Отгрузка поставок FBS в ПВЗ**: 07.09.2026 → 11.09.2026
   https://seller.wildberries.ru/instructions/ru/tj/material/step3b-shipping-fbs-deliveries-to-the-pickup-point-tj
-
-
-## 2026-09-11
-### Сменилась дата «Обновлено» (1)
-- **Этап 3а. Отгрузка поставок по модели «Маркетплейс» (FBS) в пункт отгрузки**: 04.09.2026 → 10.09.2026
-  https://seller.wildberries.ru/instructions/ru/tj/material/step-3-delivery-fbs-orders-to-a-warehouse-tj

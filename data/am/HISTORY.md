@@ -1,6 +1,16 @@
 # История изменений справки WB — 🇦🇲 Армения — последние 90 дней
 
-_Сформировано: 2026-12-10_
+_Сформировано: 2026-12-11_
+
+## 2026-12-11
+### Сменилась дата «Обновлено» (3)
+- **Как работать с заказами по модели «Витрина» (DBS)**: 25.11.2026 → 11.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/how-to-work-with-dbs-orders-armenia
+- **Как работать с заказами по модели «Витрина экспресс» (EDBS)**: 25.11.2026 → 11.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/how-to-work-with-edbs-orders-in-armenia
+- **Отчёт «Воронка продаж по WB»**: 15.10.2026 → 10.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/sales-funnel-part2-am
+
 
 ## 2026-12-10
 ### Сменилась дата «Обновлено» (1)
@@ -588,14 +598,4 @@ _Сформировано: 2026-12-10_
 - **Этап 3а. Отгрузка поставок по модели «Маркетплейс» (FBS) на склад или в СЦ**: 14.07.2026 → 10.09.2026
   https://seller.wildberries.ru/instructions/ru/am/material/step-3a-shipment-to-a-warehouse-or-sc-via-fbs-armenia
 - **Этап 3б. Отгрузка поставок FBS в ПВЗ**: 10.09.2026 → 11.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/step-3b-shipment-of-supplies-to-pick-up-point-fbs-armenia
-
-
-## 2026-09-11
-### Сменилась дата «Обновлено» (3)
-- **Отчёт «Сравнение карточек»**: 03.09.2026 → 08.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/cards-comparing-analytics-am
-- **Отчёт «Календарь событий»**: 03.09.2026 → 10.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/events-calendar-am
-- **Этап 3б. Отгрузка поставок FBS в ПВЗ**: 24.08.2026 → 10.09.2026
   https://seller.wildberries.ru/instructions/ru/am/material/step-3b-shipment-of-supplies-to-pick-up-point-fbs-armenia
