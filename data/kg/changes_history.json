@@ -6534,5 +6534,29 @@
     "title": "Опции конструктора тарифов",
     "old": "20.11.2026",
     "new": "10.12.2026"
+  },
+  {
+    "run": "2026-12-14",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/kg/material/how-to-work-with-dbs-orders-kyrgyzstan",
+    "title": "Как работать с заказами по модели «Витрина» (DBS)",
+    "old": "24.11.2026",
+    "new": "11.12.2026"
+  },
+  {
+    "run": "2026-12-14",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/kg/material/how-to-work-with-edbs-kyrgyzstan",
+    "title": "Как работать с заказами по модели «Витрина экспресс» (EDBS)",
+    "old": "24.11.2026",
+    "new": "11.12.2026"
+  },
+  {
+    "run": "2026-12-14",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/kg/material/wbot-analytics-in-the-app-kg",
+    "title": "«Помощник»: аналитика и данные по вашим товарам",
+    "old": "24.09.2026",
+    "new": "14.12.2026"
   }
 ]

@@ -1,6 +1,16 @@
 # История изменений справки WB — 🇦🇲 Армения — последние 90 дней
 
-_Сформировано: 2026-12-11_
+_Сформировано: 2026-12-14_
+
+## 2026-12-14
+### Сменилась дата «Обновлено» (3)
+- **Как подключиться по API через токен**: 07.12.2026 → 11.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/api-integration-with-token-ar
+- **Категории данных WB API: как выбрать нужные для вашей интеграции**: 26.08.2026 → 14.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/wb-api-data-categories-am
+- **«Помощник»: аналитика и данные по вашим товарам**: 07.12.2026 → 14.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/wbot-analytics-in-the-app-am
+
 
 ## 2026-12-11
 ### Сменилась дата «Обновлено» (3)
@@ -587,15 +597,3 @@ _Сформировано: 2026-12-11_
   https://seller.wildberries.ru/instructions/ru/am/material/wbot-analytics-in-the-app-am
 - **Ограничения по весу и габаритам товаров для разных моделей продаж**: 04.09.2026 → 11.09.2026
   https://seller.wildberries.ru/instructions/ru/am/material/weight-and-size-restrictions-for-sales-models-armenia
-
-
-## 2026-09-14
-### Сменилась дата «Обновлено» (4)
-- **Подписка «Джем»: как подключить, управлять и отключить**: 23.07.2026 → 10.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/jam-subscription-am
-- **Отчёт «Лента заказов»**: 04.09.2026 → 11.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/order-feed-report-by
-- **Этап 3а. Отгрузка поставок по модели «Маркетплейс» (FBS) на склад или в СЦ**: 14.07.2026 → 10.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/step-3a-shipment-to-a-warehouse-or-sc-via-fbs-armenia
-- **Этап 3б. Отгрузка поставок FBS в ПВЗ**: 10.09.2026 → 11.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/step-3b-shipment-of-supplies-to-pick-up-point-fbs-armenia

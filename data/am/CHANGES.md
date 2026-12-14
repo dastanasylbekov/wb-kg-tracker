@@ -1,15 +1,15 @@
-# Изменения справки WB — 🇦🇲 Армения — 2026-12-11
+# Изменения справки WB — 🇦🇲 Армения — 2026-12-14
 
-_Прогон: 2026-12-12 01:38 (Бишкек)_
+_Прогон: 2026-12-15 01:16 (Бишкек)_
 
 ## Сменилась дата «Обновлено» (3)
-- **Как работать с заказами по модели «Витрина» (DBS)**: 25.11.2026 → 11.12.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/how-to-work-with-dbs-orders-armenia
-  Текст статьи: `content/am/how-to-work-with-dbs-orders-armenia.md`
-- **Как работать с заказами по модели «Витрина экспресс» (EDBS)**: 25.11.2026 → 11.12.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/how-to-work-with-edbs-orders-in-armenia
-  Текст статьи: `content/am/how-to-work-with-edbs-orders-in-armenia.md`
-- **Отчёт «Воронка продаж по WB»**: 15.10.2026 → 10.12.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/sales-funnel-part2-am
-  Текст статьи: `content/am/sales-funnel-part2-am.md`
+- **Как подключиться по API через токен**: 07.12.2026 → 11.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/api-integration-with-token-ar
+  Текст статьи: `content/am/api-integration-with-token-ar.md`
+- **Категории данных WB API: как выбрать нужные для вашей интеграции**: 26.08.2026 → 14.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/wb-api-data-categories-am
+  Текст статьи: `content/am/wb-api-data-categories-am.md`
+- **«Помощник»: аналитика и данные по вашим товарам**: 07.12.2026 → 14.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/wbot-analytics-in-the-app-am
+  Текст статьи: `content/am/wbot-analytics-in-the-app-am.md`
 
