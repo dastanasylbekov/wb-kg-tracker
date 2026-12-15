@@ -1,6 +1,16 @@
 # История изменений справки WB — 🇦🇲 Армения — последние 90 дней
 
-_Сформировано: 2026-12-14_
+_Сформировано: 2026-12-15_
+
+## 2026-12-15
+### Сменилась дата «Обновлено» (3)
+- **Как подключиться по API через токен**: 11.12.2026 → 14.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/api-integration-with-token-ar
+- **Отчёт «Сравнение карточек»**: 04.12.2026 → 15.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/cards-comparing-analytics-am
+- **Как подключиться по API через OAuth 2.0**: 07.12.2026 → 14.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/oauth20-api-integration-ar
+
 
 ## 2026-12-14
 ### Сменилась дата «Обновлено» (3)
@@ -589,11 +599,3 @@ _Сформировано: 2026-12-14_
 ### Сменилась дата «Обновлено» (1)
 - **Как увеличить лимиты сервисов подписки «Джем»**: 13.07.2026 → 10.09.2026
   https://seller.wildberries.ru/instructions/ru/am/material/how-to-increase-limits-jam-services-am
-
-
-## 2026-09-15
-### Сменилась дата «Обновлено» (2)
-- **«Помощник»: аналитика и данные по вашим товарам**: 28.08.2026 → 10.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/wbot-analytics-in-the-app-am
-- **Ограничения по весу и габаритам товаров для разных моделей продаж**: 04.09.2026 → 11.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/weight-and-size-restrictions-for-sales-models-armenia

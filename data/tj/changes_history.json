@@ -2054,5 +2054,13 @@
     "title": "Как работать с заказами по модели «Витрина» (DBS)",
     "old": "11.12.2026",
     "new": "25.11.2026"
+  },
+  {
+    "run": "2026-12-15",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/tj/material/how-to-manage-orders-in-dbs-tadj",
+    "title": "Как работать с заказами по модели «Витрина» (DBS)",
+    "old": "25.11.2026",
+    "new": "11.12.2026"
   }
 ]

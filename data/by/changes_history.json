@@ -6302,5 +6302,37 @@
     "title": "«Помощник»: аналитика и данные по вашим товарам",
     "old": "24.09.2026",
     "new": "14.12.2026"
+  },
+  {
+    "run": "2026-12-15",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/by/material/api-integration-with-token-by",
+    "title": "Как подключиться по API через токен",
+    "old": "11.12.2026",
+    "new": "14.12.2026"
+  },
+  {
+    "run": "2026-12-15",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/by/material/comparison-of-cards-report-belarus",
+    "title": "Отчёт «Сравнение карточек»",
+    "old": "04.12.2026",
+    "new": "15.12.2026"
+  },
+  {
+    "run": "2026-12-15",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/by/material/wb-api-data-categories-by",
+    "title": "Категории данных WB API: как выбрать нужные для вашей интеграции",
+    "old": "14.12.2026",
+    "new": "11.12.2026"
+  },
+  {
+    "run": "2026-12-15",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/by/material/wbot-analytics-in-the-app-by",
+    "title": "«Помощник»: аналитика и данные по вашим товарам",
+    "old": "14.12.2026",
+    "new": "24.09.2026"
   }
 ]

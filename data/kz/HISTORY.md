@@ -1,6 +1,14 @@
 # История изменений справки WB — 🇰🇿 Казахстан — последние 90 дней
 
-_Сформировано: 2026-12-14_
+_Сформировано: 2026-12-15_
+
+## 2026-12-15
+### Сменилась дата «Обновлено» (2)
+- **Отчёт «Сравнение карточек»**: 04.12.2026 → 15.12.2026
+  https://seller.wildberries.ru/instructions/ru/kz/material/comparison-of-cards-report-kazakhstan
+- **«Помощник»: аналитика и данные по вашим товарам**: 24.09.2026 → 14.12.2026
+  https://seller.wildberries.ru/instructions/ru/kz/material/wbot-analytics-in-the-app-kz
+
 
 ## 2026-12-14
 ### Сменилась дата «Обновлено» (2)
@@ -552,9 +560,3 @@ _Сформировано: 2026-12-14_
   https://seller.wildberries.ru/instructions/ru/kz/material/order-feed-report-kz
 - **Отчёт «Поисковые запросы: ваши товары»**: 04.09.2026 → 16.09.2026
   https://seller.wildberries.ru/instructions/ru/kz/material/search-queries-report-kazakhstan
-
-
-## 2026-09-15
-### Сменилась дата «Обновлено» (1)
-- **Как увеличить лимиты сервисов подписки «Джем»**: 13.07.2026 → 10.09.2026
-  https://seller.wildberries.ru/instructions/ru/kz/material/how-to-increase-limits-of-the-jam-services-kz

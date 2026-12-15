@@ -1,12 +1,12 @@
-# Изменения справки WB — 🇰🇿 Казахстан — 2026-12-14
+# Изменения справки WB — 🇰🇿 Казахстан — 2026-12-15
 
-_Прогон: 2026-12-15 01:10 (Бишкек)_
+_Прогон: 2026-12-16 05:09 (Бишкек)_
 
 ## Сменилась дата «Обновлено» (2)
-- **Как работать с заказами по модели «Витрина» (DBS)**: 24.11.2026 → 11.12.2026
-  https://seller.wildberries.ru/instructions/ru/kz/material/dbs-orders-management-kz
-  Текст статьи: `content/kz/dbs-orders-management-kz.md`
-- **Как работать с заказами по модели «Витрина экспресс» (EDBS)**: 24.11.2026 → 11.12.2026
-  https://seller.wildberries.ru/instructions/ru/kz/material/how-to-work-with-edbs-in-kazakhstan
-  Текст статьи: `content/kz/how-to-work-with-edbs-in-kazakhstan.md`
+- **Отчёт «Сравнение карточек»**: 04.12.2026 → 15.12.2026
+  https://seller.wildberries.ru/instructions/ru/kz/material/comparison-of-cards-report-kazakhstan
+  Текст статьи: `content/kz/comparison-of-cards-report-kazakhstan.md`
+- **«Помощник»: аналитика и данные по вашим товарам**: 24.09.2026 → 14.12.2026
+  https://seller.wildberries.ru/instructions/ru/kz/material/wbot-analytics-in-the-app-kz
+  Текст статьи: `content/kz/wbot-analytics-in-the-app-kz.md`
 

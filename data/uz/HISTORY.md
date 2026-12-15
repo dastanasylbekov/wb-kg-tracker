@@ -1,6 +1,20 @@
 # История изменений справки WB — 🇺🇿 Узбекистан — последние 90 дней
 
-_Сформировано: 2026-12-14_
+_Сформировано: 2026-12-15_
+
+## 2026-12-15
+### Сменилась дата «Обновлено» (3)
+- **Отчёт «Сравнение карточек»**: 04.12.2026 → 15.12.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/cards-comparing-analytics-uz
+- **Аналитика продавца**: 18.05.2026 → 15.12.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/sellers-analytics-uzbekistan
+- **«Помощник»: аналитика и данные по вашим товарам**: 24.09.2026 → 14.12.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/wbot-analytics-in-the-app-uz
+
+### Новые статьи (1)
+- **Индекс цен** (Обновлено 15.12.2026)
+  https://seller.wildberries.ru/instructions/ru/uz/material/price-index-uz
+
 
 ## 2026-12-11
 ### Сменилась дата «Обновлено» (2)
@@ -563,17 +577,3 @@ _Сформировано: 2026-12-14_
   https://seller.wildberries.ru/instructions/ru/uz/material/jam-subscription-uz
 - **Отчёт «Лента заказов»**: 04.09.2026 → 11.09.2026
   https://seller.wildberries.ru/instructions/ru/uz/material/order-feed-report-uz
-
-
-## 2026-09-15
-### Сменилась дата «Обновлено» (5)
-- **Отчёт «Еженедельная динамика и анализ продаж»**: 10.06.2026 → 04.09.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/daily-dynamics-and-sales-analysis-report-uzbekistan
-- **Отчёт «Календарь событий»**: 10.09.2026 → 03.09.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/events-calendar-uzb
-- **Как увеличить лимиты сервисов подписки «Джем»**: 10.09.2026 → 13.07.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/how-to-increase-limits-of-the-jam-services-uz
-- **Отчёт «Лента заказов»**: 11.09.2026 → 04.09.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/order-feed-report-uz
-- **Этап 4. Доставка поставки на склад**: 03.09.2026 → 04.09.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/step-4-delivery-of-supplies-to-warehouse-uzbekistan

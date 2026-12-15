@@ -6558,5 +6558,21 @@
     "title": "«Помощник»: аналитика и данные по вашим товарам",
     "old": "24.09.2026",
     "new": "14.12.2026"
+  },
+  {
+    "run": "2026-12-15",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/kg/material/sellers-analytics-kyrgyzstan",
+    "title": "Аналитика продавца",
+    "old": "18.05.2026",
+    "new": "15.12.2026"
+  },
+  {
+    "run": "2026-12-15",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/kg/material/wbot-analytics-in-the-app-kg",
+    "title": "«Помощник»: аналитика и данные по вашим товарам",
+    "old": "14.12.2026",
+    "new": "24.09.2026"
   }
 ]

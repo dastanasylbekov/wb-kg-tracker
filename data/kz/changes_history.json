@@ -6110,5 +6110,21 @@
     "title": "Как работать с заказами по модели «Витрина экспресс» (EDBS)",
     "old": "24.11.2026",
     "new": "11.12.2026"
+  },
+  {
+    "run": "2026-12-15",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/kz/material/comparison-of-cards-report-kazakhstan",
+    "title": "Отчёт «Сравнение карточек»",
+    "old": "04.12.2026",
+    "new": "15.12.2026"
+  },
+  {
+    "run": "2026-12-15",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/kz/material/wbot-analytics-in-the-app-kz",
+    "title": "«Помощник»: аналитика и данные по вашим товарам",
+    "old": "24.09.2026",
+    "new": "14.12.2026"
   }
 ]
