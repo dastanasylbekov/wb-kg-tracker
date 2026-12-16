@@ -1,6 +1,14 @@
 # История изменений справки WB — 🇰🇬 Кыргызстан — последние 90 дней
 
-_Сформировано: 2026-12-15_
+_Сформировано: 2026-12-16_
+
+## 2026-12-16
+### Сменилась дата «Обновлено» (2)
+- **Аналитика продавца**: 15.12.2026 → 18.05.2026
+  https://seller.wildberries.ru/instructions/ru/kg/material/sellers-analytics-kyrgyzstan
+- **«Помощник»: аналитика и данные по вашим товарам**: 24.09.2026 → 14.12.2026
+  https://seller.wildberries.ru/instructions/ru/kg/material/wbot-analytics-in-the-app-kg
+
 
 ## 2026-12-15
 ### Сменилась дата «Обновлено» (2)
@@ -566,9 +574,3 @@ _Сформировано: 2026-12-15_
 ### Сменилась дата «Обновлено» (1)
 - **Отчёт «Поисковые запросы: ваши товары»**: 04.09.2026 → 16.09.2026
   https://seller.wildberries.ru/instructions/ru/kg/material/search-queries-report-kyrgyzstan
-
-
-## 2026-09-16
-### Сменилась дата «Обновлено» (1)
-- **Отчёт «Лента заказов»**: 04.09.2026 → 11.09.2026
-  https://seller.wildberries.ru/instructions/ru/kg/material/order-feed-report-kg

@@ -1,6 +1,14 @@
 # История изменений справки WB — 🇦🇲 Армения — последние 90 дней
 
-_Сформировано: 2026-12-15_
+_Сформировано: 2026-12-16_
+
+## 2026-12-16
+### Сменилась дата «Обновлено» (2)
+- **Отчёт по возвратам и перемещению товаров**: 26.10.2026 → 16.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/returns-and-movement-of-goods-report-armenia
+- **Аналитика продавца**: 18.05.2026 → 15.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/sellers-analytics-armenia
+
 
 ## 2026-12-15
 ### Сменилась дата «Обновлено» (3)
@@ -593,9 +601,3 @@ _Сформировано: 2026-12-15_
   https://seller.wildberries.ru/instructions/ru/am/material/search-queries-report-am
 - **Продажа табачной продукции на Wildberries в Армении**: 18.05.2026 → 16.09.2026
   https://seller.wildberries.ru/instructions/ru/am/material/selling-tobacco-products-on-wildberries-in-armenia
-
-
-## 2026-09-16
-### Сменилась дата «Обновлено» (1)
-- **Как увеличить лимиты сервисов подписки «Джем»**: 13.07.2026 → 10.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/how-to-increase-limits-jam-services-am

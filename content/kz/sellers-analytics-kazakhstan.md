@@ -2,7 +2,7 @@
 
 - Адрес: https://seller.wildberries.ru/instructions/ru/kz/material/sellers-analytics-kazakhstan
 - Идентификатор: A-1257
-- Обновлено: 2026-05-18T11:09:03.027675Z
+- Обновлено: 2026-12-15T08:45:04.77745Z
 
 ---
 > **Примечание**
@@ -22,6 +22,8 @@
 По умолчанию в разделе «Аналитика продавца» открыта вкладка «Сводка», где можно найти основную информацию и графики с переключаемыми параметрами. Этот экран позволяет быстро просмотреть аналитические данные и оценить ситуацию.
 
 ![image.png](https://static-basket-02.wbbasket.ru/vol20/article-static/cec66b27-ec33-4db1-adc6-019ab018cab6.webp)
+
+Подробнее о вкладке «Сводка» читайте в [инструкции](https://seller.wildberries.kz/instructions/ru/kz/material/analytics-summary-kazakhstan?goBackOption=prevRoute&categoryId=0197116c-6506-7ad2-8ea8-071c7d4f3d53).
 
 Если нужен более детальный взгляд, с экрана сводки легко перейти в любой отчёт. Меню вкладок остаётся под рукой на всех экранах раздела.
 

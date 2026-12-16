@@ -1,6 +1,17 @@
 # История изменений справки WB — 🇺🇿 Узбекистан — последние 90 дней
 
-_Сформировано: 2026-12-15_
+_Сформировано: 2026-12-16_
+
+## 2026-12-16
+### Сменилась дата «Обновлено» (2)
+- **Возврат товара со склада Wildberries продавцу**: 19.10.2026 → 16.12.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/return-of-goods-from-wildberries-warehouse-to-the-seller-uzbekistan
+- **Аналитика продавца**: 15.12.2026 → 18.05.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/sellers-analytics-uzbekistan
+
+### Исчезли статьи (1)
+- ~~Индекс цен~~  https://seller.wildberries.ru/instructions/ru/uz/material/price-index-uz
+
 
 ## 2026-12-15
 ### Сменилась дата «Обновлено» (3)
@@ -565,15 +576,3 @@ _Сформировано: 2026-12-15_
   https://seller.wildberries.ru/instructions/ru/uz/material/order-feed-report-uz
 - **Отчёт «Поисковые запросы: ваши товары»**: 04.09.2026 → 16.09.2026
   https://seller.wildberries.ru/instructions/ru/uz/material/search-queries-report-uz
-
-
-## 2026-09-16
-### Сменилась дата «Обновлено» (4)
-- **Отчёт «Календарь событий»**: 03.09.2026 → 10.09.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/events-calendar-uzb
-- **Как увеличить лимиты сервисов подписки «Джем»**: 13.07.2026 → 10.09.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/how-to-increase-limits-of-the-jam-services-uz
-- **Подписка «Джем»: как подключить, управлять и отключить**: 27.07.2026 → 10.09.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/jam-subscription-uz
-- **Отчёт «Лента заказов»**: 04.09.2026 → 11.09.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/order-feed-report-uz

@@ -2,7 +2,7 @@
 
 - Адрес: https://seller.wildberries.ru/instructions/ru/kg/material/sellers-analytics-kyrgyzstan
 - Идентификатор: A-1256
-- Обновлено: 2026-12-15T08:44:07.127803Z
+- Обновлено: 2026-05-18T11:09:02.744961Z
 
 ---
 > **Примечание**
@@ -22,8 +22,6 @@
 По умолчанию в разделе «Аналитика продавца» открыта вкладка «Сводка», где можно найти основную информацию и графики с переключаемыми параметрами. Этот экран позволяет быстро просмотреть аналитические данные и оценить ситуацию.
 
 ![image.png](https://static-basket-02.wbbasket.ru/vol20/article-static/2993a678-2fc0-4e5e-a31d-54fe6cc3c95a.webp)
-
-Подробнее о вкладке «Сводка» читайте в [инструкции](https://seller.wildberries.kg/instructions/ru/kg/material/analytics-summary-kyrgyzstan?goBackOption=prevRoute&categoryId=01970d62-aa6c-7ed6-ac06-af29870a1645).
 
 Если нужен более детальный взгляд, с экрана сводки легко перейти в любой отчёт. Меню вкладок остаётся под рукой на всех экранах раздела.
 

@@ -6334,5 +6334,29 @@
     "title": "«Помощник»: аналитика и данные по вашим товарам",
     "old": "14.12.2026",
     "new": "24.09.2026"
+  },
+  {
+    "run": "2026-12-16",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/by/material/sellers-analytics-belarus",
+    "title": "Аналитика продавца",
+    "old": "18.05.2026",
+    "new": "15.12.2026"
+  },
+  {
+    "run": "2026-12-16",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/by/material/wb-api-data-categories-by",
+    "title": "Категории данных WB API: как выбрать нужные для вашей интеграции",
+    "old": "11.12.2026",
+    "new": "14.12.2026"
+  },
+  {
+    "run": "2026-12-16",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/by/material/wbot-analytics-in-the-app-by",
+    "title": "«Помощник»: аналитика и данные по вашим товарам",
+    "old": "24.09.2026",
+    "new": "14.12.2026"
   }
 ]
