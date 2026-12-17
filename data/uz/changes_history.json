@@ -6430,5 +6430,37 @@
     "title": "Индекс цен",
     "old": "15.12.2026",
     "new": null
+  },
+  {
+    "run": "2026-12-17",
+    "type": "added",
+    "url": "https://seller.wildberries.ru/instructions/ru/uz/material/price-index-uz",
+    "title": "Индекс цен",
+    "old": null,
+    "new": "15.12.2026"
+  },
+  {
+    "run": "2026-12-17",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/uz/material/income-and-expenses-report-uz",
+    "title": "Отчёт «Показатели»",
+    "old": "19.11.2026",
+    "new": "16.12.2026"
+  },
+  {
+    "run": "2026-12-17",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/uz/material/return-of-goods-from-wildberries-warehouse-to-the-seller-uzbekistan",
+    "title": "Возврат товара со склада Wildberries продавцу",
+    "old": "16.12.2026",
+    "new": "19.10.2026"
+  },
+  {
+    "run": "2026-12-17",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/uz/material/wbot-analytics-in-the-app-uz",
+    "title": "«Помощник»: аналитика и данные по вашим товарам",
+    "old": "14.12.2026",
+    "new": "24.09.2026"
   }
 ]

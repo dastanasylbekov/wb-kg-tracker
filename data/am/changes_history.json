@@ -6454,5 +6454,37 @@
     "title": "Аналитика продавца",
     "old": "18.05.2026",
     "new": "15.12.2026"
+  },
+  {
+    "run": "2026-12-17",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/am/material/api-integration-with-token-ar",
+    "title": "Как подключиться по API через токен",
+    "old": "14.12.2026",
+    "new": "07.12.2026"
+  },
+  {
+    "run": "2026-12-17",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/am/material/income-and-expenses-report-am",
+    "title": "Отчёт «Показатели»",
+    "old": "19.11.2026",
+    "new": "16.12.2026"
+  },
+  {
+    "run": "2026-12-17",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/am/material/jam-subscription-am",
+    "title": "Подписка «Джем»: как подключить, управлять и отключить",
+    "old": "10.09.2026",
+    "new": "16.12.2026"
+  },
+  {
+    "run": "2026-12-17",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/am/material/sellers-analytics-armenia",
+    "title": "Аналитика продавца",
+    "old": "15.12.2026",
+    "new": "18.05.2026"
   }
 ]

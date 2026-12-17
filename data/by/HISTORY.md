@@ -1,6 +1,18 @@
 # История изменений справки WB — 🇧🇾 Беларусь — последние 90 дней
 
-_Сформировано: 2026-12-16_
+_Сформировано: 2026-12-17_
+
+## 2026-12-17
+### Сменилась дата «Обновлено» (4)
+- **Отчёт «Показатели»**: 19.11.2026 → 16.12.2026
+  https://seller.wildberries.ru/instructions/ru/by/material/income-and-expenses-report-by
+- **Как подключиться по API через OAuth 2.0**: 14.12.2026 → 07.12.2026
+  https://seller.wildberries.ru/instructions/ru/by/material/oauth20-api-integration-by
+- **Возврат товара со склада Wildberries продавцу**: 19.10.2026 → 16.12.2026
+  https://seller.wildberries.ru/instructions/ru/by/material/return-of-goods-from-wildberries-warehouse-to-the-seller-belarus
+- **Отчёт по возвратам и перемещению товаров**: 26.10.2026 → 16.12.2026
+  https://seller.wildberries.ru/instructions/ru/by/material/returns-and-movement-of-goods-report-belarus
+
 
 ## 2026-12-16
 ### Сменилась дата «Обновлено» (3)
@@ -555,13 +567,3 @@ _Сформировано: 2026-12-16_
   https://seller.wildberries.ru/instructions/ru/by/material/step-3a-shipment-to-a-warehouse-or-sc-via-fbs-belarus
 - **Этап 3б. Отгрузка поставок FBS в ПВЗ**: 11.09.2026 → 17.09.2026
   https://seller.wildberries.ru/instructions/ru/by/material/step-3b-shipment-of-supplies-to-pick-up-point-fbs-belarus
-
-
-## 2026-09-17
-### Сменилась дата «Обновлено» (3)
-- **Отчёт «Сравнение карточек»**: 08.09.2026 → 16.09.2026
-  https://seller.wildberries.ru/instructions/ru/by/material/comparison-of-cards-report-belarus
-- **Как создать карточку товара**: 03.09.2026 → 16.09.2026
-  https://seller.wildberries.ru/instructions/ru/by/material/how-to-create-a-product-profile-rb
-- **Отчёт «Поисковые запросы: ваши товары»**: 04.09.2026 → 16.09.2026
-  https://seller.wildberries.ru/instructions/ru/by/material/search-queries-report-belarus

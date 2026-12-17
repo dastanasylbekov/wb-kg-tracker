@@ -1,6 +1,18 @@
 # История изменений справки WB — 🇦🇲 Армения — последние 90 дней
 
-_Сформировано: 2026-12-16_
+_Сформировано: 2026-12-17_
+
+## 2026-12-17
+### Сменилась дата «Обновлено» (4)
+- **Как подключиться по API через токен**: 14.12.2026 → 07.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/api-integration-with-token-ar
+- **Отчёт «Показатели»**: 19.11.2026 → 16.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/income-and-expenses-report-am
+- **Подписка «Джем»: как подключить, управлять и отключить**: 10.09.2026 → 16.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/jam-subscription-am
+- **Аналитика продавца**: 15.12.2026 → 18.05.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/sellers-analytics-armenia
+
 
 ## 2026-12-16
 ### Сменилась дата «Обновлено» (2)
@@ -581,23 +593,3 @@ _Сформировано: 2026-12-16_
   https://seller.wildberries.ru/instructions/ru/am/material/step-3a-shipment-to-a-warehouse-or-sc-via-fbs-armenia
 - **Этап 3б. Отгрузка поставок FBS в ПВЗ**: 11.09.2026 → 17.09.2026
   https://seller.wildberries.ru/instructions/ru/am/material/step-3b-shipment-of-supplies-to-pick-up-point-fbs-armenia
-
-
-## 2026-09-17
-### Сменилась дата «Обновлено» (8)
-- **Продажа алкоголя на Wildberries в Армении**: 18.05.2026 → 16.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/alcohol-sale-at-wildberries-in-armenia-ar
-- **Отчёт «Сравнение карточек»**: 08.09.2026 → 16.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/cards-comparing-analytics-am
-- **Экспорт товаров с КИЗ из Армении в Россию**: 18.05.2026 → 16.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/export-of-goods-with-kiz-from-armeni-to-russia
-- **Как создать карточку товара**: 03.09.2026 → 16.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/how-to-create-a-product-card-armenia
-- **Ярлыки для фильтрации товаров**: 18.05.2026 → 17.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/labels-for-filtering-products-armenia
-- **Отчёт «Лента заказов»**: 11.09.2026 → 16.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/order-feed-report-by
-- **Отчёт «Поисковые запросы: ваши товары»**: 04.09.2026 → 16.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/search-queries-report-am
-- **Продажа табачной продукции на Wildberries в Армении**: 18.05.2026 → 16.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/selling-tobacco-products-on-wildberries-in-armenia

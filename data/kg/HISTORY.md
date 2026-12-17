@@ -1,6 +1,16 @@
 # История изменений справки WB — 🇰🇬 Кыргызстан — последние 90 дней
 
-_Сформировано: 2026-12-16_
+_Сформировано: 2026-12-17_
+
+## 2026-12-17
+### Сменилась дата «Обновлено» (3)
+- **Отчёт «Сравнение карточек»**: 04.12.2026 → 15.12.2026
+  https://seller.wildberries.ru/instructions/ru/kg/material/comparison-of-cards-report-kyrgyzstan
+- **Отчёт «Показатели»**: 19.11.2026 → 16.12.2026
+  https://seller.wildberries.ru/instructions/ru/kg/material/income-and-expenses-report-kg
+- **Возврат товара со склада Wildberries продавцу**: 19.10.2026 → 16.12.2026
+  https://seller.wildberries.ru/instructions/ru/kg/material/return-of-goods-from-wildberries-warehouse-to-the-seller-kyrgyzstan
+
 
 ## 2026-12-16
 ### Сменилась дата «Обновлено» (2)
@@ -568,9 +578,3 @@ _Сформировано: 2026-12-16_
 ### Новые статьи (1)
 - **Справочный центр** (Обновлено None)
   https://seller.wildberries.ru/instructions/ru/kg/material/certificates-and-declarations-of-conformity-kyrgyzstan
-
-
-## 2026-09-17
-### Сменилась дата «Обновлено» (1)
-- **Отчёт «Поисковые запросы: ваши товары»**: 04.09.2026 → 16.09.2026
-  https://seller.wildberries.ru/instructions/ru/kg/material/search-queries-report-kyrgyzstan

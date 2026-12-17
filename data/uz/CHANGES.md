@@ -1,15 +1,19 @@
-# Изменения справки WB — 🇺🇿 Узбекистан — 2026-12-16
+# Изменения справки WB — 🇺🇿 Узбекистан — 2026-12-17
 
-_Прогон: 2026-12-16 20:38 (Бишкек)_
+_Прогон: 2026-12-17 15:59 (Бишкек)_
 
-## Сменилась дата «Обновлено» (2)
-- **Возврат товара со склада Wildberries продавцу**: 19.10.2026 → 16.12.2026
+## Сменилась дата «Обновлено» (3)
+- **Отчёт «Показатели»**: 19.11.2026 → 16.12.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/income-and-expenses-report-uz
+  Текст статьи: `content/uz/income-and-expenses-report-uz.md`
+- **Возврат товара со склада Wildberries продавцу**: 16.12.2026 → 19.10.2026
   https://seller.wildberries.ru/instructions/ru/uz/material/return-of-goods-from-wildberries-warehouse-to-the-seller-uzbekistan
   Текст статьи: `content/uz/return-of-goods-from-wildberries-warehouse-to-the-seller-uzbekistan.md`
-- **Аналитика продавца**: 15.12.2026 → 18.05.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/sellers-analytics-uzbekistan
-  Текст статьи: `content/uz/sellers-analytics-uzbekistan.md`
+- **«Помощник»: аналитика и данные по вашим товарам**: 14.12.2026 → 24.09.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/wbot-analytics-in-the-app-uz
+  Текст статьи: `content/uz/wbot-analytics-in-the-app-uz.md`
 
-## Исчезли статьи (1)
-- ~~Индекс цен~~  https://seller.wildberries.ru/instructions/ru/uz/material/price-index-uz
+## Новые статьи (1)
+- **Индекс цен** (Обновлено 15.12.2026)
+  https://seller.wildberries.ru/instructions/ru/uz/material/price-index-uz
 

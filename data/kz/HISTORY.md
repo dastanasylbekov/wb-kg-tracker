@@ -1,6 +1,20 @@
 # История изменений справки WB — 🇰🇿 Казахстан — последние 90 дней
 
-_Сформировано: 2026-12-16_
+_Сформировано: 2026-12-17_
+
+## 2026-12-17
+### Сменилась дата «Обновлено» (5)
+- **Подписка «Джем»: как подключить, управлять и отключить**: 10.09.2026 → 16.12.2026
+  https://seller.wildberries.ru/instructions/ru/kz/material/how-to-activate-djem-kz
+- **Отчёт «Показатели»**: 19.11.2026 → 16.12.2026
+  https://seller.wildberries.ru/instructions/ru/kz/material/income-and-expenses-report-kz
+- **Возврат товара со склада Wildberries продавцу**: 19.10.2026 → 17.12.2026
+  https://seller.wildberries.ru/instructions/ru/kz/material/return-of-goods-from-wildberries-warehouse-to-the-seller-kazakhstan
+- **Отчёт по возвратам и перемещению товаров**: 26.10.2026 → 16.12.2026
+  https://seller.wildberries.ru/instructions/ru/kz/material/returns-and-movement-of-goods-report-kazakhstan
+- **«Помощник»: аналитика и данные по вашим товарам**: 24.09.2026 → 14.12.2026
+  https://seller.wildberries.ru/instructions/ru/kz/material/wbot-analytics-in-the-app-kz
+
 
 ## 2026-12-16
 ### Сменилась дата «Обновлено» (2)
@@ -556,15 +570,3 @@ _Сформировано: 2026-12-16_
   https://seller.wildberries.ru/instructions/ru/kz/material/step-3a-shipment-to-a-warehouse-or-sc-via-fbs-kazakhstan
 - **Этап 3б. Отгрузка поставок FBS в ПВЗ**: 11.09.2026 → 17.09.2026
   https://seller.wildberries.ru/instructions/ru/kz/material/step-3b-shipment-of-supplies-to-pick-up-point-fbs-kazakhstan
-
-
-## 2026-09-17
-### Сменилась дата «Обновлено» (4)
-- **Отчёт «Сравнение карточек»**: 08.09.2026 → 16.09.2026
-  https://seller.wildberries.ru/instructions/ru/kz/material/comparison-of-cards-report-kazakhstan
-- **Как создать карточку товара**: 03.09.2026 → 16.09.2026
-  https://seller.wildberries.ru/instructions/ru/kz/material/how-to-create-a-product-profile-kazakhstan
-- **Отчёт «Лента заказов»**: 11.09.2026 → 16.09.2026
-  https://seller.wildberries.ru/instructions/ru/kz/material/order-feed-report-kz
-- **Отчёт «Поисковые запросы: ваши товары»**: 04.09.2026 → 16.09.2026
-  https://seller.wildberries.ru/instructions/ru/kz/material/search-queries-report-kazakhstan

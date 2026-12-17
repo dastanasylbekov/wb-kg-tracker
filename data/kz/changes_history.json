@@ -6142,5 +6142,45 @@
     "title": "«Помощник»: аналитика и данные по вашим товарам",
     "old": "14.12.2026",
     "new": "24.09.2026"
+  },
+  {
+    "run": "2026-12-17",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/kz/material/how-to-activate-djem-kz",
+    "title": "Подписка «Джем»: как подключить, управлять и отключить",
+    "old": "10.09.2026",
+    "new": "16.12.2026"
+  },
+  {
+    "run": "2026-12-17",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/kz/material/income-and-expenses-report-kz",
+    "title": "Отчёт «Показатели»",
+    "old": "19.11.2026",
+    "new": "16.12.2026"
+  },
+  {
+    "run": "2026-12-17",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/kz/material/return-of-goods-from-wildberries-warehouse-to-the-seller-kazakhstan",
+    "title": "Возврат товара со склада Wildberries продавцу",
+    "old": "19.10.2026",
+    "new": "17.12.2026"
+  },
+  {
+    "run": "2026-12-17",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/kz/material/returns-and-movement-of-goods-report-kazakhstan",
+    "title": "Отчёт по возвратам и перемещению товаров",
+    "old": "26.10.2026",
+    "new": "16.12.2026"
+  },
+  {
+    "run": "2026-12-17",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/kz/material/wbot-analytics-in-the-app-kz",
+    "title": "«Помощник»: аналитика и данные по вашим товарам",
+    "old": "24.09.2026",
+    "new": "14.12.2026"
   }
 ]

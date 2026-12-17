@@ -1,6 +1,20 @@
 # История изменений справки WB — 🇺🇿 Узбекистан — последние 90 дней
 
-_Сформировано: 2026-12-16_
+_Сформировано: 2026-12-17_
+
+## 2026-12-17
+### Сменилась дата «Обновлено» (3)
+- **Отчёт «Показатели»**: 19.11.2026 → 16.12.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/income-and-expenses-report-uz
+- **Возврат товара со склада Wildberries продавцу**: 16.12.2026 → 19.10.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/return-of-goods-from-wildberries-warehouse-to-the-seller-uzbekistan
+- **«Помощник»: аналитика и данные по вашим товарам**: 14.12.2026 → 24.09.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/wbot-analytics-in-the-app-uz
+
+### Новые статьи (1)
+- **Индекс цен** (Обновлено 15.12.2026)
+  https://seller.wildberries.ru/instructions/ru/uz/material/price-index-uz
+
 
 ## 2026-12-16
 ### Сменилась дата «Обновлено» (2)
@@ -566,13 +580,3 @@ _Сформировано: 2026-12-16_
   https://seller.wildberries.ru/instructions/ru/uz/material/seller-support-uzbekistan
 - **Этап 3а. Отгрузка поставок по модели «Маркетплейс» (FBS) на склад или в СЦ**: 10.09.2026 → 17.09.2026
   https://seller.wildberries.ru/instructions/ru/uz/material/step-3a-shipment-to-a-warehouse-or-sc-via-fbs-uzbekistan
-
-
-## 2026-09-17
-### Сменилась дата «Обновлено» (3)
-- **Отчёт «Сравнение карточек»**: 08.09.2026 → 16.09.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/cards-comparing-analytics-uz
-- **Отчёт «Лента заказов»**: 11.09.2026 → 16.09.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/order-feed-report-uz
-- **Отчёт «Поисковые запросы: ваши товары»**: 04.09.2026 → 16.09.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/search-queries-report-uz

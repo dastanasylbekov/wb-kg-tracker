@@ -6590,5 +6590,29 @@
     "title": "«Помощник»: аналитика и данные по вашим товарам",
     "old": "24.09.2026",
     "new": "14.12.2026"
+  },
+  {
+    "run": "2026-12-17",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/kg/material/comparison-of-cards-report-kyrgyzstan",
+    "title": "Отчёт «Сравнение карточек»",
+    "old": "04.12.2026",
+    "new": "15.12.2026"
+  },
+  {
+    "run": "2026-12-17",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/kg/material/income-and-expenses-report-kg",
+    "title": "Отчёт «Показатели»",
+    "old": "19.11.2026",
+    "new": "16.12.2026"
+  },
+  {
+    "run": "2026-12-17",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/kg/material/return-of-goods-from-wildberries-warehouse-to-the-seller-kyrgyzstan",
+    "title": "Возврат товара со склада Wildberries продавцу",
+    "old": "19.10.2026",
+    "new": "16.12.2026"
   }
 ]
