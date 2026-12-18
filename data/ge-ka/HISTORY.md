@@ -1,6 +1,12 @@
 # История изменений справки WB — 🇬🇪 Грузия (ka) — последние 90 дней
 
-_Сформировано: 2026-12-17_
+_Сформировано: 2026-12-18_
+
+## 2026-12-18
+### Сменилась дата «Обновлено» (1)
+- **როგორ დაადგინოთ ფასები და ფასდაკლებები**: 18.5.2026 → 17.12.2026
+  https://seller.wildberries.ge/instructions/ka/ge/material/how-to-set-prices-and-discounts-ge
+
 
 ## 2026-12-08
 ### Сменилась дата «Обновлено» (1)
@@ -94,10 +100,4 @@ _Сформировано: 2026-12-17_
 ## 2026-09-21
 ### Сменилась дата «Обновлено» (1)
 - **სელერების მხარდაჭერა**: None → 18.5.2026
-  https://seller.wildberries.ge/instructions/ka/ge/material/contact-support-desk-for-sellers-ge
-
-
-## 2026-09-18
-### Сменилась дата «Обновлено» (1)
-- **დახმარების ცენტრი**: 18.5.2026 → None
   https://seller.wildberries.ge/instructions/ka/ge/material/contact-support-desk-for-sellers-ge

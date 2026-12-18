@@ -1,6 +1,18 @@
 # История изменений справки WB — 🇹🇯 Таджикистан — последние 90 дней
 
-_Сформировано: 2026-12-17_
+_Сформировано: 2026-12-18_
+
+## 2026-12-18
+### Сменилась дата «Обновлено» (2)
+- **Как устанавливать цены и скидки**: 18.05.2026 → 17.12.2026
+  https://seller.wildberries.ru/instructions/ru/tj/material/how-to-set-prices-and-discounts-tj
+- **Отчёт по возвратам и перемещению товаров**: 21.09.2026 → 17.12.2026
+  https://seller.wildberries.ru/instructions/ru/tj/material/returns-and-item-transfer-perort-tajikistan
+
+### Новые статьи (1)
+- **Агентский НДС** (Обновлено 17.12.2026)
+  https://seller.wildberries.ru/instructions/ru/tj/material/agency-vat-for-tj
+
 
 ## 2026-12-17
 ### Сменилась дата «Обновлено» (1)

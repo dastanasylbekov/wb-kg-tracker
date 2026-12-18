@@ -1,6 +1,32 @@
 # История изменений справки WB — 🇰🇬 Кыргызстан — последние 90 дней
 
-_Сформировано: 2026-12-17_
+_Сформировано: 2026-12-18_
+
+## 2026-12-18
+### Сменилась дата «Обновлено» (8)
+- **Отчёт «Календарь событий»**: 21.09.2026 → 17.12.2026
+  https://seller.wildberries.ru/instructions/ru/kg/material/calendar-of-events-report-kyrgyzstan
+- **Финансовые отчёты для продавцов из Кыргызстана: важные изменения**: 04.06.2026 → 17.12.2026
+  https://seller.wildberries.ru/instructions/ru/kg/material/financial-reports-for-sellers-from-kg
+- **Подписка «Джем»: как подключить, управлять и отключить**: 10.09.2026 → 16.12.2026
+  https://seller.wildberries.ru/instructions/ru/kg/material/how-to-activate-gjem-kg
+- **Минимальный платёж и разный период действия опций**: 12.08.2026 → 17.12.2026
+  https://seller.wildberries.ru/instructions/ru/kg/material/minimum-payment-and-different-periods-of-options-kg
+- **Отчёт «Оценка товара»**: 28.10.2026 → 18.12.2026
+  https://seller.wildberries.ru/instructions/ru/kg/material/product-evaluation-report-kg
+- **Возврат товара со склада Wildberries продавцу**: 16.12.2026 → 17.12.2026
+  https://seller.wildberries.ru/instructions/ru/kg/material/return-of-goods-from-wildberries-warehouse-to-the-seller-kyrgyzstan
+- **Отчёт по возвратам и перемещению товаров**: 26.10.2026 → 16.12.2026
+  https://seller.wildberries.ru/instructions/ru/kg/material/returns-and-movement-of-goods-report-kyrgyzstan
+- **Аналитика продавца**: 18.05.2026 → 15.12.2026
+  https://seller.wildberries.ru/instructions/ru/kg/material/sellers-analytics-kyrgyzstan
+
+### Новые статьи (2)
+- **Удержания** (Обновлено 17.07.2026)
+  https://seller.wildberries.ru/instructions/ru/kg/material/retentions-kg
+- **Коэффициент вознаграждения Wildberries** (Обновлено 17.12.2026)
+  https://seller.wildberries.ru/instructions/ru/kg/material/wildberries-reward-ratio-kg
+
 
 ## 2026-12-17
 ### Сменилась дата «Обновлено» (3)
@@ -556,25 +582,3 @@ _Сформировано: 2026-12-17_
   https://seller.wildberries.ru/instructions/ru/kg/material/step-3a-shipment-to-a-warehouse-or-sc-via-fbs-kyrgyzstan
 - **Этап 3б. Отгрузка поставок FBS в ПВЗ**: 11.09.2026 → 17.09.2026
   https://seller.wildberries.ru/instructions/ru/kg/material/step-3b-shipment-of-supplies-to-pick-up-point-fbs-kyrgyzstan
-
-
-## 2026-09-18
-### Сменилась дата «Обновлено» (7)
-- **Очистка временных файлов: кэша и cookie в браузере**: 18.05.2026 → 18.09.2026
-  https://seller.wildberries.ru/instructions/ru/kg/material/clearing-temporary-files-cache-cookies-in-the-browser-kyrgyzstan
-- **Отчёт «Сравнение карточек»**: 08.09.2026 → 16.09.2026
-  https://seller.wildberries.ru/instructions/ru/kg/material/comparison-of-cards-report-kyrgyzstan
-- **Как создать карточку товара**: 03.09.2026 → 16.09.2026
-  https://seller.wildberries.ru/instructions/ru/kg/material/how-to-create-a-product-profile-kyrgyzstan
-- **Отчёт «Доходы и расходы: показатели»**: 06.08.2026 → 17.09.2026
-  https://seller.wildberries.ru/instructions/ru/kg/material/income-and-expenses-report-kg
-- **Ярлыки для фильтрации товаров**: 18.05.2026 → 18.09.2026
-  https://seller.wildberries.ru/instructions/ru/kg/material/labels-for-filtering-products-kyrgyzstan
-- **Отчёт «Лента заказов»**: 11.09.2026 → 16.09.2026
-  https://seller.wildberries.ru/instructions/ru/kg/material/order-feed-report-kg
-- **Отчёт «Поисковые запросы: ваши товары»**: 16.09.2026 → 04.09.2026
-  https://seller.wildberries.ru/instructions/ru/kg/material/search-queries-report-kyrgyzstan
-
-### Новые статьи (1)
-- **Справочный центр** (Обновлено None)
-  https://seller.wildberries.ru/instructions/ru/kg/material/certificates-and-declarations-of-conformity-kyrgyzstan

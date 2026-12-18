@@ -1,6 +1,16 @@
 # История изменений справки WB — 🇰🇿 Казахстан — последние 90 дней
 
-_Сформировано: 2026-12-17_
+_Сформировано: 2026-12-18_
+
+## 2026-12-18
+### Сменилась дата «Обновлено» (3)
+- **Отчёт «Календарь событий»**: 21.09.2026 → 17.12.2026
+  https://seller.wildberries.ru/instructions/ru/kz/material/calendar-of-events-report-kazakhstan
+- **Минимальный платёж и разный период действия опций**: 12.08.2026 → 17.12.2026
+  https://seller.wildberries.ru/instructions/ru/kz/material/minimum-payment-and-different-periods-of-options-kz
+- **Отчёт «Оценка товара»**: 24.09.2026 → 18.12.2026
+  https://seller.wildberries.ru/instructions/ru/kz/material/product-evaluation-report-kz
+
 
 ## 2026-12-17
 ### Сменилась дата «Обновлено» (5)
@@ -562,11 +572,3 @@ _Сформировано: 2026-12-17_
   https://seller.wildberries.ru/instructions/ru/kz/material/search-queries-report-kazakhstan
 - **Поддержка продавцов**: 27.07.2026 → 18.09.2026
   https://seller.wildberries.ru/instructions/ru/kz/material/seller-support-kazakhstan
-
-
-## 2026-09-18
-### Сменилась дата «Обновлено» (2)
-- **Этап 3а. Отгрузка поставок по модели «Маркетплейс» (FBS) на склад или в СЦ**: 10.09.2026 → 17.09.2026
-  https://seller.wildberries.ru/instructions/ru/kz/material/step-3a-shipment-to-a-warehouse-or-sc-via-fbs-kazakhstan
-- **Этап 3б. Отгрузка поставок FBS в ПВЗ**: 11.09.2026 → 17.09.2026
-  https://seller.wildberries.ru/instructions/ru/kz/material/step-3b-shipment-of-supplies-to-pick-up-point-fbs-kazakhstan

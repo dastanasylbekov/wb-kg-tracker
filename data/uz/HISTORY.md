@@ -1,6 +1,26 @@
 # История изменений справки WB — 🇺🇿 Узбекистан — последние 90 дней
 
-_Сформировано: 2026-12-17_
+_Сформировано: 2026-12-18_
+
+## 2026-12-18
+### Сменилась дата «Обновлено» (8)
+- **Отчёт «Календарь событий»**: 21.09.2026 → 17.12.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/events-calendar-uzb
+- **Подписка «Джем»: как подключить, управлять и отключить**: 10.09.2026 → 16.12.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/jam-subscription-uz
+- **Минимальный платёж и разный период действия опций**: 12.08.2026 → 17.12.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/minimum-payment-and-different-periods-of-options-uz
+- **Как устанавливать цены и скидки**: 18.05.2026 → 17.12.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/prices-discounts-uz
+- **Возврат товара со склада Wildberries продавцу**: 19.10.2026 → 16.12.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/return-of-goods-from-wildberries-warehouse-to-the-seller-uzbekistan
+- **Отчёт по возвратам и перемещению товаров**: 26.10.2026 → 16.12.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/returns-and-movement-of-goods-report-uzbekistan
+- **Аналитика продавца**: 18.05.2026 → 15.12.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/sellers-analytics-uzbekistan
+- **«Помощник»: аналитика и данные по вашим товарам**: 24.09.2026 → 14.12.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/wbot-analytics-in-the-app-uz
+
 
 ## 2026-12-17
 ### Сменилась дата «Обновлено» (3)
@@ -566,17 +586,3 @@ _Сформировано: 2026-12-17_
   https://seller.wildberries.ru/instructions/ru/uz/material/search-queries-report-uz
 - **Этап 3б. Отгрузка поставок FBS в ПВЗ**: 11.09.2026 → 17.09.2026
   https://seller.wildberries.ru/instructions/ru/uz/material/step-3b-shipment-of-supplies-to-pick-up-point-fbs-uzbekistan
-
-
-## 2026-09-18
-### Сменилась дата «Обновлено» (5)
-- **Как создать карточку товара**: 03.09.2026 → 17.09.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/how-to-create-a-product-card-for-uzbekistan
-- **Отчёт «Доходы и расходы: показатели»**: 06.08.2026 → 17.09.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/income-and-expenses-report-uz
-- **Ярлыки для фильтрации товаров**: 18.05.2026 → 18.09.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/labels-for-filtering-products-uzbekistan
-- **Поддержка продавцов**: 27.07.2026 → 18.09.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/seller-support-uzbekistan
-- **Этап 3а. Отгрузка поставок по модели «Маркетплейс» (FBS) на склад или в СЦ**: 10.09.2026 → 17.09.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/step-3a-shipment-to-a-warehouse-or-sc-via-fbs-uzbekistan

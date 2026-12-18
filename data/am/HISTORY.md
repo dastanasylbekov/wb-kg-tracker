@@ -1,6 +1,22 @@
 # История изменений справки WB — 🇦🇲 Армения — последние 90 дней
 
-_Сформировано: 2026-12-17_
+_Сформировано: 2026-12-18_
+
+## 2026-12-18
+### Сменилась дата «Обновлено» (6)
+- **Как подключиться по API через токен**: 07.12.2026 → 14.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/api-integration-with-token-ar
+- **Отчёт «Календарь событий»**: 21.09.2026 → 17.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/events-calendar-am
+- **Минимальный платёж и разный период действия опций**: 12.08.2026 → 17.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/minimum-payment-and-different-periods-of-options-am
+- **Отчёт «Оценка товара»**: 24.09.2026 → 18.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/product-evaluation-report-ar
+- **Возврат товара со склада Wildberries продавцу**: 19.10.2026 → 17.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/return-of-goods-from-wildberries-warehouse-to-the-seller-armenia
+- **Аналитика продавца**: 18.05.2026 → 15.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/sellers-analytics-armenia
+
 
 ## 2026-12-17
 ### Сменилась дата «Обновлено» (4)
@@ -579,17 +595,3 @@ _Сформировано: 2026-12-17_
   https://seller.wildberries.ru/instructions/ru/am/material/seller-support-armenia
 - **«Фотостудия»: генерация фото товара с помощью нейросети**: 18.05.2026 → 17.09.2026
   https://seller.wildberries.ru/instructions/ru/am/material/virtual-clothes-fitting-by-photostudio-am
-
-
-## 2026-09-18
-### Сменилась дата «Обновлено» (5)
-- **Статусы, лимиты и настройки карточек**: 18.05.2026 → 16.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/card-statuses-limits-and-settings-armenia
-- **Объединение карточек товаров**: 29.07.2026 → 16.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/combining-product-cards-armenia
-- **Ярлыки для фильтрации товаров**: 17.09.2026 → 18.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/labels-for-filtering-products-armenia
-- **Этап 3а. Отгрузка поставок по модели «Маркетплейс» (FBS) на склад или в СЦ**: 10.09.2026 → 17.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/step-3a-shipment-to-a-warehouse-or-sc-via-fbs-armenia
-- **Этап 3б. Отгрузка поставок FBS в ПВЗ**: 11.09.2026 → 17.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/step-3b-shipment-of-supplies-to-pick-up-point-fbs-armenia

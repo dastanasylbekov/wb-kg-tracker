@@ -2,7 +2,7 @@
 
 - Адрес: https://seller.wildberries.ge/instructions/ka/ge/material/how-to-set-prices-and-discounts-ge
 - Идентификатор: A-1575
-- Обновлено: 2026-05-18T11:09:17.143845Z
+- Обновлено: 2026-12-17T15:09:26.010911Z
 
 ---
 ფასების მართვა შესაძლებელია პორტალის განყოფილებაში «პროდუქტები და ფასები» → [ფასები და ფასდაკლებები](https://seller.wildberries.ge/discount-and-prices).

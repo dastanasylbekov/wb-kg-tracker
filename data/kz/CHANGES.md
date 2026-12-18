@@ -1,21 +1,15 @@
-# Изменения справки WB — 🇰🇿 Казахстан — 2026-12-17
+# Изменения справки WB — 🇰🇿 Казахстан — 2026-12-18
 
-_Прогон: 2026-12-17 15:47 (Бишкек)_
+_Прогон: 2026-12-18 15:38 (Бишкек)_
 
-## Сменилась дата «Обновлено» (5)
-- **Подписка «Джем»: как подключить, управлять и отключить**: 10.09.2026 → 16.12.2026
-  https://seller.wildberries.ru/instructions/ru/kz/material/how-to-activate-djem-kz
-  Текст статьи: `content/kz/how-to-activate-djem-kz.md`
-- **Отчёт «Показатели»**: 19.11.2026 → 16.12.2026
-  https://seller.wildberries.ru/instructions/ru/kz/material/income-and-expenses-report-kz
-  Текст статьи: `content/kz/income-and-expenses-report-kz.md`
-- **Возврат товара со склада Wildberries продавцу**: 19.10.2026 → 17.12.2026
-  https://seller.wildberries.ru/instructions/ru/kz/material/return-of-goods-from-wildberries-warehouse-to-the-seller-kazakhstan
-  Текст статьи: `content/kz/return-of-goods-from-wildberries-warehouse-to-the-seller-kazakhstan.md`
-- **Отчёт по возвратам и перемещению товаров**: 26.10.2026 → 16.12.2026
-  https://seller.wildberries.ru/instructions/ru/kz/material/returns-and-movement-of-goods-report-kazakhstan
-  Текст статьи: `content/kz/returns-and-movement-of-goods-report-kazakhstan.md`
-- **«Помощник»: аналитика и данные по вашим товарам**: 24.09.2026 → 14.12.2026
-  https://seller.wildberries.ru/instructions/ru/kz/material/wbot-analytics-in-the-app-kz
-  Текст статьи: `content/kz/wbot-analytics-in-the-app-kz.md`
+## Сменилась дата «Обновлено» (3)
+- **Отчёт «Календарь событий»**: 21.09.2026 → 17.12.2026
+  https://seller.wildberries.ru/instructions/ru/kz/material/calendar-of-events-report-kazakhstan
+  Текст статьи: `content/kz/calendar-of-events-report-kazakhstan.md`
+- **Минимальный платёж и разный период действия опций**: 12.08.2026 → 17.12.2026
+  https://seller.wildberries.ru/instructions/ru/kz/material/minimum-payment-and-different-periods-of-options-kz
+  Текст статьи: `content/kz/minimum-payment-and-different-periods-of-options-kz.md`
+- **Отчёт «Оценка товара»**: 24.09.2026 → 18.12.2026
+  https://seller.wildberries.ru/instructions/ru/kz/material/product-evaluation-report-kz
+  Текст статьи: `content/kz/product-evaluation-report-kz.md`
 

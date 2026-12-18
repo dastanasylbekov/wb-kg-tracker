@@ -2,7 +2,7 @@
 
 - Адрес: https://seller.wildberries.ru/instructions/ru/uz/material/sellers-analytics-uzbekistan
 - Идентификатор: A-1259
-- Обновлено: 2026-05-18T11:09:03.108303Z
+- Обновлено: 2026-12-15T08:46:20.146206Z
 
 ---
 > **Примечание**
@@ -21,7 +21,11 @@
 
 По умолчанию в разделе «Аналитика продавца» открыта вкладка «Сводка», где можно найти основную информацию и графики с переключаемыми параметрами. Этот экран позволяет быстро просмотреть аналитические данные и оценить ситуацию.
 
-![Component 5.png](https://static-basket-02.wbbasket.ru/vol20/article-static/f7a41c0a-a55c-4990-99d3-c369aeba826b.webp)Если нужен более детальный взгляд, с экрана сводки легко перейти в любой отчёт. Меню вкладок остаётся под рукой на всех экранах раздела.
+![Component 5.png](https://static-basket-02.wbbasket.ru/vol20/article-static/f7a41c0a-a55c-4990-99d3-c369aeba826b.webp)
+
+Подробнее о вкладке «Сводка» читайте в [инструкции](https://seller.wildberries.uz/instructions/ru/uz/material/analytics-summary-uzbekistan?goBackOption=prevRoute&categoryId=019711a6-8508-76a1-bace-1f143e8cfa2d).
+
+Если нужен более детальный взгляд, с экрана сводки легко перейти в любой отчёт. Меню вкладок остаётся под рукой на всех экранах раздела.
 
 ![Component 3.png](https://static-basket-02.wbbasket.ru/vol20/article-static/c1aa66f7-3748-4a4c-bcc2-6bd9cd868eb9.webp)Рядом с некоторыми элементами отчётов есть знак вопроса. Нажав на такой знак, вы получите краткую информацию об элементе.
 

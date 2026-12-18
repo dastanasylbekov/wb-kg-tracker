@@ -2070,5 +2070,29 @@
     "title": "Калькулятор прибыли",
     "old": "12.10.2026",
     "new": "15.12.2026"
+  },
+  {
+    "run": "2026-12-18",
+    "type": "added",
+    "url": "https://seller.wildberries.ru/instructions/ru/tj/material/agency-vat-for-tj",
+    "title": "Агентский НДС",
+    "old": null,
+    "new": "17.12.2026"
+  },
+  {
+    "run": "2026-12-18",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/tj/material/how-to-set-prices-and-discounts-tj",
+    "title": "Как устанавливать цены и скидки",
+    "old": "18.05.2026",
+    "new": "17.12.2026"
+  },
+  {
+    "run": "2026-12-18",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/tj/material/returns-and-item-transfer-perort-tajikistan",
+    "title": "Отчёт по возвратам и перемещению товаров",
+    "old": "21.09.2026",
+    "new": "17.12.2026"
   }
 ]

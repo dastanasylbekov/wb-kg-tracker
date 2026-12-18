@@ -6462,5 +6462,69 @@
     "title": "«Помощник»: аналитика и данные по вашим товарам",
     "old": "14.12.2026",
     "new": "24.09.2026"
+  },
+  {
+    "run": "2026-12-18",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/uz/material/events-calendar-uzb",
+    "title": "Отчёт «Календарь событий»",
+    "old": "21.09.2026",
+    "new": "17.12.2026"
+  },
+  {
+    "run": "2026-12-18",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/uz/material/jam-subscription-uz",
+    "title": "Подписка «Джем»: как подключить, управлять и отключить",
+    "old": "10.09.2026",
+    "new": "16.12.2026"
+  },
+  {
+    "run": "2026-12-18",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/uz/material/minimum-payment-and-different-periods-of-options-uz",
+    "title": "Минимальный платёж и разный период действия опций",
+    "old": "12.08.2026",
+    "new": "17.12.2026"
+  },
+  {
+    "run": "2026-12-18",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/uz/material/prices-discounts-uz",
+    "title": "Как устанавливать цены и скидки",
+    "old": "18.05.2026",
+    "new": "17.12.2026"
+  },
+  {
+    "run": "2026-12-18",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/uz/material/return-of-goods-from-wildberries-warehouse-to-the-seller-uzbekistan",
+    "title": "Возврат товара со склада Wildberries продавцу",
+    "old": "19.10.2026",
+    "new": "16.12.2026"
+  },
+  {
+    "run": "2026-12-18",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/uz/material/returns-and-movement-of-goods-report-uzbekistan",
+    "title": "Отчёт по возвратам и перемещению товаров",
+    "old": "26.10.2026",
+    "new": "16.12.2026"
+  },
+  {
+    "run": "2026-12-18",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/uz/material/sellers-analytics-uzbekistan",
+    "title": "Аналитика продавца",
+    "old": "18.05.2026",
+    "new": "15.12.2026"
+  },
+  {
+    "run": "2026-12-18",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/uz/material/wbot-analytics-in-the-app-uz",
+    "title": "«Помощник»: аналитика и данные по вашим товарам",
+    "old": "24.09.2026",
+    "new": "14.12.2026"
   }
 ]
