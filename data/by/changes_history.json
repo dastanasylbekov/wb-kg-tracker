@@ -6430,5 +6430,13 @@
     "title": "Отчёт «Оценка товара»",
     "old": "24.09.2026",
     "new": "18.12.2026"
+  },
+  {
+    "run": "2026-12-21",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/by/material/main-page-of-the-sellers-portal-belarus",
+    "title": "Главная страница портала продавца",
+    "old": "20.11.2026",
+    "new": "18.12.2026"
   }
 ]

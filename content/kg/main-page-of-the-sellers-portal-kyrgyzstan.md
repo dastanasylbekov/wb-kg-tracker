@@ -2,7 +2,7 @@
 
 - Адрес: https://seller.wildberries.ru/instructions/ru/kg/material/main-page-of-the-sellers-portal-kyrgyzstan
 - Идентификатор: A-582
-- Обновлено: 2026-11-20T15:33:14.067062Z
+- Обновлено: 2026-12-18T13:24:25.189001Z
 
 ---
 > **Примечание**
@@ -148,9 +148,9 @@
 
 ## Нижняя информационная панель
 
-В самом низу страницы находятся ссылки для перехода к остальным разделам портала: информационным, финансовым и прочим.
+В самом низу страницы находятся ссылки для перехода к остальным разделам портала: информационным, финансовым и прочим, а также с юридической информацией и ссылками на соцсети WB Partners:
 
-![image.png](https://static-basket-02.wbbasket.ru/vol20/article-static/6b0fb5c1-9b46-4b27-a2d3-3a59d6ed6fc0.png.webp)
+![image.png](https://static-basket-02.wbbasket.ru/vol20/article-static/8a63ac08-deec-4f95-b07e-8361ddf48d7f.png.webp)
 
 ## Раздел «Поддержка»
 

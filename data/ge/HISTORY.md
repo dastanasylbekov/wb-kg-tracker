@@ -1,6 +1,12 @@
 # История изменений справки WB — 🇬🇪 Грузия — последние 90 дней
 
-_Сформировано: 2026-12-18_
+_Сформировано: 2026-12-21_
+
+## 2026-12-21
+### Новые статьи (1)
+- **Агентский НДС** (Обновлено 18.12.2026)
+  https://seller.wildberries.ge/instructions/ru/ge/material/agency-vat-for-ka
+
 
 ## 2026-12-07
 ### Сменилась дата «Обновлено» (2)
@@ -127,9 +133,3 @@ _Сформировано: 2026-12-18_
 ### Сменилась дата «Обновлено» (1)
 - **Ярлыки для фильтрации товаров**: 18.09.2026 → 18.05.2026
   https://seller.wildberries.ge/instructions/ru/ge/material/labels-for-filtering-products-ge
-
-
-## 2026-09-21
-### Сменилась дата «Обновлено» (1)
-- **Очистка временных файлов: кэша и cookie в браузере**: 18.05.2026 → 18.09.2026
-  https://seller.wildberries.ge/instructions/ru/ge/material/cache-and-cookies-clearing-ge

@@ -2,7 +2,7 @@
 
 - Адрес: https://seller.wildberries.ru/instructions/ru/uz/material/main-page-of-the-sellers-portal-uzbekistan
 - Идентификатор: A-584
-- Обновлено: 2026-11-20T15:33:44.200978Z
+- Обновлено: 2026-12-18T13:25:32.025705Z
 
 ---
 > **Примечание**
@@ -148,9 +148,9 @@
 
 ## Нижняя информационная панель
 
-В самом низу страницы находятся ссылки для перехода к остальным разделам портала: информационным, финансовым и прочим.
+В самом низу страницы находятся ссылки для перехода к остальным разделам портала: информационным, финансовым и прочим, а также с юридической информацией и ссылками на соцсети WB Partners:
 
-![image.png](https://static-basket-02.wbbasket.ru/vol20/article-static/7d7a20c9-70c0-4f33-a852-157af2f4dad4.png.webp)
+![image.png](https://static-basket-02.wbbasket.ru/vol20/article-static/d2949e4d-11dd-4b6a-b8d9-ef4efbbdad0c.png.webp)
 
 ## Раздел «Поддержка»
 

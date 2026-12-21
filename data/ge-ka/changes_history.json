@@ -1046,5 +1046,21 @@
     "title": "როგორ დაადგინოთ ფასები და ფასდაკლებები",
     "old": "18.5.2026",
     "new": "17.12.2026"
+  },
+  {
+    "run": "2026-12-21",
+    "type": "added",
+    "url": "https://seller.wildberries.ge/instructions/ka/ge/material/agency-vat-for-ka",
+    "title": "სააგენტო დღგ საქართველოსთვის",
+    "old": null,
+    "new": "18.12.2026"
+  },
+  {
+    "run": "2026-12-21",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ge/instructions/ka/ge/material/how-to-set-prices-and-discounts-ge",
+    "title": "როგორ დაადგინოთ ფასები და ფასდაკლებები",
+    "old": "17.12.2026",
+    "new": "18.12.2026"
   }
 ]

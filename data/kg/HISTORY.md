@@ -1,6 +1,14 @@
 # История изменений справки WB — 🇰🇬 Кыргызстан — последние 90 дней
 
-_Сформировано: 2026-12-18_
+_Сформировано: 2026-12-21_
+
+## 2026-12-21
+### Сменилась дата «Обновлено» (2)
+- **Экспорт товаров с КИЗ из Кыргызстана в Россию**: 18.05.2026 → 18.12.2026
+  https://seller.wildberries.ru/instructions/ru/kg/material/export-of-goods-with-kiz-from-kyrgyzstan-to-russia
+- **Главная страница портала продавца**: 20.11.2026 → 18.12.2026
+  https://seller.wildberries.ru/instructions/ru/kg/material/main-page-of-the-sellers-portal-kyrgyzstan
+
 
 ## 2026-12-18
 ### Сменилась дата «Обновлено» (8)
@@ -566,19 +574,3 @@ _Сформировано: 2026-12-18_
 
 ### Исчезли статьи (1)
 - ~~Разрешительные документы~~  https://seller.wildberries.ru/instructions/ru/kg/material/certificates-and-declarations-of-conformity-kyrgyzstan
-
-
-## 2026-09-21
-### Сменилась дата «Обновлено» (6)
-- **Разрешительные документы**: None → 17.09.2026
-  https://seller.wildberries.ru/instructions/ru/kg/material/certificates-and-declarations-of-conformity-kyrgyzstan
-- **Отчёт «Доходы и расходы: показатели»**: 17.09.2026 → 06.08.2026
-  https://seller.wildberries.ru/instructions/ru/kg/material/income-and-expenses-report-kg
-- **Отчёт «Поисковые запросы: ваши товары»**: 04.09.2026 → 16.09.2026
-  https://seller.wildberries.ru/instructions/ru/kg/material/search-queries-report-kyrgyzstan
-- **Поддержка продавцов**: 27.07.2026 → 18.09.2026
-  https://seller.wildberries.ru/instructions/ru/kg/material/seller-support-kyrgyzstan
-- **Этап 3а. Отгрузка поставок по модели «Маркетплейс» (FBS) на склад или в СЦ**: 10.09.2026 → 17.09.2026
-  https://seller.wildberries.ru/instructions/ru/kg/material/step-3a-shipment-to-a-warehouse-or-sc-via-fbs-kyrgyzstan
-- **Этап 3б. Отгрузка поставок FBS в ПВЗ**: 11.09.2026 → 17.09.2026
-  https://seller.wildberries.ru/instructions/ru/kg/material/step-3b-shipment-of-supplies-to-pick-up-point-fbs-kyrgyzstan

@@ -1182,5 +1182,13 @@
     "title": "Раздел «Профиль» на портале продавца",
     "old": "26.11.2026",
     "new": "01.12.2026"
+  },
+  {
+    "run": "2026-12-21",
+    "type": "added",
+    "url": "https://seller.wildberries.ge/instructions/ru/ge/material/agency-vat-for-ka",
+    "title": "Агентский НДС",
+    "old": null,
+    "new": "18.12.2026"
   }
 ]

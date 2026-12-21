@@ -1,6 +1,14 @@
 # История изменений справки WB — 🇦🇲 Армения — последние 90 дней
 
-_Сформировано: 2026-12-18_
+_Сформировано: 2026-12-21_
+
+## 2026-12-21
+### Сменилась дата «Обновлено» (2)
+- **Экспорт товаров с КИЗ из Армении в Россию**: 16.09.2026 → 18.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/export-of-goods-with-kiz-from-armeni-to-russia
+- **Главная страница портала продавца**: 02.07.2026 → 18.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/main-page-of-the-sellers-portal-armenia
+
 
 ## 2026-12-18
 ### Сменилась дата «Обновлено» (6)
@@ -579,19 +587,3 @@ _Сформировано: 2026-12-18_
   https://seller.wildberries.ru/instructions/ru/am/material/search-queries-report-am
 - **Отчёт по удержаниям**: 18.05.2026 → 22.09.2026
   https://seller.wildberries.ru/instructions/ru/am/material/withholding-report-armenia
-
-
-## 2026-09-21
-### Сменилась дата «Обновлено» (6)
-- **Очистка временных файлов: кэша и cookie в браузере**: 18.05.2026 → 18.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/clearing-temporary-files-cache-cookies-in-the-browser-armenia
-- **Отчёт «Доходы и расходы: показатели»**: 06.08.2026 → 17.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/income-and-expenses-report-am
-- **Товары, продажа которых запрещена или частично ограничена на Wildberries**: 18.05.2026 → 18.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/prohibited-or-partially-restricted-products-am
-- **Отчёт «Поисковые запросы: ваши товары»**: 16.09.2026 → 18.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/search-queries-report-am
-- **Поддержка продавцов**: 27.07.2026 → 17.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/seller-support-armenia
-- **«Фотостудия»: генерация фото товара с помощью нейросети**: 18.05.2026 → 17.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/virtual-clothes-fitting-by-photostudio-am

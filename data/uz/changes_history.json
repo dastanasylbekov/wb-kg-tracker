@@ -6526,5 +6526,29 @@
     "title": "«Помощник»: аналитика и данные по вашим товарам",
     "old": "24.09.2026",
     "new": "14.12.2026"
+  },
+  {
+    "run": "2026-12-21",
+    "type": "added",
+    "url": "https://seller.wildberries.ru/instructions/ru/uz/material/agency-vat-for-uz",
+    "title": "Агентский НДС",
+    "old": null,
+    "new": "17.12.2026"
+  },
+  {
+    "run": "2026-12-21",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/uz/material/main-page-of-the-sellers-portal-uzbekistan",
+    "title": "Главная страница портала продавца",
+    "old": "20.11.2026",
+    "new": "18.12.2026"
+  },
+  {
+    "run": "2026-12-21",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/uz/material/product-valuation-report-uz",
+    "title": "Отчёт «Оценка товара»",
+    "old": "28.10.2026",
+    "new": "18.12.2026"
   }
 ]
