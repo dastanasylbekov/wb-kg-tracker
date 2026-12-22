@@ -1,12 +1,9 @@
-# Изменения справки WB — 🇰🇬 Кыргызстан — 2026-12-21
+# Изменения справки WB — 🇰🇬 Кыргызстан — 2026-12-22
 
-_Прогон: 2026-12-21 16:23 (Бишкек)_
+_Прогон: 2026-12-22 16:03 (Бишкек)_
 
-## Сменилась дата «Обновлено» (2)
-- **Экспорт товаров с КИЗ из Кыргызстана в Россию**: 18.05.2026 → 18.12.2026
-  https://seller.wildberries.ru/instructions/ru/kg/material/export-of-goods-with-kiz-from-kyrgyzstan-to-russia
-  Текст статьи: `content/kg/export-of-goods-with-kiz-from-kyrgyzstan-to-russia.md`
-- **Главная страница портала продавца**: 20.11.2026 → 18.12.2026
-  https://seller.wildberries.ru/instructions/ru/kg/material/main-page-of-the-sellers-portal-kyrgyzstan
-  Текст статьи: `content/kg/main-page-of-the-sellers-portal-kyrgyzstan.md`
+## Сменилась дата «Обновлено» (1)
+- **Отчёт «История остатков»**: 23.11.2026 → 21.12.2026
+  https://seller.wildberries.ru/instructions/ru/kg/material/history-of-stocks-report-kyrgyzstan
+  Текст статьи: `content/kg/history-of-stocks-report-kyrgyzstan.md`
 

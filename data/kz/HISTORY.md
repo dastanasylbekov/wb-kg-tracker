@@ -1,6 +1,12 @@
 # История изменений справки WB — 🇰🇿 Казахстан — последние 90 дней
 
-_Сформировано: 2026-12-21_
+_Сформировано: 2026-12-22_
+
+## 2026-12-22
+### Сменилась дата «Обновлено» (1)
+- **Отчёт «История остатков»**: 23.11.2026 → 21.12.2026
+  https://seller.wildberries.ru/instructions/ru/kz/material/history-of-stocks-report-kazakhstan
+
 
 ## 2026-12-21
 ### Сменилась дата «Обновлено» (1)
@@ -556,11 +562,3 @@ _Сформировано: 2026-12-21_
   https://seller.wildberries.ru/instructions/ru/kz/material/search-analytics-report-kz
 - **Пользователи и доступы**: 18.05.2026 → 22.09.2026
   https://seller.wildberries.ru/instructions/ru/kz/material/users-and-accesses-kazakhstan
-
-
-## 2026-09-22
-### Сменилась дата «Обновлено» (2)
-- **Отчёт «Лента заказов»**: 11.09.2026 → 16.09.2026
-  https://seller.wildberries.ru/instructions/ru/kz/material/order-feed-report-kz
-- **Отчёт «Поисковые запросы: ваши товары»**: 18.09.2026 → 21.09.2026
-  https://seller.wildberries.ru/instructions/ru/kz/material/search-queries-report-kazakhstan

@@ -1,6 +1,14 @@
 # История изменений справки WB — 🇺🇿 Узбекистан — последние 90 дней
 
-_Сформировано: 2026-12-21_
+_Сформировано: 2026-12-22_
+
+## 2026-12-22
+### Сменилась дата «Обновлено» (2)
+- **Отзывы покупателей**: 27.07.2026 → 21.12.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/customer-feedback
+- **Отчёт «История остатков»**: 23.11.2026 → 21.12.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/history-of-remains-report-uzbekistan
+
 
 ## 2026-12-21
 ### Сменилась дата «Обновлено» (2)
@@ -574,15 +582,3 @@ _Сформировано: 2026-12-21_
   https://seller.wildberries.ru/instructions/ru/uz/material/sellers-storefront-about-uz
 - **Отчёт по удержаниям**: 18.05.2026 → 22.09.2026
   https://seller.wildberries.ru/instructions/ru/uz/material/withholdings-report-uzbekistan
-
-
-## 2026-09-22
-### Сменилась дата «Обновлено» (4)
-- **Отчёт «Календарь событий»**: 10.09.2026 → 21.09.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/events-calendar-uzb
-- **Отчёт «Доходы и расходы: показатели»**: 17.09.2026 → 06.08.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/income-and-expenses-report-uz
-- **Ярлыки для фильтрации товаров**: 18.05.2026 → 18.09.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/labels-for-filtering-products-uzbekistan
-- **Отчёт «Поисковые запросы: ваши товары»**: 18.09.2026 → 21.09.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/search-queries-report-uz

@@ -6550,5 +6550,21 @@
     "title": "Отчёт «Оценка товара»",
     "old": "28.10.2026",
     "new": "18.12.2026"
+  },
+  {
+    "run": "2026-12-22",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/uz/material/customer-feedback",
+    "title": "Отзывы покупателей",
+    "old": "27.07.2026",
+    "new": "21.12.2026"
+  },
+  {
+    "run": "2026-12-22",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/uz/material/history-of-remains-report-uzbekistan",
+    "title": "Отчёт «История остатков»",
+    "old": "23.11.2026",
+    "new": "21.12.2026"
   }
 ]

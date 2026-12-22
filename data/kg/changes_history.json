@@ -6710,5 +6710,13 @@
     "title": "Главная страница портала продавца",
     "old": "20.11.2026",
     "new": "18.12.2026"
+  },
+  {
+    "run": "2026-12-22",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/kg/material/history-of-stocks-report-kyrgyzstan",
+    "title": "Отчёт «История остатков»",
+    "old": "23.11.2026",
+    "new": "21.12.2026"
   }
 ]

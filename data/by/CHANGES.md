@@ -1,9 +1,9 @@
-# Изменения справки WB — 🇧🇾 Беларусь — 2026-12-21
+# Изменения справки WB — 🇧🇾 Беларусь — 2026-12-22
 
-_Прогон: 2026-12-21 16:30 (Бишкек)_
+_Прогон: 2026-12-22 16:09 (Бишкек)_
 
 ## Сменилась дата «Обновлено» (1)
-- **Главная страница портала продавца**: 20.11.2026 → 18.12.2026
-  https://seller.wildberries.ru/instructions/ru/by/material/main-page-of-the-sellers-portal-belarus
-  Текст статьи: `content/by/main-page-of-the-sellers-portal-belarus.md`
+- **Отзывы покупателей**: 27.07.2026 → 21.12.2026
+  https://seller.wildberries.ru/instructions/ru/by/material/customer-review
+  Текст статьи: `content/by/customer-review.md`
 
