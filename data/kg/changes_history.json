@@ -6718,5 +6718,29 @@
     "title": "Отчёт «История остатков»",
     "old": "23.11.2026",
     "new": "21.12.2026"
+  },
+  {
+    "run": "2026-12-23",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/kg/material/certificates-and-declarations-of-conformity-kyrgyzstan",
+    "title": "Разрешительные документы",
+    "old": "08.10.2026",
+    "new": "22.12.2026"
+  },
+  {
+    "run": "2026-12-23",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/kg/material/clients-reviews",
+    "title": "Отзывы покупателей",
+    "old": "27.07.2026",
+    "new": "21.12.2026"
+  },
+  {
+    "run": "2026-12-23",
+    "type": "removed",
+    "url": "https://seller.wildberries.ru/instructions/ru/kg/material/how-to-create-cards-for-dietary-supplements-kg",
+    "title": "Заполнение полей карточек товаров категории «БАДы»",
+    "old": "18.05.2026",
+    "new": null
   }
 ]

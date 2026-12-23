@@ -1,6 +1,12 @@
 # История изменений справки WB — 🇬🇪 Грузия — последние 90 дней
 
-_Сформировано: 2026-12-22_
+_Сформировано: 2026-12-23_
+
+## 2026-12-23
+### Сменилась дата «Обновлено» (1)
+- **Частые ошибки при отгрузке поставки на склад Wildberries по модели «Склад WB» (FBW)**: 05.06.2026 → 22.12.2026
+  https://seller.wildberries.ge/instructions/ru/ge/material/common-mistakes-when-shipping-supplies-to-a-warehouse-ge
+
 
 ## 2026-12-21
 ### Новые статьи (1)
@@ -121,9 +127,3 @@ _Сформировано: 2026-12-22_
 ### Сменилась дата «Обновлено» (1)
 - **Как создать сразу много карточек товаров**: 30.06.2026 → 24.09.2026
   https://seller.wildberries.ge/instructions/ru/ge/material/bulk-adding-of-products-ge
-
-
-## 2026-09-23
-### Сменилась дата «Обновлено» (1)
-- **Ярлыки для фильтрации товаров**: 18.05.2026 → 18.09.2026
-  https://seller.wildberries.ge/instructions/ru/ge/material/labels-for-filtering-products-ge

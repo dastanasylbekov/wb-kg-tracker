@@ -1,6 +1,22 @@
 # История изменений справки WB — 🇧🇾 Беларусь — последние 90 дней
 
-_Сформировано: 2026-12-22_
+_Сформировано: 2026-12-23_
+
+## 2026-12-23
+### Сменилась дата «Обновлено» (6)
+- **Автовозврат товара продавцу по модели «Маркетплейс» (FBS)**: 26.11.2026 → 23.12.2026
+  https://seller.wildberries.ru/instructions/ru/by/material/autoreturn-of-goods-to-the-seller-belarus
+- **Разрешительные документы**: 08.10.2026 → 22.12.2026
+  https://seller.wildberries.ru/instructions/ru/by/material/certificates-and-declarations-of-conformity-belarus
+- **Частые ошибки при отгрузке поставки на склад Wildberries по модели «Склад WB» (FBW)**: 18.05.2026 → 22.12.2026
+  https://seller.wildberries.ru/instructions/ru/by/material/common-errors-when-shipping-supplies-through-the-fbw-belarus
+- **Отчёт «Портрет покупателя»**: 30.11.2026 → 22.12.2026
+  https://seller.wildberries.ru/instructions/ru/by/material/customer-profile-report-v2
+- **Справочный центр**: 18.05.2026 → None
+  https://seller.wildberries.ru/instructions/ru/by/material/how-to-create-cards-for-dietary-supplements-by
+- **Категории данных WB API: как выбрать нужные для вашей интеграции**: 14.12.2026 → 22.12.2026
+  https://seller.wildberries.ru/instructions/ru/by/material/wb-api-data-categories-by
+
 
 ## 2026-12-22
 ### Сменилась дата «Обновлено» (1)
@@ -542,20 +558,3 @@ _Сформировано: 2026-12-22_
 ### Новые статьи (1)
 - **Отчёт «Аудитория витрины»** (Обновлено 18.05.2026)
   https://seller.wildberries.ru/instructions/ru/by/material/showcase-audience-report-by
-
-
-## 2026-09-23
-### Сменилась дата «Обновлено» (5)
-- **Отчёт «Календарь событий»**: 10.09.2026 → 21.09.2026
-  https://seller.wildberries.ru/instructions/ru/by/material/calendar-of-events-report-belarus
-- **Безопасность данных и профиля продавца**: 01.09.2026 → 22.09.2026
-  https://seller.wildberries.ru/instructions/ru/by/material/data-and-seller-security-for-belarus
-- **Отчёт «Поисковые запросы: ваши товары»**: 18.09.2026 → 21.09.2026
-  https://seller.wildberries.ru/instructions/ru/by/material/search-queries-report-belarus
-- **Пользователи и доступы**: 18.05.2026 → 22.09.2026
-  https://seller.wildberries.ru/instructions/ru/by/material/users-and-accesses-belarus
-- **Отчёт по удержаниям**: 18.05.2026 → 22.09.2026
-  https://seller.wildberries.ru/instructions/ru/by/material/withholding-report-belarus
-
-### Исчезли статьи (1)
-- ~~Отчёт «Аудитория витрины»~~  https://seller.wildberries.ru/instructions/ru/by/material/showcase-audience-report-by

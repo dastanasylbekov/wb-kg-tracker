@@ -1,12 +1,9 @@
-# Изменения справки WB — 🇺🇿 Узбекистан — 2026-12-22
+# Изменения справки WB — 🇺🇿 Узбекистан — 2026-12-23
 
-_Прогон: 2026-12-22 16:26 (Бишкек)_
+_Прогон: 2026-12-23 16:12 (Бишкек)_
 
-## Сменилась дата «Обновлено» (2)
-- **Отзывы покупателей**: 27.07.2026 → 21.12.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/customer-feedback
-  Текст статьи: `content/uz/customer-feedback.md`
-- **Отчёт «История остатков»**: 23.11.2026 → 21.12.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/history-of-remains-report-uzbekistan
-  Текст статьи: `content/uz/history-of-remains-report-uzbekistan.md`
+## Сменилась дата «Обновлено» (1)
+- **Отчёт «Портрет покупателя»**: 30.11.2026 → 21.12.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/customer-profile-report-v2-uz
+  Текст статьи: `content/uz/customer-profile-report-v2-uz.md`
 

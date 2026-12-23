@@ -6446,5 +6446,53 @@
     "title": "Отзывы покупателей",
     "old": "27.07.2026",
     "new": "21.12.2026"
+  },
+  {
+    "run": "2026-12-23",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/by/material/autoreturn-of-goods-to-the-seller-belarus",
+    "title": "Автовозврат товара продавцу по модели «Маркетплейс» (FBS)",
+    "old": "26.11.2026",
+    "new": "23.12.2026"
+  },
+  {
+    "run": "2026-12-23",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/by/material/certificates-and-declarations-of-conformity-belarus",
+    "title": "Разрешительные документы",
+    "old": "08.10.2026",
+    "new": "22.12.2026"
+  },
+  {
+    "run": "2026-12-23",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/by/material/common-errors-when-shipping-supplies-through-the-fbw-belarus",
+    "title": "Частые ошибки при отгрузке поставки на склад Wildberries по модели «Склад WB» (FBW)",
+    "old": "18.05.2026",
+    "new": "22.12.2026"
+  },
+  {
+    "run": "2026-12-23",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/by/material/customer-profile-report-v2",
+    "title": "Отчёт «Портрет покупателя»",
+    "old": "30.11.2026",
+    "new": "22.12.2026"
+  },
+  {
+    "run": "2026-12-23",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/by/material/how-to-create-cards-for-dietary-supplements-by",
+    "title": "Справочный центр",
+    "old": "18.05.2026",
+    "new": null
+  },
+  {
+    "run": "2026-12-23",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/by/material/wb-api-data-categories-by",
+    "title": "Категории данных WB API: как выбрать нужные для вашей интеграции",
+    "old": "14.12.2026",
+    "new": "22.12.2026"
   }
 ]

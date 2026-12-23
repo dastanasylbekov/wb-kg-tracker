@@ -1190,5 +1190,13 @@
     "title": "Агентский НДС",
     "old": null,
     "new": "18.12.2026"
+  },
+  {
+    "run": "2026-12-23",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ge/instructions/ru/ge/material/common-mistakes-when-shipping-supplies-to-a-warehouse-ge",
+    "title": "Частые ошибки при отгрузке поставки на склад Wildberries по модели «Склад WB» (FBW)",
+    "old": "05.06.2026",
+    "new": "22.12.2026"
   }
 ]

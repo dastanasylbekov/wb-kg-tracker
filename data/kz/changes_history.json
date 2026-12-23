@@ -6222,5 +6222,53 @@
     "title": "Отчёт «История остатков»",
     "old": "23.11.2026",
     "new": "21.12.2026"
+  },
+  {
+    "run": "2026-12-23",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/kz/material/autoreturn-of-goods-to-the-seller-kazakhstan",
+    "title": "Автовозврат товара продавцу по модели «Маркетплейс» (FBS)",
+    "old": "26.11.2026",
+    "new": "23.12.2026"
+  },
+  {
+    "run": "2026-12-23",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/kz/material/certificates-and-conformity-declarations-kz",
+    "title": "Разрешительные документы",
+    "old": "08.10.2026",
+    "new": "22.12.2026"
+  },
+  {
+    "run": "2026-12-23",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/kz/material/client-reviews",
+    "title": "Отзывы покупателей",
+    "old": "27.07.2026",
+    "new": "21.12.2026"
+  },
+  {
+    "run": "2026-12-23",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/kz/material/common-errors-when-shipping-supplies-through-the-fbw-kazakhstan",
+    "title": "Частые ошибки при отгрузке поставки на склад Wildberries по модели «Склад WB» (FBW)",
+    "old": "18.05.2026",
+    "new": "22.12.2026"
+  },
+  {
+    "run": "2026-12-23",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/kz/material/customer-profile-report-v2-kz",
+    "title": "Отчёт «Портрет покупателя»",
+    "old": "30.11.2026",
+    "new": "22.12.2026"
+  },
+  {
+    "run": "2026-12-23",
+    "type": "removed",
+    "url": "https://seller.wildberries.ru/instructions/ru/kz/material/how-to-create-cards-for-dietary-supplements-kz",
+    "title": "Заполнение полей карточек товаров категории «БАДы»",
+    "old": "18.05.2026",
+    "new": null
   }
 ]

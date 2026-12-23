@@ -1,6 +1,6 @@
 # История изменений справки WB — 🇹🇯 Таджикистан — последние 90 дней
 
-_Сформировано: 2026-12-22_
+_Сформировано: 2026-12-23_
 
 ## 2026-12-22
 ### Сменилась дата «Обновлено» (1)
@@ -297,8 +297,3 @@ _Сформировано: 2026-12-22_
 ### Новые статьи (1)
 - **Отчёт по возвратам и перемещению товаров** (Обновлено 21.09.2026)
   https://seller.wildberries.ru/instructions/ru/tj/material/returns-and-item-transfer-perort-tajikistan
-
-
-## 2026-09-23
-### Исчезли статьи (1)
-- ~~Отчёт по возвратам и перемещению товаров~~  https://seller.wildberries.ru/instructions/ru/tj/material/returns-and-item-transfer-perort-tajikistan

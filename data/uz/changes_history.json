@@ -6566,5 +6566,13 @@
     "title": "Отчёт «История остатков»",
     "old": "23.11.2026",
     "new": "21.12.2026"
+  },
+  {
+    "run": "2026-12-23",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/uz/material/customer-profile-report-v2-uz",
+    "title": "Отчёт «Портрет покупателя»",
+    "old": "30.11.2026",
+    "new": "21.12.2026"
   }
 ]

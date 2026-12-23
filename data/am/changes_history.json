@@ -6558,5 +6558,45 @@
     "title": "Отзывы покупателей",
     "old": "27.07.2026",
     "new": "21.12.2026"
+  },
+  {
+    "run": "2026-12-23",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/am/material/common-errors-when-shipping-supplies-through-the-fbw-armenia",
+    "title": "Частые ошибки при отгрузке поставки на склад Wildberries по модели «Склад WB» (FBW)",
+    "old": "18.05.2026",
+    "new": "22.12.2026"
+  },
+  {
+    "run": "2026-12-23",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/am/material/customers-portrait-perort-am",
+    "title": "Отчёт «Портрет покупателя»",
+    "old": "30.11.2026",
+    "new": "22.12.2026"
+  },
+  {
+    "run": "2026-12-23",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/am/material/history-of-remains-report-armenia",
+    "title": "Отчёт «История остатков»",
+    "old": "23.11.2026",
+    "new": "21.12.2026"
+  },
+  {
+    "run": "2026-12-23",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/am/material/wb-api-data-categories-am",
+    "title": "Категории данных WB API: как выбрать нужные для вашей интеграции",
+    "old": "14.12.2026",
+    "new": "22.12.2026"
+  },
+  {
+    "run": "2026-12-23",
+    "type": "removed",
+    "url": "https://seller.wildberries.ru/instructions/ru/am/material/how-to-create-cards-for-dietary-supplements-am",
+    "title": "Заполнение полей карточек товаров категории «БАДы»",
+    "old": "18.05.2026",
+    "new": null
   }
 ]
