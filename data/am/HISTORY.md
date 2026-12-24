@@ -1,6 +1,20 @@
 # История изменений справки WB — 🇦🇲 Армения — последние 90 дней
 
-_Сформировано: 2026-12-23_
+_Сформировано: 2026-12-24_
+
+## 2026-12-24
+### Сменилась дата «Обновлено» (5)
+- **Автовозврат товара продавцу по модели «Маркетплейс» (FBS)**: 26.11.2026 → 23.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/autoreturn-of-goods-to-the-seller-armenia
+- **Разрешительные документы**: 07.12.2026 → 22.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/certificates-and-conformity-declarations-am
+- **Частые ошибки при отгрузке поставки на склад Wildberries по модели «Склад WB» (FBW)**: 22.12.2026 → 18.05.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/common-errors-when-shipping-supplies-through-the-fbw-armenia
+- **Отчёт «Показатели»**: 16.12.2026 → 23.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/income-and-expenses-report-am
+- **Этап 1. Обработка нового заказа по модели «Маркетплейс» (FBS)**: 28.09.2026 → 23.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/step-1-processing-a-new-order-through-fbs-armenia
+
 
 ## 2026-12-23
 ### Сменилась дата «Обновлено» (4)
@@ -563,18 +577,4 @@ _Сформировано: 2026-12-23_
 - **Товары, продажа которых запрещена или частично ограничена на Wildberries**: 18.09.2026 → 25.09.2026
   https://seller.wildberries.ru/instructions/ru/am/material/prohibited-or-partially-restricted-products-am
 - **Отчёт по удержаниям**: 18.05.2026 → 22.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/withholding-report-armenia
-
-
-## 2026-09-24
-### Сменилась дата «Обновлено» (5)
-- **Справочный центр**: 27.07.2026 → None
-  https://seller.wildberries.ru/instructions/ru/am/material/how-to-improve-photos-and-videos-in-a-card-ar
-- **Отчёт «Доходы и расходы: показатели»**: 06.08.2026 → 17.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/income-and-expenses-report-am
-- **Отчёт «Поисковые запросы: ваши товары»**: 21.09.2026 → 23.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/search-queries-report-am
-- **Продажа табачной продукции на Wildberries в Армении**: 18.05.2026 → 16.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/selling-tobacco-products-on-wildberries-in-armenia
-- **Отчёт по удержаниям**: 22.09.2026 → 18.05.2026
   https://seller.wildberries.ru/instructions/ru/am/material/withholding-report-armenia

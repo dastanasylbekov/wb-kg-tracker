@@ -1,6 +1,18 @@
 # История изменений справки WB — 🇺🇿 Узбекистан — последние 90 дней
 
-_Сформировано: 2026-12-23_
+_Сформировано: 2026-12-24_
+
+## 2026-12-24
+### Сменилась дата «Обновлено» (4)
+- **Автовозврат товара продавцу по модели «Маркетплейс» (FBS)**: 26.11.2026 → 23.12.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/autoreturn-of-goods-to-the-seller-uzbekistan
+- **Частые ошибки при отгрузке поставки на склад Wildberries по модели «Склад WB» (FBW)**: 18.05.2026 → 22.12.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/common-errors-when-shipping-supplies-through-the-fbw-uzbekistan
+- **Отчёт «Портрет покупателя»**: 21.12.2026 → 22.12.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/customer-profile-report-v2-uz
+- **Этап 1. Обработка нового заказа по модели «Маркетплейс» (FBS)**: 28.09.2026 → 23.12.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/step-1-processing-a-new-order-through-fbs-uzbekistan
+
 
 ## 2026-12-23
 ### Сменилась дата «Обновлено» (1)
@@ -561,18 +573,4 @@ _Сформировано: 2026-12-23_
 - **Ярлыки для фильтрации товаров**: 18.09.2026 → 18.05.2026
   https://seller.wildberries.ru/instructions/ru/uz/material/labels-for-filtering-products-uzbekistan
 - **Поддержка продавцов**: 27.07.2026 → 18.09.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/seller-support-uzbekistan
-
-
-## 2026-09-24
-### Сменилась дата «Обновлено» (5)
-- **Безопасность данных и профиля продавца**: 01.09.2026 → 22.09.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/data-and-user-security-for-uzb
-- **Отчёт «Календарь событий»**: 10.09.2026 → 21.09.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/events-calendar-uzb
-- **Отчёт «Поисковые запросы на WB»**: 01.07.2026 → 22.09.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/search-analytics-report-uz
-- **Отчёт «Поисковые запросы: ваши товары»**: 21.09.2026 → 23.09.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/search-queries-report-uz
-- **Поддержка продавцов**: 18.09.2026 → 27.07.2026
   https://seller.wildberries.ru/instructions/ru/uz/material/seller-support-uzbekistan

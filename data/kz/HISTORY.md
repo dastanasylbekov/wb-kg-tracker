@@ -1,6 +1,16 @@
 # История изменений справки WB — 🇰🇿 Казахстан — последние 90 дней
 
-_Сформировано: 2026-12-23_
+_Сформировано: 2026-12-24_
+
+## 2026-12-24
+### Сменилась дата «Обновлено» (1)
+- **Этап 1. Обработка нового заказа по модели «Маркетплейс» (FBS)**: 28.09.2026 → 23.12.2026
+  https://seller.wildberries.ru/instructions/ru/kz/material/step-1-processing-a-new-order-through-fbs-kazakhstan
+
+### Новые статьи (1)
+- **Справочный центр** (Обновлено None)
+  https://seller.wildberries.ru/instructions/ru/kz/material/how-to-create-cards-for-dietary-supplements-kz
+
 
 ## 2026-12-23
 ### Сменилась дата «Обновлено» (5)
@@ -549,17 +559,3 @@ _Сформировано: 2026-12-23_
   https://seller.wildberries.ru/instructions/ru/kz/material/users-and-accesses-kazakhstan
 - **«Помощник»: аналитика и данные по вашим товарам**: 10.09.2026 → 24.09.2026
   https://seller.wildberries.ru/instructions/ru/kz/material/wbot-analytics-in-the-app-kz
-
-
-## 2026-09-24
-### Сменилась дата «Обновлено» (5)
-- **Безопасность данных и профиля продавца**: 22.09.2026 → 01.09.2026
-  https://seller.wildberries.ru/instructions/ru/kz/material/data-and-user-security-for-kz
-- **Отчёт «Лента заказов»**: 11.09.2026 → 16.09.2026
-  https://seller.wildberries.ru/instructions/ru/kz/material/order-feed-report-kz
-- **Отчёт «Поисковые запросы: ваши товары»**: 21.09.2026 → 23.09.2026
-  https://seller.wildberries.ru/instructions/ru/kz/material/search-queries-report-kazakhstan
-- **Пользователи и доступы**: 22.09.2026 → 18.05.2026
-  https://seller.wildberries.ru/instructions/ru/kz/material/users-and-accesses-kazakhstan
-- **Отчёт по удержаниям**: 18.05.2026 → 22.09.2026
-  https://seller.wildberries.ru/instructions/ru/kz/material/withholdings-report-kazakhstan

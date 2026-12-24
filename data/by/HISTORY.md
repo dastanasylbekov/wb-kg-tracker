@@ -1,6 +1,18 @@
 # История изменений справки WB — 🇧🇾 Беларусь — последние 90 дней
 
-_Сформировано: 2026-12-23_
+_Сформировано: 2026-12-24_
+
+## 2026-12-24
+### Сменилась дата «Обновлено» (4)
+- **Отчёт «История остатков»**: 23.11.2026 → 21.12.2026
+  https://seller.wildberries.ru/instructions/ru/by/material/history-of-remains-report-belarus
+- **Отчёт «Показатели»**: 16.12.2026 → 23.12.2026
+  https://seller.wildberries.ru/instructions/ru/by/material/income-and-expenses-report-by
+- **Как оформить услугу платной упаковки товаров на складе Wildberries**: 17.11.2026 → 23.12.2026
+  https://seller.wildberries.ru/instructions/ru/by/material/paid-packaging-of-goods-fbw-by
+- **Этап 1. Обработка нового заказа по модели «Маркетплейс» (FBS)**: 28.09.2026 → 23.12.2026
+  https://seller.wildberries.ru/instructions/ru/by/material/step-1-processing-a-new-order-through-fbs-belarus
+
 
 ## 2026-12-23
 ### Сменилась дата «Обновлено» (6)
@@ -542,19 +554,3 @@ _Сформировано: 2026-12-23_
   https://seller.wildberries.ru/instructions/ru/by/material/product-evaluation-report-by
 - **Пользователи и доступы**: 18.05.2026 → 22.09.2026
   https://seller.wildberries.ru/instructions/ru/by/material/users-and-accesses-belarus
-
-
-## 2026-09-24
-### Сменилась дата «Обновлено» (4)
-- **О сервисе «Витрина магазина»**: 18.05.2026 → 22.09.2026
-  https://seller.wildberries.ru/instructions/ru/by/material/about-seller-showcase-by
-- **Отчёт «Поисковые запросы на WB»**: 01.07.2026 → 22.09.2026
-  https://seller.wildberries.ru/instructions/ru/by/material/search-analytics-report-by
-- **Отчёт «Поисковые запросы: ваши товары»**: 21.09.2026 → 23.09.2026
-  https://seller.wildberries.ru/instructions/ru/by/material/search-queries-report-belarus
-- **Пользователи и доступы**: 22.09.2026 → 18.05.2026
-  https://seller.wildberries.ru/instructions/ru/by/material/users-and-accesses-belarus
-
-### Новые статьи (1)
-- **Отчёт «Аудитория витрины»** (Обновлено 18.05.2026)
-  https://seller.wildberries.ru/instructions/ru/by/material/showcase-audience-report-by

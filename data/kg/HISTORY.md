@@ -1,6 +1,18 @@
 # История изменений справки WB — 🇰🇬 Кыргызстан — последние 90 дней
 
-_Сформировано: 2026-12-23_
+_Сформировано: 2026-12-24_
+
+## 2026-12-24
+### Сменилась дата «Обновлено» (4)
+- **Частые ошибки при отгрузке поставки на склад Wildberries по модели «Склад WB» (FBW)**: 18.05.2026 → 22.12.2026
+  https://seller.wildberries.ru/instructions/ru/kg/material/common-errors-when-shipping-supplies-through-the-fbw-kyrgyzstan
+- **Отчёт «Портрет покупателя»**: 30.11.2026 → 22.12.2026
+  https://seller.wildberries.ru/instructions/ru/kg/material/customer-profile-report-v2-kg
+- **Отчёт «Показатели»**: 16.12.2026 → 23.12.2026
+  https://seller.wildberries.ru/instructions/ru/kg/material/income-and-expenses-report-kg
+- **Этап 1. Обработка нового заказа по модели «Маркетплейс» (FBS)**: 28.09.2026 → 23.12.2026
+  https://seller.wildberries.ru/instructions/ru/kg/material/step-1-processing-a-new-order-through-fbs-kyrgyzstan
+
 
 ## 2026-12-23
 ### Сменилась дата «Обновлено» (2)
@@ -552,15 +564,3 @@ _Сформировано: 2026-12-23_
   https://seller.wildberries.ru/instructions/ru/kg/material/search-analytics-report-kg
 - **Отчёт «Поисковые запросы: ваши товары»**: 21.09.2026 → 16.09.2026
   https://seller.wildberries.ru/instructions/ru/kg/material/search-queries-report-kyrgyzstan
-
-
-## 2026-09-24
-### Сменилась дата «Обновлено» (4)
-- **Отчёт «Календарь событий»**: 10.09.2026 → 21.09.2026
-  https://seller.wildberries.ru/instructions/ru/kg/material/calendar-of-events-report-kyrgyzstan
-- **Безопасность данных и профиля продавца**: 01.09.2026 → 22.09.2026
-  https://seller.wildberries.ru/instructions/ru/kg/material/data-security-kg
-- **Как создать карточку товара**: 16.09.2026 → 03.09.2026
-  https://seller.wildberries.ru/instructions/ru/kg/material/how-to-create-a-product-profile-kyrgyzstan
-- **Отчёт по удержаниям**: 18.05.2026 → 22.09.2026
-  https://seller.wildberries.ru/instructions/ru/kg/material/withholdings-report-kyrgyzstan

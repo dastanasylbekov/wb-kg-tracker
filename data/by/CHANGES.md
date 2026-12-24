@@ -1,24 +1,18 @@
-# Изменения справки WB — 🇧🇾 Беларусь — 2026-12-23
+# Изменения справки WB — 🇧🇾 Беларусь — 2026-12-24
 
-_Прогон: 2026-12-23 15:55 (Бишкек)_
+_Прогон: 2026-12-24 16:12 (Бишкек)_
 
-## Сменилась дата «Обновлено» (6)
-- **Автовозврат товара продавцу по модели «Маркетплейс» (FBS)**: 26.11.2026 → 23.12.2026
-  https://seller.wildberries.ru/instructions/ru/by/material/autoreturn-of-goods-to-the-seller-belarus
-  Текст статьи: `content/by/autoreturn-of-goods-to-the-seller-belarus.md`
-- **Разрешительные документы**: 08.10.2026 → 22.12.2026
-  https://seller.wildberries.ru/instructions/ru/by/material/certificates-and-declarations-of-conformity-belarus
-  Текст статьи: `content/by/certificates-and-declarations-of-conformity-belarus.md`
-- **Частые ошибки при отгрузке поставки на склад Wildberries по модели «Склад WB» (FBW)**: 18.05.2026 → 22.12.2026
-  https://seller.wildberries.ru/instructions/ru/by/material/common-errors-when-shipping-supplies-through-the-fbw-belarus
-  Текст статьи: `content/by/common-errors-when-shipping-supplies-through-the-fbw-belarus.md`
-- **Отчёт «Портрет покупателя»**: 30.11.2026 → 22.12.2026
-  https://seller.wildberries.ru/instructions/ru/by/material/customer-profile-report-v2
-  Текст статьи: `content/by/customer-profile-report-v2.md`
-- **Справочный центр**: 18.05.2026 → None
-  https://seller.wildberries.ru/instructions/ru/by/material/how-to-create-cards-for-dietary-supplements-by
-  Текст статьи: `content/by/how-to-create-cards-for-dietary-supplements-by.md`
-- **Категории данных WB API: как выбрать нужные для вашей интеграции**: 14.12.2026 → 22.12.2026
-  https://seller.wildberries.ru/instructions/ru/by/material/wb-api-data-categories-by
-  Текст статьи: `content/by/wb-api-data-categories-by.md`
+## Сменилась дата «Обновлено» (4)
+- **Отчёт «История остатков»**: 23.11.2026 → 21.12.2026
+  https://seller.wildberries.ru/instructions/ru/by/material/history-of-remains-report-belarus
+  Текст статьи: `content/by/history-of-remains-report-belarus.md`
+- **Отчёт «Показатели»**: 16.12.2026 → 23.12.2026
+  https://seller.wildberries.ru/instructions/ru/by/material/income-and-expenses-report-by
+  Текст статьи: `content/by/income-and-expenses-report-by.md`
+- **Как оформить услугу платной упаковки товаров на складе Wildberries**: 17.11.2026 → 23.12.2026
+  https://seller.wildberries.ru/instructions/ru/by/material/paid-packaging-of-goods-fbw-by
+  Текст статьи: `content/by/paid-packaging-of-goods-fbw-by.md`
+- **Этап 1. Обработка нового заказа по модели «Маркетплейс» (FBS)**: 28.09.2026 → 23.12.2026
+  https://seller.wildberries.ru/instructions/ru/by/material/step-1-processing-a-new-order-through-fbs-belarus
+  Текст статьи: `content/by/step-1-processing-a-new-order-through-fbs-belarus.md`
 
