@@ -1,6 +1,20 @@
 # История изменений справки WB — 🇦🇲 Армения — последние 90 дней
 
-_Сформировано: 2026-12-24_
+_Сформировано: 2026-12-25_
+
+## 2026-12-25
+### Сменилась дата «Обновлено» (3)
+- **Частые ошибки при отгрузке поставки на склад Wildberries по модели «Склад WB» (FBW)**: 18.05.2026 → 22.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/common-errors-when-shipping-supplies-through-the-fbw-armenia
+- **Как создать карточку товара**: 16.09.2026 → 25.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/how-to-create-a-product-card-armenia
+- **Отчёт «Лента заказов»**: 24.11.2026 → 24.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/order-feed-report-by
+
+### Новые статьи (1)
+- **Справочный центр** (Обновлено None)
+  https://seller.wildberries.ru/instructions/ru/am/material/how-to-create-cards-for-dietary-supplements-am
+
 
 ## 2026-12-24
 ### Сменилась дата «Обновлено» (5)
@@ -564,17 +578,3 @@ _Сформировано: 2026-12-24_
 ### Правки без смены даты (1)
 - **Товары, продажа которых запрещена или частично ограничена на Wildberries**: 2026-09-25T09:23:06.640876Z → 2026-09-25T09:34:10.27336Z
   https://seller.wildberries.ru/instructions/ru/am/material/prohibited-or-partially-restricted-products-am
-
-
-## 2026-09-25
-### Сменилась дата «Обновлено» (5)
-- **Безопасность данных и профиля продавца**: 01.09.2026 → 22.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/data-and-seller-account-security-for-armenia
-- **Как улучшить фото и видео в карточке**: None → 27.07.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/how-to-improve-photos-and-videos-in-a-card-ar
-- **Отчёт «Оценка товара»**: 27.08.2026 → 24.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/product-evaluation-report-ar
-- **Товары, продажа которых запрещена или частично ограничена на Wildberries**: 18.09.2026 → 25.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/prohibited-or-partially-restricted-products-am
-- **Отчёт по удержаниям**: 18.05.2026 → 22.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/withholding-report-armenia

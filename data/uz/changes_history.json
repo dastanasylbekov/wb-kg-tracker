@@ -6606,5 +6606,53 @@
     "title": "Этап 1. Обработка нового заказа по модели «Маркетплейс» (FBS)",
     "old": "28.09.2026",
     "new": "23.12.2026"
+  },
+  {
+    "run": "2026-12-25",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/uz/material/api-integration-with-token-uz",
+    "title": "Как подключиться по API через токен",
+    "old": "28.05.2026",
+    "new": "24.12.2026"
+  },
+  {
+    "run": "2026-12-25",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/uz/material/how-to-create-a-product-card-for-uzbekistan",
+    "title": "Как создать карточку товара",
+    "old": "17.09.2026",
+    "new": "25.12.2026"
+  },
+  {
+    "run": "2026-12-25",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/uz/material/oauth20-api-integration-uz",
+    "title": "Как подключиться по API через OAuth 2.0",
+    "old": "28.05.2026",
+    "new": "24.12.2026"
+  },
+  {
+    "run": "2026-12-25",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/uz/material/statuses-limits-and-card-settings-uzbekistan",
+    "title": "Статусы, лимиты и настройки карточек",
+    "old": "18.05.2026",
+    "new": "24.12.2026"
+  },
+  {
+    "run": "2026-12-25",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/uz/material/wb-api-data-categories-uz",
+    "title": "Категории данных WB API: как выбрать нужные для вашей интеграции",
+    "old": "26.08.2026",
+    "new": "24.12.2026"
+  },
+  {
+    "run": "2026-12-25",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/uz/material/wbapi-how-to-work-uz",
+    "title": "Что такое WB API и как с ним работать",
+    "old": "18.05.2026",
+    "new": "24.12.2026"
   }
 ]

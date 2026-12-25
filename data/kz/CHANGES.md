@@ -1,13 +1,15 @@
-# Изменения справки WB — 🇰🇿 Казахстан — 2026-12-24
+# Изменения справки WB — 🇰🇿 Казахстан — 2026-12-25
 
-_Прогон: 2026-12-24 16:18 (Бишкек)_
+_Прогон: 2026-12-25 16:26 (Бишкек)_
 
-## Сменилась дата «Обновлено» (1)
-- **Этап 1. Обработка нового заказа по модели «Маркетплейс» (FBS)**: 28.09.2026 → 23.12.2026
-  https://seller.wildberries.ru/instructions/ru/kz/material/step-1-processing-a-new-order-through-fbs-kazakhstan
-  Текст статьи: `content/kz/step-1-processing-a-new-order-through-fbs-kazakhstan.md`
+## Сменилась дата «Обновлено» (2)
+- **Как создать карточку товара**: 16.09.2026 → 24.12.2026
+  https://seller.wildberries.ru/instructions/ru/kz/material/how-to-create-a-product-profile-kazakhstan
+  Текст статьи: `content/kz/how-to-create-a-product-profile-kazakhstan.md`
+- **Отчёт «Показатели»**: 16.12.2026 → 23.12.2026
+  https://seller.wildberries.ru/instructions/ru/kz/material/income-and-expenses-report-kz
+  Текст статьи: `content/kz/income-and-expenses-report-kz.md`
 
-## Новые статьи (1)
-- **Справочный центр** (Обновлено None)
-  https://seller.wildberries.ru/instructions/ru/kz/material/how-to-create-cards-for-dietary-supplements-kz
+## Исчезли статьи (1)
+- ~~Справочный центр~~  https://seller.wildberries.ru/instructions/ru/kz/material/how-to-create-cards-for-dietary-supplements-kz
 

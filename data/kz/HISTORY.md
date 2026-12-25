@@ -1,6 +1,17 @@
 # История изменений справки WB — 🇰🇿 Казахстан — последние 90 дней
 
-_Сформировано: 2026-12-24_
+_Сформировано: 2026-12-25_
+
+## 2026-12-25
+### Сменилась дата «Обновлено» (2)
+- **Как создать карточку товара**: 16.09.2026 → 24.12.2026
+  https://seller.wildberries.ru/instructions/ru/kz/material/how-to-create-a-product-profile-kazakhstan
+- **Отчёт «Показатели»**: 16.12.2026 → 23.12.2026
+  https://seller.wildberries.ru/instructions/ru/kz/material/income-and-expenses-report-kz
+
+### Исчезли статьи (1)
+- ~~Справочный центр~~  https://seller.wildberries.ru/instructions/ru/kz/material/how-to-create-cards-for-dietary-supplements-kz
+
 
 ## 2026-12-24
 ### Сменилась дата «Обновлено» (1)
@@ -549,13 +560,3 @@ _Сформировано: 2026-12-24_
   https://seller.wildberries.ru/instructions/ru/kz/material/sales-by-regions-report-kazakhstan
 - **Отчёт «Воронка продаж. Сравнение с периодом»**: 04.09.2026 → 28.09.2026
   https://seller.wildberries.ru/instructions/ru/kz/material/sales-funnel-report-kazakhstan
-
-
-## 2026-09-25
-### Сменилась дата «Обновлено» (3)
-- **Безопасность данных и профиля продавца**: 01.09.2026 → 22.09.2026
-  https://seller.wildberries.ru/instructions/ru/kz/material/data-and-user-security-for-kz
-- **Пользователи и доступы**: 18.05.2026 → 22.09.2026
-  https://seller.wildberries.ru/instructions/ru/kz/material/users-and-accesses-kazakhstan
-- **«Помощник»: аналитика и данные по вашим товарам**: 10.09.2026 → 24.09.2026
-  https://seller.wildberries.ru/instructions/ru/kz/material/wbot-analytics-in-the-app-kz

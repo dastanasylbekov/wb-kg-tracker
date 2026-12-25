@@ -1,6 +1,14 @@
 # История изменений справки WB — 🇰🇬 Кыргызстан — последние 90 дней
 
-_Сформировано: 2026-12-24_
+_Сформировано: 2026-12-25_
+
+## 2026-12-25
+### Сменилась дата «Обновлено» (2)
+- **Автовозврат товара продавцу по модели «Маркетплейс» (FBS)**: 26.11.2026 → 23.12.2026
+  https://seller.wildberries.ru/instructions/ru/kg/material/autoreturn-of-goods-to-the-seller-kyrgyzstan
+- **Как создать карточку товара**: 16.09.2026 → 24.12.2026
+  https://seller.wildberries.ru/instructions/ru/kg/material/how-to-create-a-product-profile-kyrgyzstan
+
 
 ## 2026-12-24
 ### Сменилась дата «Обновлено» (4)
@@ -552,15 +560,3 @@ _Сформировано: 2026-12-24_
   https://seller.wildberries.ru/instructions/ru/kg/material/search-queries-report-kyrgyzstan
 - **«Помощник»: аналитика и данные по вашим товарам**: 10.09.2026 → 24.09.2026
   https://seller.wildberries.ru/instructions/ru/kg/material/wbot-analytics-in-the-app-kg
-
-
-## 2026-09-25
-### Сменилась дата «Обновлено» (4)
-- **Отчёт «Календарь событий»**: 21.09.2026 → 10.09.2026
-  https://seller.wildberries.ru/instructions/ru/kg/material/calendar-of-events-report-kyrgyzstan
-- **Как создать карточку товара**: 03.09.2026 → 16.09.2026
-  https://seller.wildberries.ru/instructions/ru/kg/material/how-to-create-a-product-profile-kyrgyzstan
-- **Отчёт «Поисковые запросы на WB»**: 01.07.2026 → 22.09.2026
-  https://seller.wildberries.ru/instructions/ru/kg/material/search-analytics-report-kg
-- **Отчёт «Поисковые запросы: ваши товары»**: 21.09.2026 → 16.09.2026
-  https://seller.wildberries.ru/instructions/ru/kg/material/search-queries-report-kyrgyzstan

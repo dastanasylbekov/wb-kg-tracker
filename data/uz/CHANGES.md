@@ -1,18 +1,24 @@
-# Изменения справки WB — 🇺🇿 Узбекистан — 2026-12-24
+# Изменения справки WB — 🇺🇿 Узбекистан — 2026-12-25
 
-_Прогон: 2026-12-24 16:30 (Бишкек)_
+_Прогон: 2026-12-25 16:41 (Бишкек)_
 
-## Сменилась дата «Обновлено» (4)
-- **Автовозврат товара продавцу по модели «Маркетплейс» (FBS)**: 26.11.2026 → 23.12.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/autoreturn-of-goods-to-the-seller-uzbekistan
-  Текст статьи: `content/uz/autoreturn-of-goods-to-the-seller-uzbekistan.md`
-- **Частые ошибки при отгрузке поставки на склад Wildberries по модели «Склад WB» (FBW)**: 18.05.2026 → 22.12.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/common-errors-when-shipping-supplies-through-the-fbw-uzbekistan
-  Текст статьи: `content/uz/common-errors-when-shipping-supplies-through-the-fbw-uzbekistan.md`
-- **Отчёт «Портрет покупателя»**: 21.12.2026 → 22.12.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/customer-profile-report-v2-uz
-  Текст статьи: `content/uz/customer-profile-report-v2-uz.md`
-- **Этап 1. Обработка нового заказа по модели «Маркетплейс» (FBS)**: 28.09.2026 → 23.12.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/step-1-processing-a-new-order-through-fbs-uzbekistan
-  Текст статьи: `content/uz/step-1-processing-a-new-order-through-fbs-uzbekistan.md`
+## Сменилась дата «Обновлено» (6)
+- **Как подключиться по API через токен**: 28.05.2026 → 24.12.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/api-integration-with-token-uz
+  Текст статьи: `content/uz/api-integration-with-token-uz.md`
+- **Как создать карточку товара**: 17.09.2026 → 25.12.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/how-to-create-a-product-card-for-uzbekistan
+  Текст статьи: `content/uz/how-to-create-a-product-card-for-uzbekistan.md`
+- **Как подключиться по API через OAuth 2.0**: 28.05.2026 → 24.12.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/oauth20-api-integration-uz
+  Текст статьи: `content/uz/oauth20-api-integration-uz.md`
+- **Статусы, лимиты и настройки карточек**: 18.05.2026 → 24.12.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/statuses-limits-and-card-settings-uzbekistan
+  Текст статьи: `content/uz/statuses-limits-and-card-settings-uzbekistan.md`
+- **Категории данных WB API: как выбрать нужные для вашей интеграции**: 26.08.2026 → 24.12.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/wb-api-data-categories-uz
+  Текст статьи: `content/uz/wb-api-data-categories-uz.md`
+- **Что такое WB API и как с ним работать**: 18.05.2026 → 24.12.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/wbapi-how-to-work-uz
+  Текст статьи: `content/uz/wbapi-how-to-work-uz.md`
 

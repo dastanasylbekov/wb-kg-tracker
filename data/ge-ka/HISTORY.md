@@ -1,6 +1,6 @@
 # История изменений справки WB — 🇬🇪 Грузия (ka) — последние 90 дней
 
-_Сформировано: 2026-12-24_
+_Сформировано: 2026-12-25_
 
 ## 2026-12-21
 ### Сменилась дата «Обновлено» (1)
@@ -83,8 +83,3 @@ _Сформировано: 2026-12-24_
 ### Сменилась дата «Обновлено» (1)
 - **დახმარების ცენტრი**: 18.5.2026 → None
   https://seller.wildberries.ge/instructions/ka/ge/material/rules-for-filling-out-a-product-card-ge
-
-
-## 2026-09-25
-### Исчезли статьи (1)
-- ~~სელერების მხარდაჭერა~~  https://seller.wildberries.ge/instructions/ka/ge/material/contact-support-desk-for-sellers-ge

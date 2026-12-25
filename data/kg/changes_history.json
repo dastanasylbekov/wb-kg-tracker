@@ -6774,5 +6774,21 @@
     "title": "Этап 1. Обработка нового заказа по модели «Маркетплейс» (FBS)",
     "old": "28.09.2026",
     "new": "23.12.2026"
+  },
+  {
+    "run": "2026-12-25",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/kg/material/autoreturn-of-goods-to-the-seller-kyrgyzstan",
+    "title": "Автовозврат товара продавцу по модели «Маркетплейс» (FBS)",
+    "old": "26.11.2026",
+    "new": "23.12.2026"
+  },
+  {
+    "run": "2026-12-25",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/kg/material/how-to-create-a-product-profile-kyrgyzstan",
+    "title": "Как создать карточку товара",
+    "old": "16.09.2026",
+    "new": "24.12.2026"
   }
 ]

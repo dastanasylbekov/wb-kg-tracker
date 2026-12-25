@@ -6638,5 +6638,37 @@
     "title": "Этап 1. Обработка нового заказа по модели «Маркетплейс» (FBS)",
     "old": "28.09.2026",
     "new": "23.12.2026"
+  },
+  {
+    "run": "2026-12-25",
+    "type": "added",
+    "url": "https://seller.wildberries.ru/instructions/ru/am/material/how-to-create-cards-for-dietary-supplements-am",
+    "title": "Справочный центр",
+    "old": null,
+    "new": null
+  },
+  {
+    "run": "2026-12-25",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/am/material/common-errors-when-shipping-supplies-through-the-fbw-armenia",
+    "title": "Частые ошибки при отгрузке поставки на склад Wildberries по модели «Склад WB» (FBW)",
+    "old": "18.05.2026",
+    "new": "22.12.2026"
+  },
+  {
+    "run": "2026-12-25",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/am/material/how-to-create-a-product-card-armenia",
+    "title": "Как создать карточку товара",
+    "old": "16.09.2026",
+    "new": "25.12.2026"
+  },
+  {
+    "run": "2026-12-25",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/am/material/order-feed-report-by",
+    "title": "Отчёт «Лента заказов»",
+    "old": "24.11.2026",
+    "new": "24.12.2026"
   }
 ]

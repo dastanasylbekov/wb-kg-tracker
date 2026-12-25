@@ -1,6 +1,23 @@
 # История изменений справки WB — 🇧🇾 Беларусь — последние 90 дней
 
-_Сформировано: 2026-12-24_
+_Сформировано: 2026-12-25_
+
+## 2026-12-25
+### Сменилась дата «Обновлено» (5)
+- **Автовозврат товара продавцу**: 23.12.2026 → 26.11.2026
+  https://seller.wildberries.ru/instructions/ru/by/material/autoreturn-of-goods-to-the-seller-belarus
+- **Как создать карточку товара**: 16.09.2026 → 25.12.2026
+  https://seller.wildberries.ru/instructions/ru/by/material/how-to-create-a-product-profile-rb
+- **Отчёт «Лента заказов»**: 24.11.2026 → 24.12.2026
+  https://seller.wildberries.ru/instructions/ru/by/material/order-feed-report-rb
+- **Как оформить услугу платной упаковки товаров на складе Wildberries**: 23.12.2026 → 17.11.2026
+  https://seller.wildberries.ru/instructions/ru/by/material/paid-packaging-of-goods-fbw-by
+- **Категории данных WB API: как выбрать нужные для вашей интеграции**: 22.12.2026 → 14.12.2026
+  https://seller.wildberries.ru/instructions/ru/by/material/wb-api-data-categories-by
+
+### Исчезли статьи (1)
+- ~~Справочный центр~~  https://seller.wildberries.ru/instructions/ru/by/material/how-to-create-cards-for-dietary-supplements-by
+
 
 ## 2026-12-24
 ### Сменилась дата «Обновлено» (4)
@@ -546,11 +563,3 @@ _Сформировано: 2026-12-24_
 ## 2026-09-28
 ### Исчезли статьи (1)
 - ~~Отчёт «Аудитория витрины»~~  https://seller.wildberries.ru/instructions/ru/by/material/showcase-audience-report-by
-
-
-## 2026-09-25
-### Сменилась дата «Обновлено» (2)
-- **Отчёт «Оценка товара»**: 27.08.2026 → 24.09.2026
-  https://seller.wildberries.ru/instructions/ru/by/material/product-evaluation-report-by
-- **Пользователи и доступы**: 18.05.2026 → 22.09.2026
-  https://seller.wildberries.ru/instructions/ru/by/material/users-and-accesses-belarus

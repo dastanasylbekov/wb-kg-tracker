@@ -1,6 +1,22 @@
 # История изменений справки WB — 🇺🇿 Узбекистан — последние 90 дней
 
-_Сформировано: 2026-12-24_
+_Сформировано: 2026-12-25_
+
+## 2026-12-25
+### Сменилась дата «Обновлено» (6)
+- **Как подключиться по API через токен**: 28.05.2026 → 24.12.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/api-integration-with-token-uz
+- **Как создать карточку товара**: 17.09.2026 → 25.12.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/how-to-create-a-product-card-for-uzbekistan
+- **Как подключиться по API через OAuth 2.0**: 28.05.2026 → 24.12.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/oauth20-api-integration-uz
+- **Статусы, лимиты и настройки карточек**: 18.05.2026 → 24.12.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/statuses-limits-and-card-settings-uzbekistan
+- **Категории данных WB API: как выбрать нужные для вашей интеграции**: 26.08.2026 → 24.12.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/wb-api-data-categories-uz
+- **Что такое WB API и как с ним работать**: 18.05.2026 → 24.12.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/wbapi-how-to-work-uz
+
 
 ## 2026-12-24
 ### Сменилась дата «Обновлено» (4)
@@ -562,15 +578,3 @@ _Сформировано: 2026-12-24_
   https://seller.wildberries.ru/instructions/ru/uz/material/users-and-accesses-uzbekistan
 - **«Помощник»: аналитика и данные по вашим товарам**: 10.09.2026 → 24.09.2026
   https://seller.wildberries.ru/instructions/ru/uz/material/wbot-analytics-in-the-app-uz
-
-
-## 2026-09-25
-### Сменилась дата «Обновлено» (4)
-- **Безопасность данных и профиля продавца**: 22.09.2026 → 01.09.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/data-and-user-security-for-uzb
-- **Отчёт «Календарь событий»**: 21.09.2026 → 10.09.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/events-calendar-uzb
-- **Ярлыки для фильтрации товаров**: 18.09.2026 → 18.05.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/labels-for-filtering-products-uzbekistan
-- **Поддержка продавцов**: 27.07.2026 → 18.09.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/seller-support-uzbekistan
