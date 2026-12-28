@@ -1,6 +1,21 @@
 # История изменений справки WB — 🇦🇲 Армения — последние 90 дней
 
-_Сформировано: 2026-12-25_
+_Сформировано: 2026-12-28_
+
+## 2026-12-28
+### Сменилась дата «Обновлено» (4)
+- **Статусы, лимиты и настройки карточек**: 16.09.2026 → 24.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/card-statuses-limits-and-settings-armenia
+- **Декларация на товары (Грузовая таможенная декларация)**: 17.08.2026 → 25.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/cargo-customs-declaration-am
+- **Частые вопросы по изменению данных продавца**: 18.05.2026 → 25.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/changing-sellers-details-faq-armenia
+- **Раздел «Профиль» на портале продавца**: 26.11.2026 → 25.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/profile-section-on-the-sellers-portal-armenia
+
+### Исчезли статьи (1)
+- ~~Справочный центр~~  https://seller.wildberries.ru/instructions/ru/am/material/how-to-create-cards-for-dietary-supplements-am
+
 
 ## 2026-12-25
 ### Сменилась дата «Обновлено» (3)
@@ -566,15 +581,3 @@ _Сформировано: 2026-12-25_
   https://seller.wildberries.ru/instructions/ru/am/material/step-1-processing-a-new-order-through-fbs-armenia
 - **«Помощник»: аналитика и данные по вашим товарам**: 10.09.2026 → 24.09.2026
   https://seller.wildberries.ru/instructions/ru/am/material/wbot-analytics-in-the-app-am
-
-
-## 2026-09-28
-### Сменилась дата «Обновлено» (2)
-- **Отчёт «География заказов»**: 03.09.2026 → 25.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/deliveries-by-region-report-armenia
-- **Отчёт «Продажи по регионам»**: 03.09.2026 → 25.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/sales-by-regions-report-armenia
-
-### Правки без смены даты (1)
-- **Товары, продажа которых запрещена или частично ограничена на Wildberries**: 2026-09-25T09:23:06.640876Z → 2026-09-25T09:34:10.27336Z
-  https://seller.wildberries.ru/instructions/ru/am/material/prohibited-or-partially-restricted-products-am

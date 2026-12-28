@@ -1198,5 +1198,21 @@
     "title": "Частые ошибки при отгрузке поставки на склад Wildberries по модели «Склад WB» (FBW)",
     "old": "05.06.2026",
     "new": "22.12.2026"
+  },
+  {
+    "run": "2026-12-28",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ge/instructions/ru/ge/material/how-to-create-a-product-card-ge",
+    "title": "Как создать карточку товара",
+    "old": "30.06.2026",
+    "new": "24.12.2026"
+  },
+  {
+    "run": "2026-12-28",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ge/instructions/ru/ge/material/problematic-products-ge",
+    "title": "Проблемные товары",
+    "old": "13.10.2026",
+    "new": "24.12.2026"
   }
 ]

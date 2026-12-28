@@ -1,6 +1,14 @@
 # История изменений справки WB — 🇬🇪 Грузия — последние 90 дней
 
-_Сформировано: 2026-12-25_
+_Сформировано: 2026-12-28_
+
+## 2026-12-28
+### Сменилась дата «Обновлено» (2)
+- **Как создать карточку товара**: 30.06.2026 → 24.12.2026
+  https://seller.wildberries.ge/instructions/ru/ge/material/how-to-create-a-product-card-ge
+- **Проблемные товары**: 13.10.2026 → 24.12.2026
+  https://seller.wildberries.ge/instructions/ru/ge/material/problematic-products-ge
+
 
 ## 2026-12-23
 ### Сменилась дата «Обновлено» (1)
@@ -102,13 +110,3 @@ _Сформировано: 2026-12-25_
 ## 2026-09-29
 ### Исчезли статьи (1)
 - ~~Справочный центр~~  https://seller.wildberries.ge/instructions/ru/ge/material/rules-for-filling-out-a-product-card-ge
-
-
-## 2026-09-28
-### Сменилась дата «Обновлено» (1)
-- **Как создать сразу много карточек товаров**: 30.06.2026 → 25.09.2026
-  https://seller.wildberries.ge/instructions/ru/ge/material/bulk-adding-of-products-ge
-
-### Новые статьи (1)
-- **Справочный центр** (Обновлено None)
-  https://seller.wildberries.ge/instructions/ru/ge/material/rules-for-filling-out-a-product-card-ge

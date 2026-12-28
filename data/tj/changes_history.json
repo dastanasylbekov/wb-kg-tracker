@@ -2110,5 +2110,21 @@
     "title": "Отзывы покупателей",
     "old": "17.07.2026",
     "new": "21.12.2026"
+  },
+  {
+    "run": "2026-12-28",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/tj/material/how-to-create-a-product-card-tj",
+    "title": "Как создать карточку товара",
+    "old": "11.08.2026",
+    "new": "24.12.2026"
+  },
+  {
+    "run": "2026-12-28",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/tj/material/profile-section-on-the-seller-portal-tj",
+    "title": "Раздел «Профиль» на портале продавца",
+    "old": "26.11.2026",
+    "new": "25.12.2026"
   }
 ]

@@ -6790,5 +6790,45 @@
     "title": "Как создать карточку товара",
     "old": "16.09.2026",
     "new": "24.12.2026"
+  },
+  {
+    "run": "2026-12-28",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/kg/material/card-statuses-limits-and-settings-kyrgyzstan",
+    "title": "Статусы, лимиты и настройки карточек",
+    "old": "18.05.2026",
+    "new": "24.12.2026"
+  },
+  {
+    "run": "2026-12-28",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/kg/material/cargo-customs-declaration-kg",
+    "title": "Декларация на товары (Грузовая таможенная декларация)",
+    "old": "18.05.2026",
+    "new": "25.12.2026"
+  },
+  {
+    "run": "2026-12-28",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/kg/material/changing-personal-data-faq-krgz",
+    "title": "Частые вопросы по изменению данных продавца",
+    "old": "08.12.2026",
+    "new": "25.12.2026"
+  },
+  {
+    "run": "2026-12-28",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/kg/material/how-to-create-a-product-profile-kyrgyzstan",
+    "title": "Как создать карточку товара",
+    "old": "24.12.2026",
+    "new": "25.12.2026"
+  },
+  {
+    "run": "2026-12-28",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/kg/material/profile-section-on-the-sellers-portal-kyrgyzstan",
+    "title": "Раздел «Профиль» на портале продавца",
+    "old": "26.11.2026",
+    "new": "25.12.2026"
   }
 ]

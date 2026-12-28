@@ -1,6 +1,18 @@
 # История изменений справки WB — 🇧🇾 Беларусь — последние 90 дней
 
-_Сформировано: 2026-12-25_
+_Сформировано: 2026-12-28_
+
+## 2026-12-28
+### Сменилась дата «Обновлено» (4)
+- **Автовозврат товара продавцу по модели «Маркетплейс» (FBS)**: 26.11.2026 → 23.12.2026
+  https://seller.wildberries.ru/instructions/ru/by/material/autoreturn-of-goods-to-the-seller-belarus
+- **Как оформить услугу платной упаковки товаров на складе Wildberries**: 17.11.2026 → 23.12.2026
+  https://seller.wildberries.ru/instructions/ru/by/material/paid-packaging-of-goods-fbw-by
+- **Статусы, лимиты и настройки карточек**: 18.05.2026 → 24.12.2026
+  https://seller.wildberries.ru/instructions/ru/by/material/statuses-limits-and-card-settings-rb
+- **Категории данных WB API: как выбрать нужные для вашей интеграции**: 14.12.2026 → 22.12.2026
+  https://seller.wildberries.ru/instructions/ru/by/material/wb-api-data-categories-by
+
 
 ## 2026-12-25
 ### Сменилась дата «Обновлено» (5)
@@ -558,8 +570,3 @@ _Сформировано: 2026-12-25_
 ### Новые статьи (1)
 - **Товары, продажа которых запрещена или частично ограничена на Wildberries** (Обновлено 28.09.2026)
   https://seller.wildberries.ru/instructions/ru/by/material/prohibited-or-partially-restricted-items-by
-
-
-## 2026-09-28
-### Исчезли статьи (1)
-- ~~Отчёт «Аудитория витрины»~~  https://seller.wildberries.ru/instructions/ru/by/material/showcase-audience-report-by

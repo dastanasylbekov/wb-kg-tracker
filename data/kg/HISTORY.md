@@ -1,6 +1,20 @@
 # История изменений справки WB — 🇰🇬 Кыргызстан — последние 90 дней
 
-_Сформировано: 2026-12-25_
+_Сформировано: 2026-12-28_
+
+## 2026-12-28
+### Сменилась дата «Обновлено» (5)
+- **Статусы, лимиты и настройки карточек**: 18.05.2026 → 24.12.2026
+  https://seller.wildberries.ru/instructions/ru/kg/material/card-statuses-limits-and-settings-kyrgyzstan
+- **Декларация на товары (Грузовая таможенная декларация)**: 18.05.2026 → 25.12.2026
+  https://seller.wildberries.ru/instructions/ru/kg/material/cargo-customs-declaration-kg
+- **Частые вопросы по изменению данных продавца**: 08.12.2026 → 25.12.2026
+  https://seller.wildberries.ru/instructions/ru/kg/material/changing-personal-data-faq-krgz
+- **Как создать карточку товара**: 24.12.2026 → 25.12.2026
+  https://seller.wildberries.ru/instructions/ru/kg/material/how-to-create-a-product-profile-kyrgyzstan
+- **Раздел «Профиль» на портале продавца**: 26.11.2026 → 25.12.2026
+  https://seller.wildberries.ru/instructions/ru/kg/material/profile-section-on-the-sellers-portal-kyrgyzstan
+
 
 ## 2026-12-25
 ### Сменилась дата «Обновлено» (2)
@@ -545,18 +559,4 @@ _Сформировано: 2026-12-25_
 - **Этап 1. Обработка нового заказа по модели «Маркетплейс» (FBS)**: 14.07.2026 → 28.09.2026
   https://seller.wildberries.ru/instructions/ru/kg/material/step-1-processing-a-new-order-through-fbs-kyrgyzstan
 - **«Помощник»: аналитика и данные по вашим товарам**: 24.09.2026 → 10.09.2026
-  https://seller.wildberries.ru/instructions/ru/kg/material/wbot-analytics-in-the-app-kg
-
-
-## 2026-09-28
-### Сменилась дата «Обновлено» (5)
-- **Отчёт «Календарь событий»**: 10.09.2026 → 21.09.2026
-  https://seller.wildberries.ru/instructions/ru/kg/material/calendar-of-events-report-kyrgyzstan
-- **Безопасность данных и профиля продавца**: 22.09.2026 → 01.09.2026
-  https://seller.wildberries.ru/instructions/ru/kg/material/data-security-kg
-- **Отчёт «Оценка товара»**: 27.08.2026 → 24.09.2026
-  https://seller.wildberries.ru/instructions/ru/kg/material/product-evaluation-report-kg
-- **Отчёт «Поисковые запросы: ваши товары»**: 16.09.2026 → 23.09.2026
-  https://seller.wildberries.ru/instructions/ru/kg/material/search-queries-report-kyrgyzstan
-- **«Помощник»: аналитика и данные по вашим товарам**: 10.09.2026 → 24.09.2026
   https://seller.wildberries.ru/instructions/ru/kg/material/wbot-analytics-in-the-app-kg

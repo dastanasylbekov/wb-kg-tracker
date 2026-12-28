@@ -1,6 +1,20 @@
 # История изменений справки WB — 🇰🇿 Казахстан — последние 90 дней
 
-_Сформировано: 2026-12-25_
+_Сформировано: 2026-12-28_
+
+## 2026-12-28
+### Сменилась дата «Обновлено» (5)
+- **Статусы, лимиты и настройки карточек**: 18.05.2026 → 24.12.2026
+  https://seller.wildberries.ru/instructions/ru/kz/material/card-statuses-limits-and-settings-kazakhstan
+- **Декларация на товары (Грузовая таможенная декларация)**: 18.05.2026 → 25.12.2026
+  https://seller.wildberries.ru/instructions/ru/kz/material/cargo-customs-declaration-kz
+- **Как изменить данные продавца**: 08.12.2026 → 25.12.2026
+  https://seller.wildberries.ru/instructions/ru/kz/material/changing-personal-data-faq-kz
+- **Отчёт «Лента заказов»**: 24.11.2026 → 24.12.2026
+  https://seller.wildberries.ru/instructions/ru/kz/material/order-feed-report-kz
+- **Раздел «Профиль» на портале продавца**: 08.12.2026 → 25.12.2026
+  https://seller.wildberries.ru/instructions/ru/kz/material/profile-section-on-the-sellers-portal-kazakhstan
+
 
 ## 2026-12-25
 ### Сменилась дата «Обновлено» (2)
@@ -550,13 +564,3 @@ _Сформировано: 2026-12-25_
   https://seller.wildberries.ru/instructions/ru/kz/material/sales-funnel-report-kazakhstan
 - **Этап 1. Обработка нового заказа по модели «Маркетплейс» (FBS)**: 14.07.2026 → 28.09.2026
   https://seller.wildberries.ru/instructions/ru/kz/material/step-1-processing-a-new-order-through-fbs-kazakhstan
-
-
-## 2026-09-28
-### Сменилась дата «Обновлено» (3)
-- **Отчёт «География заказов»**: 03.09.2026 → 25.09.2026
-  https://seller.wildberries.ru/instructions/ru/kz/material/deliveries-by-region-report-kazakhstan
-- **Отчёт «Продажи по регионам»**: 03.09.2026 → 25.09.2026
-  https://seller.wildberries.ru/instructions/ru/kz/material/sales-by-regions-report-kazakhstan
-- **Отчёт «Воронка продаж. Сравнение с периодом»**: 04.09.2026 → 28.09.2026
-  https://seller.wildberries.ru/instructions/ru/kz/material/sales-funnel-report-kazakhstan

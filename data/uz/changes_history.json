@@ -6654,5 +6654,53 @@
     "title": "Что такое WB API и как с ним работать",
     "old": "18.05.2026",
     "new": "24.12.2026"
+  },
+  {
+    "run": "2026-12-28",
+    "type": "added",
+    "url": "https://seller.wildberries.ru/instructions/ru/uz/material/how-to-add-wildberries-to-commissioners",
+    "title": "Как добавить Wildberries в комиссионеры",
+    "old": null,
+    "new": "25.12.2026"
+  },
+  {
+    "run": "2026-12-28",
+    "type": "added",
+    "url": "https://seller.wildberries.ru/instructions/ru/uz/material/paid-packaging-of-goods-fbw-uz",
+    "title": "Как оформить услугу платной упаковки товаров на складе Wildberries",
+    "old": null,
+    "new": "23.12.2026"
+  },
+  {
+    "run": "2026-12-28",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/uz/material/changing-personal-data-faq-uz",
+    "title": "Частые вопросы по изменению данных продавца",
+    "old": "18.05.2026",
+    "new": "25.12.2026"
+  },
+  {
+    "run": "2026-12-28",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/uz/material/income-and-expenses-report-uz",
+    "title": "Отчёт «Показатели»",
+    "old": "16.12.2026",
+    "new": "23.12.2026"
+  },
+  {
+    "run": "2026-12-28",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/uz/material/profile-section-on-the-sellers-portal-uzbekistan",
+    "title": "Раздел «Профиль» на портале продавца",
+    "old": "26.11.2026",
+    "new": "25.12.2026"
+  },
+  {
+    "run": "2026-12-28",
+    "type": "text_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/uz/material/oauth20-api-integration-uz",
+    "title": "Как подключиться по API через OAuth 2.0",
+    "old": "2026-12-24T14:53:49.842093Z",
+    "new": "2026-12-24T15:28:04.21929Z"
   }
 ]
