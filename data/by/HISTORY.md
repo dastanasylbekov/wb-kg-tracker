@@ -1,6 +1,16 @@
 # История изменений справки WB — 🇧🇾 Беларусь — последние 90 дней
 
-_Сформировано: 2026-12-28_
+_Сформировано: 2026-12-29_
+
+## 2026-12-29
+### Сменилась дата «Обновлено» (3)
+- **Отчёт «Календарь событий»**: 17.12.2026 → 28.12.2026
+  https://seller.wildberries.ru/instructions/ru/by/material/calendar-of-events-report-belarus
+- **Как оформить услугу платной упаковки товаров на складе Wildberries**: 23.12.2026 → 17.11.2026
+  https://seller.wildberries.ru/instructions/ru/by/material/paid-packaging-of-goods-fbw-by
+- **Что такое WB API и как с ним работать**: 07.12.2026 → 28.12.2026
+  https://seller.wildberries.ru/instructions/ru/by/material/wbapi-how-to-work-by
+
 
 ## 2026-12-28
 ### Сменилась дата «Обновлено» (4)
@@ -556,17 +566,3 @@ _Сформировано: 2026-12-28_
 ### Новые статьи (1)
 - **Отчёт «Аудитория витрины»** (Обновлено 18.05.2026)
   https://seller.wildberries.ru/instructions/ru/by/material/showcase-audience-report-by
-
-
-## 2026-09-29
-### Сменилась дата «Обновлено» (3)
-- **Отчёт «География заказов»**: 03.09.2026 → 25.09.2026
-  https://seller.wildberries.ru/instructions/ru/by/material/deliveries-by-region-report-belarus
-- **Отчёт «Продажи по регионам»**: 03.09.2026 → 25.09.2026
-  https://seller.wildberries.ru/instructions/ru/by/material/sales-by-regions-report-belarus
-- **Этап 1. Обработка нового заказа по модели «Маркетплейс» (FBS)**: 14.07.2026 → 28.09.2026
-  https://seller.wildberries.ru/instructions/ru/by/material/step-1-processing-a-new-order-through-fbs-belarus
-
-### Новые статьи (1)
-- **Товары, продажа которых запрещена или частично ограничена на Wildberries** (Обновлено 28.09.2026)
-  https://seller.wildberries.ru/instructions/ru/by/material/prohibited-or-partially-restricted-items-by

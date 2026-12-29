@@ -1,6 +1,20 @@
 # История изменений справки WB — 🇦🇲 Армения — последние 90 дней
 
-_Сформировано: 2026-12-28_
+_Сформировано: 2026-12-29_
+
+## 2026-12-29
+### Сменилась дата «Обновлено» (3)
+- **Отчёт «Сравнение карточек»**: 15.12.2026 → 28.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/cards-comparing-analytics-am
+- **Чат с покупателями**: 26.11.2026 → 28.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/customers-chat-am
+- **Отчёт «Календарь событий»**: 17.12.2026 → 28.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/events-calendar-am
+
+### Новые статьи (1)
+- **Справочный центр** (Обновлено None)
+  https://seller.wildberries.ru/instructions/ru/am/material/how-to-create-cards-for-dietary-supplements-am
+
 
 ## 2026-12-28
 ### Сменилась дата «Обновлено» (4)
@@ -567,17 +581,3 @@ _Сформировано: 2026-12-28_
   https://seller.wildberries.ru/instructions/ru/am/material/pinned-reviews-am
 - **Этап 3а. Отгрузка поставок по модели «Маркетплейс» (FBS) на склад или в СЦ**: 17.09.2026 → 29.09.2026
   https://seller.wildberries.ru/instructions/ru/am/material/step-3a-shipment-to-a-warehouse-or-sc-via-fbs-armenia
-
-
-## 2026-09-29
-### Сменилась дата «Обновлено» (5)
-- **Товары, продажа которых запрещена или частично ограничена на Wildberries**: 25.09.2026 → 28.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/prohibited-or-partially-restricted-products-am
-- **Отчёт «Продажи по регионам»**: 25.09.2026 → 03.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/sales-by-regions-report-armenia
-- **Отчёт «Воронка продаж. Сравнение с периодом»**: 04.09.2026 → 28.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/sales-funnel-report-armenia
-- **Этап 1. Обработка нового заказа по модели «Маркетплейс» (FBS)**: 14.07.2026 → 28.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/step-1-processing-a-new-order-through-fbs-armenia
-- **«Помощник»: аналитика и данные по вашим товарам**: 10.09.2026 → 24.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/wbot-analytics-in-the-app-am

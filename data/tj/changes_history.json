@@ -2126,5 +2126,13 @@
     "title": "Раздел «Профиль» на портале продавца",
     "old": "26.11.2026",
     "new": "25.12.2026"
+  },
+  {
+    "run": "2026-12-29",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/tj/material/items-labeling-in-fbs-tj",
+    "title": "Маркировка товаров для модели «Маркетплейс» (FBS)",
+    "old": "04.12.2026",
+    "new": "29.12.2026"
   }
 ]

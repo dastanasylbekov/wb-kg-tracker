@@ -1,6 +1,14 @@
 # История изменений справки WB — 🇬🇪 Грузия — последние 90 дней
 
-_Сформировано: 2026-12-28_
+_Сформировано: 2026-12-29_
+
+## 2026-12-29
+### Сменилась дата «Обновлено» (2)
+- **Управление остатками по модели FBW**: 18.05.2026 → 28.12.2026
+  https://seller.wildberries.ge/instructions/ru/ge/material/balance-management-in-the-fbw-model-ge
+- **Как создать карточку товара**: 24.12.2026 → 30.06.2026
+  https://seller.wildberries.ge/instructions/ru/ge/material/how-to-create-a-product-card-ge
+
 
 ## 2026-12-28
 ### Сменилась дата «Обновлено» (2)
@@ -105,8 +113,3 @@ _Сформировано: 2026-12-28_
 ### Сменилась дата «Обновлено» (1)
 - **Справочный центр**: 04.06.2026 → None
   https://seller.wildberries.ge/instructions/ru/ge/material/wb-club-discount-ge
-
-
-## 2026-09-29
-### Исчезли статьи (1)
-- ~~Справочный центр~~  https://seller.wildberries.ge/instructions/ru/ge/material/rules-for-filling-out-a-product-card-ge

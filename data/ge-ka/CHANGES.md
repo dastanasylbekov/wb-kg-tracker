@@ -1,9 +1,9 @@
-# Изменения справки WB — 🇬🇪 Грузия (ka) — 2026-12-28
+# Изменения справки WB — 🇬🇪 Грузия (ka) — 2026-12-29
 
-_Прогон: 2026-12-28 17:40 (Бишкек)_
+_Прогон: 2026-12-29 17:18 (Бишкек)_
 
 ## Сменилась дата «Обновлено» (1)
-- **როგორ შევქმნათ პროდუქტის ბარათი**: 7.10.2026 → 24.12.2026
-  https://seller.wildberries.ge/instructions/ka/ge/material/how-to-create-a-product-card-ge
-  Текст статьи: `content/ge-ka/how-to-create-a-product-card-ge.md`
+- **ნაშთების მართვა FBW მოდელის გამოყენებით**: 18.5.2026 → 28.12.2026
+  https://seller.wildberries.ge/instructions/ka/ge/material/balance-management-in-the-fbw-model-ge
+  Текст статьи: `content/ge-ka/balance-management-in-the-fbw-model-ge.md`
 

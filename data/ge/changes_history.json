@@ -1214,5 +1214,21 @@
     "title": "Проблемные товары",
     "old": "13.10.2026",
     "new": "24.12.2026"
+  },
+  {
+    "run": "2026-12-29",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ge/instructions/ru/ge/material/balance-management-in-the-fbw-model-ge",
+    "title": "Управление остатками по модели FBW",
+    "old": "18.05.2026",
+    "new": "28.12.2026"
+  },
+  {
+    "run": "2026-12-29",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ge/instructions/ru/ge/material/how-to-create-a-product-card-ge",
+    "title": "Как создать карточку товара",
+    "old": "24.12.2026",
+    "new": "30.06.2026"
   }
 ]

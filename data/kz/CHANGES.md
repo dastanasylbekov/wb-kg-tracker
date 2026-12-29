@@ -1,21 +1,15 @@
-# Изменения справки WB — 🇰🇿 Казахстан — 2026-12-28
+# Изменения справки WB — 🇰🇿 Казахстан — 2026-12-29
 
-_Прогон: 2026-12-28 17:21 (Бишкек)_
+_Прогон: 2026-12-29 16:58 (Бишкек)_
 
-## Сменилась дата «Обновлено» (5)
-- **Статусы, лимиты и настройки карточек**: 18.05.2026 → 24.12.2026
-  https://seller.wildberries.ru/instructions/ru/kz/material/card-statuses-limits-and-settings-kazakhstan
-  Текст статьи: `content/kz/card-statuses-limits-and-settings-kazakhstan.md`
-- **Декларация на товары (Грузовая таможенная декларация)**: 18.05.2026 → 25.12.2026
-  https://seller.wildberries.ru/instructions/ru/kz/material/cargo-customs-declaration-kz
-  Текст статьи: `content/kz/cargo-customs-declaration-kz.md`
-- **Как изменить данные продавца**: 08.12.2026 → 25.12.2026
-  https://seller.wildberries.ru/instructions/ru/kz/material/changing-personal-data-faq-kz
-  Текст статьи: `content/kz/changing-personal-data-faq-kz.md`
-- **Отчёт «Лента заказов»**: 24.11.2026 → 24.12.2026
-  https://seller.wildberries.ru/instructions/ru/kz/material/order-feed-report-kz
-  Текст статьи: `content/kz/order-feed-report-kz.md`
-- **Раздел «Профиль» на портале продавца**: 08.12.2026 → 25.12.2026
-  https://seller.wildberries.ru/instructions/ru/kz/material/profile-section-on-the-sellers-portal-kazakhstan
-  Текст статьи: `content/kz/profile-section-on-the-sellers-portal-kazakhstan.md`
+## Сменилась дата «Обновлено» (3)
+- **Отчёт «Календарь событий»**: 17.12.2026 → 28.12.2026
+  https://seller.wildberries.ru/instructions/ru/kz/material/calendar-of-events-report-kazakhstan
+  Текст статьи: `content/kz/calendar-of-events-report-kazakhstan.md`
+- **Отчёт «Сравнение карточек»**: 15.12.2026 → 28.12.2026
+  https://seller.wildberries.ru/instructions/ru/kz/material/comparison-of-cards-report-kazakhstan
+  Текст статьи: `content/kz/comparison-of-cards-report-kazakhstan.md`
+- **Чат с покупателями**: 26.11.2026 → 28.12.2026
+  https://seller.wildberries.ru/instructions/ru/kz/material/customers-chat-kz
+  Текст статьи: `content/kz/customers-chat-kz.md`
 

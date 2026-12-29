@@ -6606,5 +6606,29 @@
     "title": "Категории данных WB API: как выбрать нужные для вашей интеграции",
     "old": "14.12.2026",
     "new": "22.12.2026"
+  },
+  {
+    "run": "2026-12-29",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/by/material/calendar-of-events-report-belarus",
+    "title": "Отчёт «Календарь событий»",
+    "old": "17.12.2026",
+    "new": "28.12.2026"
+  },
+  {
+    "run": "2026-12-29",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/by/material/paid-packaging-of-goods-fbw-by",
+    "title": "Как оформить услугу платной упаковки товаров на складе Wildberries",
+    "old": "23.12.2026",
+    "new": "17.11.2026"
+  },
+  {
+    "run": "2026-12-29",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/by/material/wbapi-how-to-work-by",
+    "title": "Что такое WB API и как с ним работать",
+    "old": "07.12.2026",
+    "new": "28.12.2026"
   }
 ]

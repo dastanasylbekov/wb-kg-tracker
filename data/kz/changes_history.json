@@ -6350,5 +6350,29 @@
     "title": "Раздел «Профиль» на портале продавца",
     "old": "08.12.2026",
     "new": "25.12.2026"
+  },
+  {
+    "run": "2026-12-29",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/kz/material/calendar-of-events-report-kazakhstan",
+    "title": "Отчёт «Календарь событий»",
+    "old": "17.12.2026",
+    "new": "28.12.2026"
+  },
+  {
+    "run": "2026-12-29",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/kz/material/comparison-of-cards-report-kazakhstan",
+    "title": "Отчёт «Сравнение карточек»",
+    "old": "15.12.2026",
+    "new": "28.12.2026"
+  },
+  {
+    "run": "2026-12-29",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/kz/material/customers-chat-kz",
+    "title": "Чат с покупателями",
+    "old": "26.11.2026",
+    "new": "28.12.2026"
   }
 ]

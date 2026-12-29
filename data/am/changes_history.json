@@ -6710,5 +6710,37 @@
     "title": "Справочный центр",
     "old": null,
     "new": null
+  },
+  {
+    "run": "2026-12-29",
+    "type": "added",
+    "url": "https://seller.wildberries.ru/instructions/ru/am/material/how-to-create-cards-for-dietary-supplements-am",
+    "title": "Справочный центр",
+    "old": null,
+    "new": null
+  },
+  {
+    "run": "2026-12-29",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/am/material/cards-comparing-analytics-am",
+    "title": "Отчёт «Сравнение карточек»",
+    "old": "15.12.2026",
+    "new": "28.12.2026"
+  },
+  {
+    "run": "2026-12-29",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/am/material/customers-chat-am",
+    "title": "Чат с покупателями",
+    "old": "26.11.2026",
+    "new": "28.12.2026"
+  },
+  {
+    "run": "2026-12-29",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/am/material/events-calendar-am",
+    "title": "Отчёт «Календарь событий»",
+    "old": "17.12.2026",
+    "new": "28.12.2026"
   }
 ]
