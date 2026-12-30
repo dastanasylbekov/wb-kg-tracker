@@ -1,6 +1,6 @@
 # История изменений справки WB — 🇰🇿 Казахстан — последние 90 дней
 
-_Сформировано: 2026-12-29_
+_Сформировано: 2026-12-30_
 
 ## 2026-12-29
 ### Сменилась дата «Обновлено» (3)
@@ -556,9 +556,3 @@ _Сформировано: 2026-12-29_
   https://seller.wildberries.ru/instructions/ru/kz/material/replacement-articles-kz
 - **Отчёт «Воронка продаж. Сравнение с периодом»**: 04.09.2026 → 28.09.2026
   https://seller.wildberries.ru/instructions/ru/kz/material/sales-funnel-report-kazakhstan
-
-
-## 2026-09-30
-### Сменилась дата «Обновлено» (1)
-- **Этап 3а. Отгрузка поставок по модели «Маркетплейс» (FBS) на склад или в СЦ**: 17.09.2026 → 29.09.2026
-  https://seller.wildberries.ru/instructions/ru/kz/material/step-3a-shipment-to-a-warehouse-or-sc-via-fbs-kazakhstan

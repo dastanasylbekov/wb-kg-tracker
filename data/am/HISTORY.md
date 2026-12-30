@@ -1,6 +1,17 @@
 # История изменений справки WB — 🇦🇲 Армения — последние 90 дней
 
-_Сформировано: 2026-12-29_
+_Сформировано: 2026-12-30_
+
+## 2026-12-30
+### Сменилась дата «Обновлено» (2)
+- **Как подключиться по API через OAuth 2.0**: 14.12.2026 → 28.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/oauth20-api-integration-ar
+- **Что такое WB API и как с ним работать**: 07.12.2026 → 28.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/wbapi-how-to-work-ar
+
+### Исчезли статьи (1)
+- ~~Справочный центр~~  https://seller.wildberries.ru/instructions/ru/am/material/how-to-create-cards-for-dietary-supplements-am
+
 
 ## 2026-12-29
 ### Сменилась дата «Обновлено» (3)
@@ -573,11 +584,3 @@ _Сформировано: 2026-12-29_
 
 ### Исчезли статьи (1)
 - ~~Справочный центр~~  https://seller.wildberries.ru/instructions/ru/am/material/pinned-reviews-am
-
-
-## 2026-09-30
-### Сменилась дата «Обновлено» (2)
-- **Справочный центр**: 12.08.2026 → None
-  https://seller.wildberries.ru/instructions/ru/am/material/pinned-reviews-am
-- **Этап 3а. Отгрузка поставок по модели «Маркетплейс» (FBS) на склад или в СЦ**: 17.09.2026 → 29.09.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/step-3a-shipment-to-a-warehouse-or-sc-via-fbs-armenia

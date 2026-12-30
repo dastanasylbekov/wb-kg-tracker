@@ -1,6 +1,20 @@
 # История изменений справки WB — 🇺🇿 Узбекистан — последние 90 дней
 
-_Сформировано: 2026-12-29_
+_Сформировано: 2026-12-30_
+
+## 2026-12-30
+### Сменилась дата «Обновлено» (5)
+- **Как подключиться по API через токен**: 28.05.2026 → 24.12.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/api-integration-with-token-uz
+- **Отчёт «Сравнение карточек»**: 15.12.2026 → 28.12.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/cards-comparing-analytics-uz
+- **Частые вопросы по изменению данных продавца**: 18.05.2026 → 25.12.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/changing-personal-data-faq-uz
+- **Категории данных WB API: как выбрать нужные для вашей интеграции**: 26.08.2026 → 24.12.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/wb-api-data-categories-uz
+- **Что такое WB API и как с ним работать**: 28.12.2026 → 24.12.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/wbapi-how-to-work-uz
+
 
 ## 2026-12-29
 ### Сменилась дата «Обновлено» (6)
@@ -570,15 +584,3 @@ _Сформировано: 2026-12-29_
   https://seller.wildberries.ru/instructions/ru/uz/material/sales-by-regions-report-uzbekistan
 - **Этап 3а. Отгрузка поставок по модели «Маркетплейс» (FBS) на склад или в СЦ**: 17.09.2026 → 29.09.2026
   https://seller.wildberries.ru/instructions/ru/uz/material/step-3a-shipment-to-a-warehouse-or-sc-via-fbs-uzbekistan
-
-
-## 2026-09-30
-### Сменилась дата «Обновлено» (4)
-- **Отчёт «Календарь событий»**: 10.09.2026 → 21.09.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/events-calendar-uzb
-- **Отчёт «Продажи по регионам»**: 25.09.2026 → 03.09.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/sales-by-regions-report-uzbekistan
-- **Этап 1. Обработка нового заказа по модели «Маркетплейс» (FBS)**: 14.07.2026 → 28.09.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/step-1-processing-a-new-order-through-fbs-uzbekistan
-- **«Помощник»: аналитика и данные по вашим товарам**: 10.09.2026 → 24.09.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/wbot-analytics-in-the-app-uz

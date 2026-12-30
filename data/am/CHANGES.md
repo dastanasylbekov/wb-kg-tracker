@@ -1,19 +1,15 @@
-# Изменения справки WB — 🇦🇲 Армения — 2026-12-29
+# Изменения справки WB — 🇦🇲 Армения — 2026-12-30
 
-_Прогон: 2026-12-29 17:05 (Бишкек)_
+_Прогон: 2026-12-30 16:53 (Бишкек)_
 
-## Сменилась дата «Обновлено» (3)
-- **Отчёт «Сравнение карточек»**: 15.12.2026 → 28.12.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/cards-comparing-analytics-am
-  Текст статьи: `content/am/cards-comparing-analytics-am.md`
-- **Чат с покупателями**: 26.11.2026 → 28.12.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/customers-chat-am
-  Текст статьи: `content/am/customers-chat-am.md`
-- **Отчёт «Календарь событий»**: 17.12.2026 → 28.12.2026
-  https://seller.wildberries.ru/instructions/ru/am/material/events-calendar-am
-  Текст статьи: `content/am/events-calendar-am.md`
+## Сменилась дата «Обновлено» (2)
+- **Как подключиться по API через OAuth 2.0**: 14.12.2026 → 28.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/oauth20-api-integration-ar
+  Текст статьи: `content/am/oauth20-api-integration-ar.md`
+- **Что такое WB API и как с ним работать**: 07.12.2026 → 28.12.2026
+  https://seller.wildberries.ru/instructions/ru/am/material/wbapi-how-to-work-ar
+  Текст статьи: `content/am/wbapi-how-to-work-ar.md`
 
-## Новые статьи (1)
-- **Справочный центр** (Обновлено None)
-  https://seller.wildberries.ru/instructions/ru/am/material/how-to-create-cards-for-dietary-supplements-am
+## Исчезли статьи (1)
+- ~~Справочный центр~~  https://seller.wildberries.ru/instructions/ru/am/material/how-to-create-cards-for-dietary-supplements-am
 

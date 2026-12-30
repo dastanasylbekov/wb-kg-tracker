@@ -1,6 +1,14 @@
 # История изменений справки WB — 🇧🇾 Беларусь — последние 90 дней
 
-_Сформировано: 2026-12-29_
+_Сформировано: 2026-12-30_
+
+## 2026-12-30
+### Сменилась дата «Обновлено» (2)
+- **Чат с покупателями**: 26.11.2026 → 28.12.2026
+  https://seller.wildberries.ru/instructions/ru/by/material/customers-chat-by
+- **Как оформить услугу платной упаковки товаров на складе Wildberries**: 17.11.2026 → 23.12.2026
+  https://seller.wildberries.ru/instructions/ru/by/material/paid-packaging-of-goods-fbw-by
+
 
 ## 2026-12-29
 ### Сменилась дата «Обновлено» (3)
@@ -552,17 +560,3 @@ _Сформировано: 2026-12-29_
 
 ### Исчезли статьи (1)
 - ~~Отчёт «Аудитория витрины»~~  https://seller.wildberries.ru/instructions/ru/by/material/showcase-audience-report-by
-
-
-## 2026-09-30
-### Сменилась дата «Обновлено» (3)
-- **Разрешительные документы**: 17.09.2026 → 29.09.2026
-  https://seller.wildberries.ru/instructions/ru/by/material/certificates-and-declarations-of-conformity-belarus
-- **Отчёт «Воронка продаж. Сравнение с периодом»**: 04.09.2026 → 28.09.2026
-  https://seller.wildberries.ru/instructions/ru/by/material/sales-funnel-report-belarus
-- **Этап 3а. Отгрузка поставок по модели «Маркетплейс» (FBS) на склад или в СЦ**: 17.09.2026 → 29.09.2026
-  https://seller.wildberries.ru/instructions/ru/by/material/step-3a-shipment-to-a-warehouse-or-sc-via-fbs-belarus
-
-### Новые статьи (1)
-- **Отчёт «Аудитория витрины»** (Обновлено 18.05.2026)
-  https://seller.wildberries.ru/instructions/ru/by/material/showcase-audience-report-by
