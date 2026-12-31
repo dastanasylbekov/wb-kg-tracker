@@ -32,18 +32,38 @@ jobs:
         env:
           TG_TOKEN: ${{ secrets.TG_TOKEN }}
           TG_CHAT: ${{ secrets.TG_CHAT }}
+          RETRY_DELAY_MIN: "30"
         run: |
-          fail=0
-          for entry in $COUNTRIES; do
-            country="${entry%%:*}"
-            lang="${entry#*:}"
-            [ "$lang" = "$entry" ] && lang="ru"   # нет двоеточия -> язык ru
-            echo "::group::$country ($lang)"
-            python wb_kg_tracker.py --country "$country" --lang "$lang" --delay 0.6 --notify \
-              || { echo "[warn] $country/$lang завершилась с ошибкой"; fail=1; }
-            echo "::endgroup::"
-          done
-          echo "FAIL=$fail" >> "$GITHUB_ENV"
+          # Один проход по списку стран; в $failed копятся те, что не собрались.
+          run_pass() {
+            failed=""
+            for entry in $1; do
+              country="${entry%%:*}"
+              lang="${entry#*:}"
+              [ "$lang" = "$entry" ] && lang="ru"   # нет двоеточия -> язык ru
+              echo "::group::$country ($lang)"
+              python wb_kg_tracker.py --country "$country" --lang "$lang" --delay 0.6 --notify \
+                || { echo "[warn] $country/$lang завершилась с ошибкой"; failed="$failed $entry"; }
+              echo "::endgroup::"
+            done
+          }
+
+          run_pass "$COUNTRIES"
+
+          # Сайт WB иногда временно не отвечает серверам GitHub.
+          # Не собравшиеся страны пробуем ещё раз через 30 минут.
+          if [ -n "$failed" ]; then
+            echo "Не собрались:$failed. Повтор через $RETRY_DELAY_MIN мин."
+            sleep $((RETRY_DELAY_MIN * 60))
+            run_pass "$failed"
+          fi
+
+          if [ -n "$failed" ]; then
+            echo "После повтора так и не собрались:$failed"
+            echo "FAIL=1" >> "$GITHUB_ENV"
+          else
+            echo "FAIL=0" >> "$GITHUB_ENV"
+          fi
 
       - name: Собрать STATUS.md (пульс прогона)
         run: python wb_kg_tracker.py --status
