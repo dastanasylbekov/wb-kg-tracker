@@ -1,6 +1,18 @@
 # История изменений справки WB — 🇺🇿 Узбекистан — последние 90 дней
 
-_Сформировано: 2026-12-30_
+_Сформировано: 2027-01-01_
+
+## 2027-01-01
+### Сменилась дата «Обновлено» (4)
+- **Отчёт «Сравнение карточек»**: 28.12.2026 → 15.12.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/cards-comparing-analytics-uz
+- **Чат с покупателями**: 26.11.2026 → 28.12.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/customers-chat-uz
+- **Отчёт «Календарь событий»**: 17.12.2026 → 28.12.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/events-calendar-uzb
+- **Что такое WB API и как с ним работать**: 24.12.2026 → 28.12.2026
+  https://seller.wildberries.ru/instructions/ru/uz/material/wbapi-how-to-work-uz
+
 
 ## 2026-12-30
 ### Сменилась дата «Обновлено» (5)
@@ -566,21 +578,3 @@ _Сформировано: 2026-12-30_
 ### Сменилась дата «Обновлено» (1)
 - **Этап 2. Наполнение упаковки**: 02.09.2026 → 05.10.2026
   https://seller.wildberries.ru/instructions/ru/uz/material/step-2-filling-the-packaging-uzbekistan
-
-
-## 2026-10-02
-### Сменилась дата «Обновлено» (1)
-- **Закреплённые отзывы**: 12.08.2026 → 01.10.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/pinned-reviews-uz
-
-
-## 2026-10-01
-### Сменилась дата «Обновлено» (4)
-- **Сводка аналитики**: 04.09.2026 → 28.09.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/analytics-summary-uzbekistan
-- **Сервис подмены артикула**: 25.08.2026 → 30.09.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/replacement-articles-uz
-- **Отчёт «Продажи по регионам»**: 03.09.2026 → 25.09.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/sales-by-regions-report-uzbekistan
-- **Этап 3а. Отгрузка поставок по модели «Маркетплейс» (FBS) на склад или в СЦ**: 17.09.2026 → 29.09.2026
-  https://seller.wildberries.ru/instructions/ru/uz/material/step-3a-shipment-to-a-warehouse-or-sc-via-fbs-uzbekistan

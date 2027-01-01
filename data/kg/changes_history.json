@@ -6870,5 +6870,21 @@
     "title": "Отчёт «Лента заказов»",
     "old": "24.11.2026",
     "new": "24.12.2026"
+  },
+  {
+    "run": "2027-01-01",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/kg/material/comparison-of-cards-report-kyrgyzstan",
+    "title": "Отчёт «Сравнение карточек»",
+    "old": "28.12.2026",
+    "new": "15.12.2026"
+  },
+  {
+    "run": "2027-01-01",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/kg/material/order-feed-report-kg",
+    "title": "Отчёт «Лента заказов»",
+    "old": "24.12.2026",
+    "new": "24.11.2026"
   }
 ]

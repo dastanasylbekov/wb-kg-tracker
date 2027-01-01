@@ -6790,5 +6790,37 @@
     "title": "Что такое WB API и как с ним работать",
     "old": "28.12.2026",
     "new": "24.12.2026"
+  },
+  {
+    "run": "2027-01-01",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/uz/material/cards-comparing-analytics-uz",
+    "title": "Отчёт «Сравнение карточек»",
+    "old": "28.12.2026",
+    "new": "15.12.2026"
+  },
+  {
+    "run": "2027-01-01",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/uz/material/customers-chat-uz",
+    "title": "Чат с покупателями",
+    "old": "26.11.2026",
+    "new": "28.12.2026"
+  },
+  {
+    "run": "2027-01-01",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/uz/material/events-calendar-uzb",
+    "title": "Отчёт «Календарь событий»",
+    "old": "17.12.2026",
+    "new": "28.12.2026"
+  },
+  {
+    "run": "2027-01-01",
+    "type": "date_changed",
+    "url": "https://seller.wildberries.ru/instructions/ru/uz/material/wbapi-how-to-work-uz",
+    "title": "Что такое WB API и как с ним работать",
+    "old": "24.12.2026",
+    "new": "28.12.2026"
   }
 ]

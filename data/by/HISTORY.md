@@ -1,6 +1,14 @@
 # История изменений справки WB — 🇧🇾 Беларусь — последние 90 дней
 
-_Сформировано: 2026-12-30_
+_Сформировано: 2027-01-01_
+
+## 2027-01-01
+### Сменилась дата «Обновлено» (2)
+- **Отчёт «Сравнение карточек»**: 15.12.2026 → 28.12.2026
+  https://seller.wildberries.ru/instructions/ru/by/material/comparison-of-cards-report-belarus
+- **Как подключиться по API через OAuth 2.0**: 14.12.2026 → 28.12.2026
+  https://seller.wildberries.ru/instructions/ru/by/material/oauth20-api-integration-by
+
 
 ## 2026-12-30
 ### Сменилась дата «Обновлено» (2)
@@ -541,22 +549,3 @@ _Сформировано: 2026-12-30_
   https://seller.wildberries.ru/instructions/ru/by/material/income-and-expenses-report-by
 - **Этап 2. Наполнение упаковки**: 02.09.2026 → 05.10.2026
   https://seller.wildberries.ru/instructions/ru/by/material/step-2-filling-the-packaging-belarus
-
-
-## 2026-10-02
-### Новые статьи (1)
-- **Закреплённые отзывы** (Обновлено 01.10.2026)
-  https://seller.wildberries.ru/instructions/ru/by/material/pinned-reviews-by
-
-
-## 2026-10-01
-### Сменилась дата «Обновлено» (3)
-- **Сводка аналитики**: 04.09.2026 → 28.09.2026
-  https://seller.wildberries.ru/instructions/ru/by/material/analytics-summary-rb
-- **Сервис подмены артикула**: 25.08.2026 → 30.09.2026
-  https://seller.wildberries.ru/instructions/ru/by/material/replacement-articles-by
-- **«Помощник»: аналитика и данные по вашим товарам**: 10.09.2026 → 24.09.2026
-  https://seller.wildberries.ru/instructions/ru/by/material/wbot-analytics-in-the-app-by
-
-### Исчезли статьи (1)
-- ~~Отчёт «Аудитория витрины»~~  https://seller.wildberries.ru/instructions/ru/by/material/showcase-audience-report-by

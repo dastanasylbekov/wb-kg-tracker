@@ -1,6 +1,14 @@
 # История изменений справки WB — 🇰🇬 Кыргызстан — последние 90 дней
 
-_Сформировано: 2026-12-30_
+_Сформировано: 2027-01-01_
+
+## 2027-01-01
+### Сменилась дата «Обновлено» (2)
+- **Отчёт «Сравнение карточек»**: 28.12.2026 → 15.12.2026
+  https://seller.wildberries.ru/instructions/ru/kg/material/comparison-of-cards-report-kyrgyzstan
+- **Отчёт «Лента заказов»**: 24.12.2026 → 24.11.2026
+  https://seller.wildberries.ru/instructions/ru/kg/material/order-feed-report-kg
+
 
 ## 2026-12-30
 ### Сменилась дата «Обновлено» (2)
@@ -530,21 +538,3 @@ _Сформировано: 2026-12-30_
   https://seller.wildberries.ru/instructions/ru/kg/material/replacement-articles-kg
 - **Этап 2. Наполнение упаковки**: 02.09.2026 → 05.10.2026
   https://seller.wildberries.ru/instructions/ru/kg/material/step-2-filling-the-packaging-kyrgyzstan
-
-
-## 2026-10-02
-### Новые статьи (1)
-- **Закреплённые отзывы** (Обновлено 01.10.2026)
-  https://seller.wildberries.ru/instructions/ru/kg/material/pinned-reviews-kg
-
-
-## 2026-10-01
-### Сменилась дата «Обновлено» (4)
-- **Сводка аналитики**: 04.09.2026 → 28.09.2026
-  https://seller.wildberries.ru/instructions/ru/kg/material/analytics-summary-kyrgyzstan
-- **Сервис подмены артикула**: 25.08.2026 → 30.09.2026
-  https://seller.wildberries.ru/instructions/ru/kg/material/replacement-articles-kg
-- **Отчёт «Воронка продаж. Сравнение с периодом»**: 04.09.2026 → 28.09.2026
-  https://seller.wildberries.ru/instructions/ru/kg/material/sales-funnel-report-kyrgyzstan
-- **Отчёт «Поисковые запросы: ваши товары»**: 18.09.2026 → 23.09.2026
-  https://seller.wildberries.ru/instructions/ru/kg/material/search-queries-report-kyrgyzstan
