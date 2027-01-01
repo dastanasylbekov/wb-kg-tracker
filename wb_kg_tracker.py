@@ -163,11 +163,18 @@ def fetch(session: requests.Session, url: str, tries: int = 3) -> str | None:
     return None
 
 
+# Если столько страниц подряд не загрузилось, сайт страны считаем недоступным
+# и прекращаем обход: иначе каждая страница ждёт ~1,5 минуты, и запуск тянется
+# лишний час, расходуя минуты GitHub Actions.
+MAX_CONSECUTIVE_FAILS = 3
+
+
 def discover_materials(session: requests.Session, delay: float, cfg: dict) -> list[str]:
     """BFS-обход графа ссылок начиная с /categories выбранной страны."""
     frontier = [canonical(cfg["start_url"])]
     visited: set[str] = set()
     materials: set[str] = set()
+    fails_in_row = 0
 
     while frontier:
         url = frontier.pop()
@@ -177,7 +184,14 @@ def discover_materials(session: requests.Session, delay: float, cfg: dict) -> li
 
         html = fetch(session, url)
         if html is None:
+            fails_in_row += 1
+            if fails_in_row >= MAX_CONSECUTIVE_FAILS:
+                print(f"  [error] {fails_in_row} страниц подряд не загрузились — "
+                      f"сайт не отвечает, обход прерван.", file=sys.stderr)
+                # Пустой список: неполный снимок не перезапишет прошлые данные.
+                return []
             continue
+        fails_in_row = 0
 
         soup = BeautifulSoup(html, "lxml")
         for a in soup.find_all("a", href=True):
