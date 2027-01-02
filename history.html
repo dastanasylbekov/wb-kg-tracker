@@ -27,6 +27,25 @@
   .t.removed{background:rgba(138,138,176,.16);color:#8a8ab0}
   .ch{color:#8a8ab0;font-size:13px;margin-left:auto;white-space:nowrap}
   .empty{color:#8a8ab0;padding:36px 0;text-align:center}
+  .row{flex-wrap:wrap}
+  .acts{flex-basis:100%;display:flex;gap:14px;font-size:13px;padding-left:2px}
+  .btn{background:none;border:0;padding:0;color:#7f9cff;cursor:pointer;font:inherit}
+  .btn:hover{text-decoration:underline}
+  .gh{color:#8a8ab0}
+  .diff{flex-basis:100%;margin-top:8px;background:#101024;border:1px solid #2c2c52;
+    border-radius:8px;padding:8px 0;font-size:13.5px;line-height:1.45;overflow-x:auto}
+  .diff .l{padding:2px 12px;white-space:pre-wrap;word-break:break-word}
+  .diff .l.del{background:rgba(255,90,90,.13);color:#ffb3b3}
+  .diff .l.add{background:rgba(70,200,120,.13);color:#b6f0c8}
+  .diff .l.ctx{color:#8a8ab0}
+  .diff .l.gap{color:#5a5a80;text-align:center}
+  .diff .l::before{display:inline-block;width:16px;color:#5a5a80}
+  .diff .l.del::before{content:"−"} .diff .l.add::before{content:"+"}
+  .diff .l.ctx::before{content:" "}
+  .diff mark{border-radius:3px;padding:0 1px}
+  .diff .del mark{background:rgba(255,90,90,.45);color:#fff}
+  .diff .add mark{background:rgba(70,200,120,.45);color:#fff}
+  .diff .msg{padding:4px 12px;color:#8a8ab0}
 </style>
 </head>
 <body>
@@ -57,6 +76,9 @@
   // Если понадобится абсолютный адрес, замените на:
   //   "https://raw.githubusercontent.com/<логин>/<репо>/main/data"
   const DATA_BASE = "data";
+  // Репозиторий, где лежат тексты статей (папка content/). Нужен кнопке
+  // «Показать изменения»: она берёт две версии текста прямо из GitHub.
+  const REPO = "dastanasylbekov/wb-kg-tracker";
   // ===================
 
   const LAB = {date_changed:"дата", text_changed:"правка", added:"новая", removed:"исчезла"};
@@ -83,7 +105,149 @@
     }
   }
 
+  // ==== ИЗМЕНЕНИЯ ТЕКСТА СТАТЬИ ====
+  // Текст каждой статьи трекер хранит в content/{страна}/{адрес-статьи}.md,
+  // и каждый прогон сохраняет новую версию одним коммитом. Кнопка находит
+  // коммит нужного дня, берёт версию до и после и показывает разницу.
+
+  // Тот же путь, что считает wb_kg_tracker.content_path().
+  function contentPath(folder, url){
+    let slug = String(url).replace(/\/+$/, "").split("/").pop();
+    slug = slug.replace(/[^A-Za-z0-9_.\-]/g, "-").slice(0, 120) || "article";
+    return `content/${folder}/${slug}.md`;
+  }
+  const ghHistoryUrl = path => `https://github.com/${REPO}/commits/main/${path}`;
+  const ghFileUrl = path => `https://github.com/${REPO}/blob/main/${path}`;
+
+  // Коммит прогона от даты run: в тот же день (UTC) или сразу после полуночи,
+  // если прогон затянулся (следующий прогон начинается в 03:00 UTC).
+  function pickCommit(commits, run){
+    const next = new Date(run + "T00:00:00Z");
+    next.setUTCDate(next.getUTCDate() + 1);
+    const nextDay = next.toISOString().slice(0, 10);
+    const when = c => (c.commit.committer || c.commit.author).date;   // "2027-01-01T12:34:11Z"
+    // commits идут от новых к старым; ищем самый ранний подходящий
+    for(let i = commits.length - 1; i >= 0; i--){
+      const d = when(commits[i]);
+      if(d.slice(0,10) === run || (d.slice(0,10) === nextDay && d.slice(11,13) < "03"))
+        return {cur: commits[i], prev: commits[i+1] || null};
+    }
+    return null;
+  }
+
+  // Построчное сравнение (наибольшая общая подпоследовательность).
+  function diffSeq(a, b){
+    const n = a.length, m = b.length;
+    const L = Array.from({length: n+1}, () => new Uint32Array(m+1));
+    for(let i = n-1; i >= 0; i--)
+      for(let j = m-1; j >= 0; j--)
+        L[i][j] = a[i] === b[j] ? L[i+1][j+1] + 1 : Math.max(L[i+1][j], L[i][j+1]);
+    const out = []; let i = 0, j = 0;
+    while(i < n && j < m){
+      if(a[i] === b[j]){ out.push(["ctx", a[i]]); i++; j++; }
+      else if(L[i+1][j] >= L[i][j+1]) out.push(["del", a[i++]]);
+      else out.push(["add", b[j++]]);
+    }
+    while(i < n) out.push(["del", a[i++]]);
+    while(j < m) out.push(["add", b[j++]]);
+    return out;
+  }
+
+  // Внутри изменённой строки подсвечиваем именно изменившиеся слова.
+  function markWords(oldLine, newLine){
+    const split = s => s.match(/\s+|[^\s]+/g) || [];
+    const a = split(oldLine), b = split(newLine);
+    if(a.length * b.length > 250000) return [esc(oldLine), esc(newLine)];
+    let o = "", nw = "";
+    for(const [t, w] of diffSeq(a, b)){
+      if(t === "ctx"){ o += esc(w); nw += esc(w); }
+      else if(t === "del") o += /\S/.test(w) ? `<mark>${esc(w)}</mark>` : esc(w);
+      else nw += /\S/.test(w) ? `<mark>${esc(w)}</mark>` : esc(w);
+    }
+    const join = h => h.replace(/<\/mark>(\s+)<mark>/g, "$1");   // соседние слова — одной подсветкой
+    return [join(o), join(nw)];
+  }
+
+  function diffHtml(oldText, newText){
+    const a = oldText.split("\n"), b = newText.split("\n");
+    const ops = diffSeq(a, b).filter(([t, s]) => !(t !== "ctx" && s.trim() === ""));
+    if(!ops.some(([t]) => t !== "ctx")) return `<div class="msg">Текст статьи не изменился — поменялась только дата.</div>`;
+    // пары «удалено → добавлено» подряд подсвечиваем по словам
+    const html = ops.map(([t, s]) => [t, esc(s)]);
+    for(let k = 0; k < ops.length; ){
+      if(ops[k][0] !== "del"){ k++; continue; }
+      let d = k; while(d < ops.length && ops[d][0] === "del") d++;
+      let e = d; while(e < ops.length && ops[e][0] === "add") e++;
+      for(let p = 0; p < Math.min(d-k, e-d); p++){
+        const [o, nw] = markWords(ops[k+p][1], ops[d+p][1]);
+        html[k+p][1] = o; html[d+p][1] = nw;
+      }
+      k = e;
+    }
+    // показываем изменения и по одной строке вокруг
+    const keep = ops.map(([t]) => t !== "ctx");
+    const show = keep.map((_, k) => keep[k] || keep[k-1] || keep[k+1]);
+    let out = "", skipped = false;
+    html.forEach(([t, s], k) => {
+      if(!show[k]){ skipped = true; return; }
+      if(skipped && out) out += `<div class="l gap">···</div>`;
+      skipped = false;
+      if(t === "ctx" && !s.trim()) return;
+      out += `<div class="l ${t}">${s}</div>`;
+    });
+    return out;
+  }
+
+  async function ghJson(url){
+    const r = await fetch(url, {headers: {Accept: "application/vnd.github+json"}});
+    if(r.status === 403 || r.status === 429)
+      throw new Error("GitHub временно ограничил число запросов (около 60 в час). Попробуйте позже или откройте историю на GitHub.");
+    if(!r.ok) throw new Error(`GitHub ответил ошибкой ${r.status}.`);
+    return r.json();
+  }
+  async function rawText(sha, path){
+    const r = await fetch(`https://raw.githubusercontent.com/${REPO}/${sha}/${path.split("/").map(encodeURIComponent).join("/")}`);
+    if(!r.ok) throw new Error(`Не удалось загрузить текст статьи (${r.status}).`);
+    return r.text();
+  }
+  const COMMITS = {};   // путь → список коммитов, чтобы не спрашивать GitHub дважды
+  async function commitsFor(path){
+    if(!COMMITS[path])
+      COMMITS[path] = ghJson(`https://api.github.com/repos/${REPO}/commits?path=${encodeURIComponent(path)}&per_page=100`)
+        .catch(e => { delete COMMITS[path]; throw e; });
+    return COMMITS[path];
+  }
+
+  async function buildDiff({r, path}){
+    const commits = await commitsFor(path);
+    if(!commits.length) return `<div class="msg">Текста этой статьи в репозитории нет.</div>`;
+    const hit = pickCommit(commits, r.run);
+    if(!hit) return `<div class="msg">В этот день текст статьи не менялся — поменялась только дата.</div>`;
+    const newText = await rawText(hit.cur.sha, path);
+    if(!hit.prev){
+      const body = newText.split("\n").filter(s => s.trim()).map(s => `<div class="l add">${esc(s)}</div>`).join("");
+      return `<div class="msg">Первая сохранённая версия текста:</div>` + body;
+    }
+    const oldText = await rawText(hit.prev.sha, path);
+    return diffHtml(oldText, newText);
+  }
+
+  async function toggleDiff(btn){
+    const row = document.getElementById("row" + btn.dataset.i);
+    let box = row.querySelector(".diff");
+    if(box){ box.remove(); btn.textContent = btn.dataset.label; return; }
+    btn.dataset.label = btn.textContent;
+    btn.textContent = "Скрыть";
+    box = document.createElement("div");
+    box.className = "diff";
+    box.innerHTML = `<div class="msg">Загружаю версии текста…</div>`;
+    row.appendChild(box);
+    try{ box.innerHTML = await buildDiff(ROWS[btn.dataset.i]); }
+    catch(e){ box.innerHTML = `<div class="msg">${esc(e.message)}</div>`; }
+  }
+
   let DATA = [];
+  let ROWS = [];
   let active = null;
 
   function render(){
@@ -98,6 +262,7 @@
       feed.innerHTML = `<div class="empty">${c && c.error ? "Не удалось загрузить данные." : "За период изменений нет."}</div>`;
       return;
     }
+    ROWS = [];
     const byRun = {};
     c.changes.forEach(r => { (byRun[r.run] = byRun[r.run] || []).push(r); });
     let html = "";
@@ -111,11 +276,20 @@
         const link = r.url
           ? `<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.title)||"(без названия)"}</a>`
           : esc(r.title);
-        html += `<div class="item"><span class="t ${r.type}">${LAB[r.type]||""}</span>`
-              + `<span>${link}</span><span class="ch">${ch}</span></div>`;
+        const path = r.url ? contentPath(c.folder, r.url) : null;
+        const idx = ROWS.push({r, path}) - 1;
+        const acts = !path ? "" :
+          `<div class="acts">`
+          + (r.type === "removed" ? "" :
+             `<button class="btn" data-i="${idx}">${r.type==="added" ? "Показать текст" : "Показать изменения"}</button>`)
+          + `<a class="gh" href="${esc(r.type==="removed" ? ghFileUrl(path) : ghHistoryUrl(path))}" target="_blank" rel="noopener">`
+          + `${r.type==="removed" ? "последняя версия текста на GitHub" : "история на GitHub"}</a></div>`;
+        html += `<div class="item row" id="row${idx}"><span class="t ${r.type}">${LAB[r.type]||""}</span>`
+              + `<span>${link}</span><span class="ch">${ch}</span>${acts}</div>`;
       }
     }
     feed.innerHTML = html;
+    feed.querySelectorAll("button.btn").forEach(b => b.onclick = () => toggleDiff(b));
   }
 
   (async function init(){
